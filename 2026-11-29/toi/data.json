@@ -1,0 +1,108 @@
+{
+ "tag": "2911",
+ "date": "29/11/2026",
+ "source": "Nguồn: CBTT HNX/HoSE, Tin nhanh CK, VnEconomy, SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Chủ Nhật · 29/11/2026",
+   "headline": "Kafi mở bán 125 triệu cổ phiếu giá 15.000 đồng, trong khi KAI trên sàn chỉ 10.100 đồng",
+   "bullets": [
+    "Nhận đăng ký mua và đặt cọc 10% từ 1/12 đến 16h ngày 25/12/2026",
+    "Giá chào bán cao hơn 48,5% so với giá đóng cửa KAI phiên 27/11",
+    "Lệnh lớn chờ thực hiện: HHP, BAB, QNS"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Câu chuyện doanh nghiệp · KAI",
+   "headline": "Từ ngày lên sàn đến đợt chào bán",
+   "items": [
+    [
+     "9/9/2026",
+     "750 triệu cp KAI lên UPCoM, tham chiếu 15.000 đồng; phiên đầu đóng cửa 12.900 đồng."
+    ],
+    [
+     "20/11/2026",
+     "UBCKNN cấp giấy chứng nhận chào bán 125 triệu cp ra công chúng."
+    ],
+    [
+     "27/11/2026",
+     "KAI đóng cửa 10.100 đồng, thấp hơn 32,7% so với giá tham chiếu ngày lên sàn."
+    ],
+    [
+     "1/12 – 25/12/2026",
+     "Nhận đăng ký mua, đặt cọc 10% giá trị đăng ký."
+    ],
+    [
+     "4/1 – 11/1/2027",
+     "Nộp tiền mua cổ phiếu (sau khi thông báo phân bổ 28–31/12)."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Câu chuyện doanh nghiệp · KAI",
+   "headline": "Kafi trước và sau đợt chào bán",
+   "rows": [
+    [
+     "Chỉ tiêu",
+     "Hiện tại",
+     "Nếu bán hết"
+    ],
+    [
+     "Vốn điều lệ",
+     "7.500 tỷ",
+     "8.750 tỷ"
+    ],
+    [
+     "Số cổ phiếu",
+     "750 triệu",
+     "875 triệu"
+    ],
+    [
+     "Giá",
+     "10.100 đ (27/11)",
+     "15.000 đ (chào bán)"
+    ],
+    [
+     "Tiền thu về",
+     "–",
+     "1.875 tỷ đồng"
+    ]
+   ],
+   "note": "Tiền thu dùng cho cho vay ký quỹ (margin) và tự doanh. 9 tháng 2026: doanh thu 3.004,67 tỷ đồng (+62,8%), lợi nhuận sau thuế 431,38 tỷ; riêng quý III lãi 136,81 tỷ, giảm 13%. Dư nợ margin 30/9: khoảng 12.284 tỷ đồng (theo BCTC quý III, VnEconomy, Tin nhanh CK)."
+  },
+  {
+   "type": "deals",
+   "title": "Lệnh lớn đang chờ thực hiện",
+   "headline": "Ai đang đăng ký mua/bán?",
+   "items": [
+    {
+     "sym": "HHP",
+     "action": "MUA",
+     "qty": "2 triệu cp",
+     "who": "Bà Trần Thị Thu Phương, Tổng giám đốc HHP Global",
+     "time": "3/12 – 31/12/2026",
+     "note": "9,95% → 12,12%, sau 6 phiên giảm sàn (18/11–26/11)"
+    },
+    {
+     "sym": "BAB",
+     "action": "BÁN",
+     "qty": "6,91 triệu cp",
+     "who": "Hai người có liên quan của TGĐ Bac A Bank Thái Hương, gồm em rể Nguyễn Văn Danh",
+     "time": "30/11 – 29/12/2026",
+     "note": "Ông Danh bán 5,18 triệu, bà Hoàng Thị Ngọc Huyền bán 1,73 triệu"
+    },
+    {
+     "sym": "QNS",
+     "action": "MUA",
+     "qty": "2 triệu cp",
+     "who": "CTCP Thực phẩm Dinh dưỡng Nutifood Bình Dương (liên quan TV HĐQT Trần Thị Lệ)",
+     "time": "2/12 – 31/12/2026",
+     "note": "Từ 4,54%, nếu mua đủ ≈ 5,08% (tự tính)"
+    }
+   ]
+  }
+ ]
+}
