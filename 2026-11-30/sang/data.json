@@ -1,0 +1,52 @@
+{
+ "date": "30/11/2026",
+ "tag": "SUKIEN",
+ "source": "Nguồn: SSI · Lịch sự kiện doanh nghiệp, giá phiên 27/11/2026",
+ "kind": "sang",
+ "slides": [
+  {
+   "headline": "Tuần 30/11–04/12: FPT chốt quyền cổ tức 1.000 đồng, VHC và SAB sắp trả 3.000 đồng",
+   "body": "FPT có ngày đăng ký cuối cùng 30/11 (GDKHQ đã qua, 27/11) cho cổ tức đợt 1/2026 bằng tiền 1.000 đồng/cổ phiếu, thanh toán 10/12. Vĩnh Hoàn (VHC) trả 3.000 đồng/cổ phiếu, GDKHQ 09/12, thanh toán 22/12. Sabeco (SAB) trả 3.000 đồng/cổ phiếu, GDKHQ 28/12. HDB có ngày GDKHQ 03/12 để lấy ý kiến cổ đông bằng văn bản.",
+   "chart_title": "Cổ tức tiền mặt đã công bố",
+   "chart_sub": "Đơn vị: đồng/cổ phiếu, theo lịch sự kiện SSI",
+   "rows": [
+    {"sym": "VHC", "sub": "GDKHQ 09/12", "val": 3000, "label": "3.000"},
+    {"sym": "SAB", "sub": "GDKHQ 28/12", "val": 3000, "label": "3.000"},
+    {"sym": "FPT", "sub": "Thanh toán 10/12", "val": 1000, "label": "1.000"}
+   ]
+  },
+  {
+   "headline": "So với giá phiên 27/11, cổ tức của SAB và VHC bằng khoảng 6,2–6,9% thị giá",
+   "body": "Tính trên giá đóng cửa phiên 27/11: SAB 43.600 đồng, VHC 48.100 đồng, FPT 44.600 đồng. Với VHC, nhà đầu tư cần sở hữu cổ phiếu trước ngày GDKHQ 09/12 mới được nhận cổ tức; với SAB là trước ngày 28/12. FPT đã qua ngày GDKHQ, người mua từ phiên 27/11 không nhận đợt cổ tức này.",
+   "chart_title": "Cổ tức / giá đóng cửa phiên 27/11",
+   "chart_sub": "Tính từ dữ liệu SSI, chỉ tính đợt cổ tức này",
+   "rows": [
+    {"sym": "SAB", "sub": "Giá 43.600 đ", "val": 6.88, "label": "6,9%"},
+    {"sym": "VHC", "sub": "Giá 48.100 đ", "val": 6.24, "label": "6,2%"},
+    {"sym": "FPT", "sub": "Giá 44.600 đ", "val": 2.24, "label": "2,2%"}
+   ]
+  },
+  {
+   "headline": "9 người nội bộ Techcombank đăng ký mua tổng cộng 2,81 triệu cổ phiếu từ 01 đến 04/12",
+   "body": "Theo thông báo công bố ngày 26/11, Phó Chủ tịch HĐQT, Giám đốc Tài chính, Kế toán trưởng, các Phó Tổng Giám đốc và người nội bộ khác của TCB đăng ký mua 2.811.207 cổ phiếu, khoảng 57 tỷ đồng theo giá đóng cửa 20.150 đồng phiên 27/11. Lớn nhất là Giám đốc Tài chính Alexandre Macaire với 906.571 cổ phiếu.",
+   "chart_title": "Khối lượng đăng ký mua lớn nhất",
+   "chart_sub": "Đơn vị: nghìn cổ phiếu, thực hiện 01–04/12",
+   "rows": [
+    {"sym": "CFO", "sub": "A. Macaire", "val": 906.571, "label": "906,6"},
+    {"sym": "PCT", "sub": "Nguyễn Thu Lan", "val": 455.45, "label": "455,5"},
+    {"sym": "PTGĐ", "sub": "Phan Thị Hải Yến", "val": 454.617, "label": "454,6"}
+   ]
+  },
+  {
+   "headline": "Viettel đăng ký mua 27 triệu cổ phiếu MBB, khoảng 491 tỷ đồng theo giá phiên 27/11",
+   "body": "Tập đoàn Công nghiệp – Viễn thông Quân đội (Viettel) đang nắm hơn 1,48 tỷ cổ phiếu MBB (14,70%), đăng ký mua thêm 27 triệu cổ phiếu từ 27/11 đến 18/12. Thành viên HĐQT DXG đăng ký mua 15 triệu cổ phiếu đến 02/12; con gái Chủ tịch HĐQT NKG đăng ký mua 5 triệu cổ phiếu đến 16/12. Đăng ký chưa chắc được thực hiện hết.",
+   "chart_title": "Đăng ký mua của cổ đông lớn, nội bộ",
+   "chart_sub": "Đơn vị: triệu cổ phiếu, theo thông báo trên SSI",
+   "rows": [
+    {"sym": "MBB", "sub": "Mua · 27/11–18/12", "val": 27, "label": "27"},
+    {"sym": "DXG", "sub": "Mua · đến 02/12", "val": 15, "label": "15"},
+    {"sym": "NKG", "sub": "Mua · đến 16/12", "val": 5, "label": "5"}
+   ]
+  }
+ ]
+}
