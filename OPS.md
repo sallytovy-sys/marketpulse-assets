@@ -9,7 +9,7 @@
 - Mỗi bài chỉ đăng 1 lần trên mỗi kênh. Lỗi (kể cả Instagram "flagged as potential spam", "unknown error") thì KHÔNG đăng lại, báo Sally.
 
 ## 1. Cấu trúc thư mục một bài ("bài sẵn sàng")
-`<YYYY-MM-DD>/<slot>/` với slot ∈ sang, chieu (ảnh nằm ngay `<YYYY-MM-DD>/` cho bài chiều), toi, nen, pa. Bài sẵn sàng khi có đủ:
+`<YYYY-MM-DD>/<slot>/` với slot ∈ sang, ptcp, chieu (ảnh nằm ngay `<YYYY-MM-DD>/` cho bài chiều), toi, nen, pa. Bài sẵn sàng khi có đủ:
 - ảnh slide (`mp_*.png`), `story.jpg`, `caption_ig.txt`, `caption_fb.txt`, file dữ liệu (`data.json` / `data_phien.json`) và `story.json`.
 - Chuyện F0: ảnh trong `chuyen-f0/tap<N>/` (tap<N>_1..6.png, story.jpg), caption và altText trong `chuyen-f0/queue.json`.
 
@@ -37,6 +37,8 @@
 | 17:47 | Hằng ngày | CHUẨN BỊ tin tối hôm nay (§5.3), không đụng Buffer | toi |
 | 18:58 | Hằng ngày | ĐĂNG tin tối đã chuẩn bị | toi |
 | 20:43 | CN–T5 | CHUẨN BỊ bài sáng của phiên kế tiếp (§5.1), không đụng Buffer | sang |
+| 20:23 | T2–T6 | SÀNG LỌC + CHUẨN BỊ phân tích cổ phiếu (§5.6), không đụng Buffer | ptcp |
+| 20:58 | T2–T6 | ĐĂNG phân tích cổ phiếu nếu đã chuẩn bị (lúc 21:00) | ptcp |
 | 20:13 | T6 | CHUẨN BỊ 4 bài kỹ thuật T7 + CN (§5.4), không đụng Buffer | nen, pa |
 Mỗi lần CHUẨN BỊ xong: báo Sally (tiêu đề, nội dung chính, đường dẫn thư mục) để Sally xem trước; Sally muốn sửa thì sửa trong repo trước giờ đăng.
 
@@ -72,3 +74,11 @@ Mỗi lần CHUẨN BỊ xong: báo Sally (tiêu đề, nội dung chính, đư�
 ### 5.5 Chuyện F0
 - Chỉ đăng tập trong chuyen-f0/queue.json có date = hôm nay, status = pending; caption ig/fb và alt lấy nguyên văn; story là chuyen-f0/tap<N>/story.jpg (thiếu thì `tools/story.py chuyen-f0/tap<N>/tap<N>_1.png chuyen-f0/tap<N>/story.jpg --kind f0`). Đăng xong đổi status = posted, push.
 - Không tự viết tập mới. Hàng chờ còn ≤ 2 ngày thì nhắc Sally duyệt tập mới.
+
+### 5.6 Phân tích cổ phiếu "🔍 PHÂN TÍCH CỔ PHIẾU" (XANH DƯƠNG, `tools/ptcp/`)
+- Tần suất: tối đa 3 bài/tuần (T2–T6), mục tiêu 2. Đếm bài tuần này bằng thư mục `*/ptcp/` có từ thứ Hai. Đã đủ 3 thì bỏ qua. Không lặp lại cùng mã trong 4 tuần.
+- Sàng lọc sau phiên (HOSE, cả tăng và giảm): marketdata_list_top_stocks topIncreaseByPercent / topDecreaseByPercent range 1d và 1w; chỉ xét mã có thanh khoản bình quân ≥ 20 tỷ đồng/phiên. Đạt chuẩn khi: biến động ≥ 15% trong ≤ 5 phiên, HOẶC khối lượng phiên ≥ 5 lần trung bình 20 phiên kèm biến động ≥ 5%. Không mã nào đạt thì KHÔNG làm (trừ thứ Năm/thứ Sáu khi tuần mới có 0–1 bài: chọn mã nổi bật nhất có thanh khoản ≥ 20 tỷ).
+- Dữ liệu: marketdata_list_stock_daily_data (3 tháng), marketdata_list_company_news (1 tháng, để giải thích nguyên nhân; không có tin thì nói thẳng), fundamental_list_income_summary (7 quý), fundamental_list_financial_ratios (EPS, BVPS, ROE/ROA TTM). P/E, P/B tính lại theo giá đóng cửa mới nhất.
+- Dựng: sửa `tools/ptcp/data.py` (OHLCV), các vùng/nhãn trong `charts.py`, chữ trong `slides.py`; story.jpg = slide 1 trên nền #0F1A33 1080×1920 kèm "PHÂN TÍCH CỔ PHIẾU MỚI". Mở ảnh kiểm tra chữ chồng chữ trước khi lưu.
+- Caption: "🔍 PHÂN TÍCH CỔ PHIẾU | <MÃ> <±x%> <TIÊU ĐỀ IN HOA>" · 4 đoạn ①–④ · "👉 3 điều cần theo dõi" · câu hỏi · Nguồn SSI · "⚠️ Bài viết chỉ nhằm mục đích thông tin, không phải khuyến nghị đầu tư." · #MarketPulse #<MÃ> #PhanTichCoPhieu #ChungKhoan. Lưu `<YYYY-MM-DD>/ptcp/`.
+- Kiểm tra số liệu trước khi lưu: mọi % tính lại bằng code, không nói "trần" nếu giá đóng cửa chưa bằng giá trần.

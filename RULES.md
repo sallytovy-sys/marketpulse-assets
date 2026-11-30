@@ -33,6 +33,11 @@ Chủ kênh: Sally. Chốt ngày 19/11/2026. Chỉ chủ kênh được thay đ�
 - T7–CN: 8h45 Học nến Nhật, 16h05 Price Action, story 5 phút sau (`tools/story.py --kind ta`). Thứ tự bài theo tools/ta_curriculum.json.
 - Mỗi bài có ví dụ THẬT từ dữ liệu SSI (VN-Index hoặc cổ phiếu VN30), kiểm tra đúng điều kiện mô hình bằng số OHLC; nêu cả kết quả sau đó (kể cả khi tín hiệu thất bại). Kiến thức tham khảo, không khuyến nghị mua/bán, không nói "nên mua/bán".
 
+### Phân tích cổ phiếu (Sally duyệt 30/11/2026)
+- "🔍 PHÂN TÍCH CỔ PHIẾU": 6 slide 1080×1350 XANH DƯƠNG #1D5FD1, slide 1 nền tối #0F1A33 (hook: % biến động lớn + câu hỏi). Slide 2 price action (nến ngày ~3 tháng, vùng hỗ trợ/kháng cự), 3 khối lượng lịch sử (so với trung bình), 4 lợi nhuận theo quý + 2 thẻ số, 5 định giá & hiệu quả (P/E, P/B, ROE, ROA), 6 "3 điều MarketPulse theo dõi tiếp" + câu hỏi kéo bình luận. Mẫu: `2026-11-30/ptcp/`, code `tools/ptcp/`.
+- Đăng 21:00 T2–T6, 2–3 bài/tuần tùy thị trường; chỉ làm khi có mã biến động lớn (tăng HOẶC giảm).
+- KHÔNG khuyến nghị mua/bán, KHÔNG giá mục tiêu, KHÔNG dự báo giá/khối lượng bằng con số; chỉ nêu kịch bản để theo dõi. Mọi slide có "Không phải khuyến nghị đầu tư".
+
 ## 2. Quy tắc thay đổi: PHẢI XÁC NHẬN TRƯỚC KHI TỰ ĐỘNG ĐĂNG
 - Mọi thay đổi về thiết kế (màu, font, bố cục, số slide, kích thước), cấu trúc nội dung, mẫu caption, giờ đăng hay kênh đăng
   đều phải được Sally xem bản mẫu và XÁC NHẬN trước. Chưa xác nhận thì lịch tự động vẫn dùng thiết kế đã khóa ở mục 1.
