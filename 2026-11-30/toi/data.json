@@ -1,0 +1,52 @@
+{
+ "tag": "3011",
+ "date": "30/11/2026",
+ "source": "Nguồn: CBTT HoSE, CafeF, VnEconomy, Vietstock, SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Hai · 30/11/2026",
+   "headline": "Hòa Phát lập công ty nguyên vật liệu 100 tỷ, giao con trai ông Trần Đình Long quản lý vốn",
+   "bullets": [
+    "Ông Trần Vũ Minh (SN 1996) đại diện toàn bộ 99,9 tỷ đồng vốn góp của HPG",
+    "Gia đình Chủ tịch nắm 35,573% vốn Hòa Phát",
+    "Lệnh lớn chờ thực hiện: MBB, TCI, CKG"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Câu chuyện doanh nghiệp · HPG",
+   "headline": "Hai công ty con mới trong tháng 11",
+   "items": [
+    ["7/10 – 28/10/2026", "Ông Trần Vũ Minh mua 10 triệu cp HPG, trên tổng 50 triệu cp đã đăng ký (lý do: thị trường chưa phù hợp)."],
+    ["13/11/2026", "HĐQT duyệt lập CTCP Năng lượng Tái tạo Hòa Phát, vốn 650 tỷ; HPG góp 649,87 tỷ (99,98%). Đại diện vốn: PTGĐ Trần Thị Thu Hiền."],
+    ["26/11/2026", "HĐQT duyệt lập CTCP Nguyên vật liệu Hòa Phát, vốn 100 tỷ; HPG góp 99,9 tỷ (99,9%). Đại diện vốn: ông Trần Vũ Minh."],
+    ["30/11/2026", "HPG đóng cửa 20.050 đồng (+0,75%)."]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Câu chuyện doanh nghiệp · HPG",
+   "headline": "Gia đình Chủ tịch nắm bao nhiêu?",
+   "rows": [
+    ["Cổ đông", "Số cổ phiếu", "Tỷ lệ"],
+    ["Ông Trần Đình Long", "≈ 2,18 tỷ", "25,797%"],
+    ["Bà Vũ Thị Hiền (vợ)", "580,8 triệu", "6,879%"],
+    ["Ông Trần Vũ Minh (con trai)", "≈ 240,6 triệu", "2,85%"],
+    ["Cty Đại Phong (ông Minh là GĐ)", "≈ 4 triệu", "0,047%"],
+    ["Tổng nhóm liên quan", "≈ 3,003 tỷ", "35,573%"]
+   ],
+   "note": "Công ty Nguyên vật liệu Hòa Phát đặt trụ sở tại 66 Nguyễn Du (Hà Nội), hoạt động đầu tư, sản xuất, kinh doanh nguyên liệu, vật liệu của tập đoàn. Chủ tịch HĐQT HPG có quyền thay đổi người đại diện vốn (theo CafeF, CafeBiz, VnEconomy 27–29/11)."
+  },
+  {
+   "type": "deals",
+   "title": "Lệnh lớn đang chờ thực hiện",
+   "headline": "Ai đang đăng ký mua/bán?",
+   "items": [
+    {"sym": "MBB", "action": "MUA", "qty": "27 triệu cp", "who": "Tập đoàn Viettel, cổ đông lớn, mua trong đợt chào bán riêng lẻ của MB, giá 15.090 đồng/cp", "time": "27/11 – 18/12/2026", "note": "Đang nắm 14,702%"},
+    {"sym": "TCI", "action": "BÁN", "qty": "5,8 triệu cp", "who": "Sài Gòn 3 Capital, cổ đông lớn nhất, công ty mẹ của Chứng khoán Thành Công", "time": "1/12 – 30/12/2026", "note": "Từ trên 54% xuống 49%"},
+    {"sym": "CKG", "action": "BÁN", "qty": "3,2 triệu cp", "who": "Ông Trần Thọ Thắng, cựu Chủ tịch, nay là TV HĐQT Tập đoàn CIC", "time": "2/12 – 31/12/2026", "note": "Còn ≈ 5,7 triệu cp (3,5%)"}
+   ]
+  }
+ ]
+}
