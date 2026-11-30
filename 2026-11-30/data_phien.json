@@ -1,0 +1,59 @@
+{
+ "date": "30/11/2026",
+ "tag": "3011",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index giảm nhẹ 1,26 điểm, VN30 vẫn tăng 0,45%",
+   "body": "VN-Index giảm 0,08% về 1.652,64 điểm, dao động trong biên 1.638,18–1.666,50 điểm. Khối lượng khớp khoảng 358 triệu cổ phiếu, giảm 22% so với phiên 27/11; 15/24 mã thanh khoản lớn trên HOSE tăng giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 30/11, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "+1.700 đ", "val": 3.81, "label": "+3,81%"},
+    {"sym": "BID", "sub": "+850 đ", "val": 2.90, "label": "+2,90%"},
+    {"sym": "VIC", "sub": "−5.000 đ", "val": 2.13, "label": "−2,13%"},
+    {"sym": "VHM", "sub": "−900 đ", "val": 1.52, "label": "−1,52%"},
+    {"sym": "VN-Index", "sub": "−1,26 điểm", "val": 0.08, "label": "−0,08%"}
+   ]
+  },
+  {
+   "headline": "PVD tăng 3,93%, FPT tăng 3,81%",
+   "body": "PVD lên 17.200 đồng, FPT lên 46.300 đồng và dẫn đầu HOSE về giá trị khớp với khoảng 800,9 tỷ đồng. BID, VNM và VCI cũng nằm trong nhóm tăng mạnh nhất 24 mã thanh khoản cao trên HOSE.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 30/11, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "PVD", "sub": "+650 đ", "val": 3.93, "label": "+3,93%"},
+    {"sym": "FPT", "sub": "+1.700 đ", "val": 3.81, "label": "+3,81%"},
+    {"sym": "BID", "sub": "+850 đ", "val": 2.90, "label": "+2,90%"},
+    {"sym": "VNM", "sub": "+1.500 đ", "val": 2.86, "label": "+2,86%"},
+    {"sym": "VCI", "sub": "+400 đ", "val": 2.20, "label": "+2,20%"}
+   ]
+  },
+  {
+   "headline": "VIC giảm 2,13%, MSN và VHM cùng giảm",
+   "body": "VIC giảm 5.000 đồng về 230.000 đồng, khớp khoảng 571,8 tỷ đồng. MSN đóng cửa ở mức thấp nhất phiên 67.700 đồng. 7/24 mã giảm giá, VIX và HDB đứng giá tham chiếu.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 30/11, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VIC", "sub": "−5.000 đ", "val": 2.13, "label": "−2,13%"},
+    {"sym": "MSN", "sub": "−1.200 đ", "val": 1.74, "label": "−1,74%"},
+    {"sym": "VHM", "sub": "−900 đ", "val": 1.52, "label": "−1,52%"},
+    {"sym": "BSR", "sub": "−300 đ", "val": 1.24, "label": "−1,24%"},
+    {"sym": "MSB", "sub": "−200 đ", "val": 1.22, "label": "−1,22%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 32 tỷ đồng, VIC bị bán mạnh nhất",
+   "body": "VIC bị bán ròng 229,6 tỷ đồng, VCB 44,6 tỷ đồng, MSN 43,4 tỷ đồng. Chiều mua, VPB được mua ròng 94,6 tỷ đồng, FPT 92,8 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 30/11, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VIC", "sub": "Bán ròng", "val": 229.6, "label": "−229,6"},
+    {"sym": "VPB", "sub": "Mua ròng", "val": 94.6, "label": "+94,6"},
+    {"sym": "FPT", "sub": "Mua ròng", "val": 92.8, "label": "+92,8"},
+    {"sym": "TCB", "sub": "Mua ròng", "val": 60.8, "label": "+60,8"},
+    {"sym": "VNM", "sub": "Mua ròng", "val": 55.0, "label": "+55,0"}
+   ]
+  }
+ ]
+}
