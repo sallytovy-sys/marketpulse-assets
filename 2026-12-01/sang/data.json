@@ -1,0 +1,59 @@
+{
+ "date": "01/12/2026",
+ "tag": "VIC",
+ "source": "Nguồn: SSI · BCTC quý 3/2026 (chưa kiểm toán), giá phiên 30/11/2026",
+ "kind": "sang",
+ "slides": [
+  {
+   "headline": "VIC: lợi nhuận cổ đông mẹ quý 3 gấp gần 35 lần cùng kỳ",
+   "body": "Quý 3/2026, Vingroup (VIC) đạt 150.579 tỷ đồng doanh thu thuần, tăng 284,8% so với cùng kỳ. Lợi nhuận thuộc cổ đông công ty mẹ đạt 22.354 tỷ đồng, gấp 34,9 lần mức 640 tỷ của quý 3/2025. Lợi nhuận gộp chuyển từ âm 7.290 tỷ lên 49.447 tỷ đồng.",
+   "chart_title": "Quý 3/2026 so với quý 3/2025",
+   "chart_sub": "Mức thay đổi so với cùng kỳ, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "LN mẹ", "sub": "22.354 tỷ", "val": 3392, "label": "×34,9"},
+    {"sym": "LNST", "sub": "22.760 tỷ", "val": 652.3, "label": "+652,3%"},
+    {"sym": "LNTT", "sub": "29.936 tỷ", "val": 643.9, "label": "+643,9%"},
+    {"sym": "DT thuần", "sub": "150.579 tỷ", "val": 284.8, "label": "+284,8%"}
+   ]
+  },
+  {
+   "headline": "9 tháng 2026, VIC lãi 38.342 tỷ đồng, gấp 3,4 lần cả năm 2025",
+   "body": "Lợi nhuận cổ đông công ty mẹ lũy kế 9 tháng tăng 474,2% so với cùng kỳ; doanh thu 9 tháng tăng 119,6% lên 372.499 tỷ đồng. Lợi nhuận quý 3 cũng tăng 156,6% so với quý 2/2026, cao nhất trong 8 quý gần đây theo dữ liệu SSI.",
+   "chart_title": "Lợi nhuận cổ đông công ty mẹ theo quý",
+   "chart_sub": "Đơn vị: tỷ đồng, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "Q3/2026", "sub": "", "val": 22354, "label": "22.354"},
+    {"sym": "Q2/2026", "sub": "", "val": 8712, "label": "8.712"},
+    {"sym": "Q1/2026", "sub": "", "val": 7276, "label": "7.276"},
+    {"sym": "Q4/2025", "sub": "", "val": 4672, "label": "4.672"},
+    {"sym": "Q3/2025", "sub": "", "val": 640, "label": "640"},
+    {"sym": "Q2/2025", "sub": "", "val": -941, "label": "−941"}
+   ]
+  },
+  {
+   "headline": "ROE 12 tháng tăng từ 6,2% lên 26,1%; P/E vẫn khoảng 41 lần",
+   "body": "Với giá đóng cửa 230.000 đồng (phiên 30/11) và EPS 12 tháng gần nhất 5.557 đồng, P/E của VIC khoảng 41,4 lần, P/B khoảng 9,2 lần. Biên lợi nhuận gộp 12 tháng tăng từ 10,6% lên 26,6%.",
+   "chart_title": "ROE 12 tháng gần nhất tại các kỳ báo cáo",
+   "chart_sub": "Đơn vị: %, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "Q3/2026", "sub": "", "val": 26.1, "label": "26,1%"},
+    {"sym": "Q2/2026", "sub": "", "val": 13.9, "label": "13,9%"},
+    {"sym": "Q1/2026", "sub": "", "val": 7.9, "label": "7,9%"},
+    {"sym": "Q3/2025", "sub": "", "val": 6.2, "label": "6,2%"}
+   ]
+  },
+  {
+   "headline": "Tổng nợ phải trả của VIC bằng 5,85 lần vốn chủ sở hữu",
+   "body": "Tại quý 3/2026, nợ phải trả chiếm 85,4% tổng tài sản của VIC, hệ số thanh toán hiện hành 1,26 lần. Phiên 30/11, VIC giảm 2,13% về 230.000 đồng, khối ngoại bán ròng khoảng 229,6 tỷ đồng.",
+   "chart_title": "Tổng nợ phải trả / vốn chủ sở hữu",
+   "chart_sub": "Đơn vị: lần, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "Q3/2026", "sub": "", "val": 5.85, "label": "5,85"},
+    {"sym": "Q2/2026", "sub": "", "val": 5.83, "label": "5,83"},
+    {"sym": "Q1/2026", "sub": "", "val": 6.67, "label": "6,67"},
+    {"sym": "Q3/2025", "sub": "", "val": 5.72, "label": "5,72"},
+    {"sym": "Q3/2024", "sub": "", "val": 3.82, "label": "3,82"}
+   ]
+  }
+ ]
+}
