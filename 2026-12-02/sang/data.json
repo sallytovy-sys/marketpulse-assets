@@ -1,0 +1,60 @@
+{
+ "date": "02/12/2026",
+ "tag": "STB",
+ "source": "Nguồn: SSI · BCTC quý 3/2026",
+ "kind": "sang",
+ "slides": [
+  {
+   "headline": "STB: P/E khoảng 88 lần, cao gấp hơn 11 lần một năm trước",
+   "body": "Với giá đóng cửa 71.400 đồng (phiên 01/12, tăng 4,23%) và EPS 12 tháng gần nhất 809 đồng, P/E của Sacombank (STB) khoảng 88,2 lần. Ngày 01/12/2025, P/E theo dữ liệu SSI chỉ khoảng 7,5 lần.",
+   "chart_title": "P/E của STB tại một số thời điểm",
+   "chart_sub": "Đơn vị: lần, theo dữ liệu SSI (01/12/26 tính theo giá đóng cửa)",
+   "rows": [
+    {"sym": "01/12/26", "sub": "", "val": 88.2, "label": "88,2"},
+    {"sym": "27/10/26", "sub": "", "val": 83.3, "label": "83,3"},
+    {"sym": "26/10/26", "sub": "", "val": 41.4, "label": "41,4"},
+    {"sym": "30/07/26", "sub": "", "val": 29.2, "label": "29,2"},
+    {"sym": "30/01/26", "sub": "", "val": 9.7, "label": "9,7"},
+    {"sym": "01/12/25", "sub": "", "val": 7.5, "label": "7,5"}
+   ]
+  },
+  {
+   "headline": "P/E tăng vọt chủ yếu vì EPS 12 tháng giảm 87,6%",
+   "body": "EPS 12 tháng của STB giảm từ 6.519 đồng (quý 3/2025) xuống 809 đồng (quý 3/2026). Khoản lỗ sau thuế 2.752 tỷ đồng của quý 4/2025 vẫn nằm trong 12 tháng gần nhất, kéo EPS xuống thấp và đẩy P/E lên cao.",
+   "chart_title": "EPS 12 tháng gần nhất tại các kỳ báo cáo",
+   "chart_sub": "Đơn vị: đồng/cổ phiếu, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "Q3/2025", "sub": "", "val": 6519, "label": "6.519"},
+    {"sym": "Năm 2025", "sub": "", "val": 3150, "label": "3.150"},
+    {"sym": "Q1/2026", "sub": "", "val": 2454, "label": "2.454"},
+    {"sym": "Q2/2026", "sub": "", "val": 1634, "label": "1.634"},
+    {"sym": "Q3/2026", "sub": "", "val": 809, "label": "809"}
+   ]
+  },
+  {
+   "headline": "P/B khoảng 2,1 lần trong khi ROE 12 tháng còn 2,5%",
+   "body": "Giá trị sổ sách mỗi cổ phiếu khoảng 34.021 đồng, nên P/B của STB khoảng 2,10 lần (phiên 01/12), cao hơn mức 1,47 lần ngày 01/12/2025. ROE 12 tháng giảm từ 20,9% (quý 3/2025) xuống 2,5% (quý 3/2026).",
+   "chart_title": "ROE 12 tháng gần nhất tại các kỳ báo cáo",
+   "chart_sub": "Đơn vị: %, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "Q3/2025", "sub": "", "val": 20.9, "label": "20,9%"},
+    {"sym": "Năm 2025", "sub": "", "val": 10.3, "label": "10,3%"},
+    {"sym": "Q1/2026", "sub": "", "val": 7.6, "label": "7,6%"},
+    {"sym": "Q2/2026", "sub": "", "val": 5.0, "label": "5,0%"},
+    {"sym": "Q3/2026", "sub": "", "val": 2.5, "label": "2,5%"}
+   ]
+  },
+  {
+   "headline": "SSI Research chấm STB 90/100 điểm kỹ thuật, 21/100 điểm cơ bản",
+   "body": "Điểm kỹ thuật (TA) của STB đạt 90/100, sức mạnh giá và dòng tiền cùng đạt 5/5 sao; điểm cơ bản (FA) chỉ 21/100. Phiên 01/12, STB khớp 5,45 triệu cổ phiếu, gấp 7,7 lần phiên 30/11. Điểm của SSI là thứ hạng tương đối, không phải khuyến nghị.",
+   "chart_title": "Điểm đánh giá của SSI Research",
+   "chart_sub": "Điểm thang 100; sao thang 5, xếp hạng tương đối",
+   "rows": [
+    {"sym": "TA", "sub": "Phân tích kỹ thuật", "val": 90, "label": "90/100"},
+    {"sym": "Giá", "sub": "Sức mạnh giá", "val": 100, "label": "5/5 sao"},
+    {"sym": "Dòng tiền", "sub": "Chỉ tiêu TA", "val": 100, "label": "5/5 sao"},
+    {"sym": "FA", "sub": "Phân tích cơ bản", "val": 21, "label": "21/100"}
+   ]
+  }
+ ]
+}
