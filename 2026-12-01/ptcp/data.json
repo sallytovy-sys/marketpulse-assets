@@ -1,0 +1,10 @@
+{"kind":"ptcp","symbol":"HDC","date":"01/12/2026","title":"HDC −15,6% SAU 5 PHIÊN: VỀ LẠI NỀN CŨ, GIỮ ĐƯỢC KHÔNG?",
+ "screen":{"rule":"biến động ≥15% trong ≤5 phiên","close_23_11":12800,"close_01_12":10800,"pct":-15.625,"avg_value_20d_ty":41.4,
+  "floor_check":{"25/11":{"ref":12800,"floor":11950,"close":11950},"26/11":{"ref":11950,"floor":11150,"close":11150}}},
+ "price":{"peak_close":13300,"peak_date":"09/11","rally_start":10450,"support":[10000,10450],"resistance":[12500,13300]},
+ "volume":{"avg20_to_23_11":3323980,"v_26_11":7354100,"ratio":2.21},
+ "npat_parent_ty":{"Q1/25":13.6,"Q2/25":57.9,"Q3/25":537.9,"Q4/25":29.7,"Q1/26":57.4,"Q2/26":43.2,"Q3/26":62.6},
+ "9m2026":{"net_revenue_ty":459.1,"net_revenue_yoy":63.3,"npat_parent_ty":163.2,"npat_parent_yoy":-73.2},
+ "valuation":{"eps_ttm":839.9,"bvps":12936,"pe":12.86,"pb":0.835,"roe_ttm":0.0659,"roa_ttm":0.0331},
+ "news":"25/11 HOSE: HĐQT điều chỉnh ngày ĐKCC chuyển đổi đợt 1 trái phiếu HDC425001; không có tin giải thích trực tiếp diễn biến giá",
+ "source":"SSI MCP: top_stocks, stock_daily_data, company_news, income_summary, financial_ratios"}
