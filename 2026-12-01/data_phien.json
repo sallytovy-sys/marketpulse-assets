@@ -1,0 +1,59 @@
+{
+ "date": "01/12/2026",
+ "tag": "0112",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index tăng hơn 23 điểm, đóng cửa ở mức cao nhất phiên",
+   "body": "VN-Index tăng 1,42% lên 1.676,07 điểm, VN30 tăng 1,36%. Khối lượng khớp khoảng 424 triệu cổ phiếu, tăng 18% so với phiên 30/11; 17/24 mã thanh khoản lớn trên HOSE tăng giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 01/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "TCB", "sub": "+1.250 đ", "val": 6.14, "label": "+6,14%"},
+    {"sym": "VIC", "sub": "+7.000 đ", "val": 3.04, "label": "+3,04%"},
+    {"sym": "VN-Index", "sub": "+23,43 điểm", "val": 1.42, "label": "+1,42%"},
+    {"sym": "VHM", "sub": "+800 đ", "val": 1.37, "label": "+1,37%"},
+    {"sym": "FPT", "sub": "−700 đ", "val": 1.51, "label": "−1,51%"}
+   ]
+  },
+  {
+   "headline": "TCB tăng 6,14%, dẫn đầu HOSE về giá trị khớp",
+   "body": "TCB lên 21.600 đồng với khoảng 815,5 tỷ đồng khớp lệnh, cao nhất HOSE. STB tăng 4,23%, VIC tăng 3,04% lên 237.000 đồng; MSN và MBB cũng nằm trong nhóm tăng mạnh nhất 24 mã thanh khoản cao.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 01/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "TCB", "sub": "+1.250 đ", "val": 6.14, "label": "+6,14%"},
+    {"sym": "STB", "sub": "+2.900 đ", "val": 4.23, "label": "+4,23%"},
+    {"sym": "VIC", "sub": "+7.000 đ", "val": 3.04, "label": "+3,04%"},
+    {"sym": "MSN", "sub": "+1.800 đ", "val": 2.66, "label": "+2,66%"},
+    {"sym": "MBB", "sub": "+400 đ", "val": 2.19, "label": "+2,19%"}
+   ]
+  },
+  {
+   "headline": "Chỉ 4/24 mã lớn giảm giá, FPT giảm 1,51%",
+   "body": "FPT giảm 700 đồng về 45.600 đồng sau phiên tăng 3,81% hôm qua. BSR, MWG và HDB giảm nhẹ hơn; VNM, BID và VJC đứng giá tham chiếu.",
+   "chart_title": "5 cổ phiếu diễn biến kém nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 01/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "−700 đ", "val": 1.51, "label": "−1,51%"},
+    {"sym": "BSR", "sub": "−300 đ", "val": 1.26, "label": "−1,26%"},
+    {"sym": "MWG", "sub": "−400 đ", "val": 0.57, "label": "−0,57%"},
+    {"sym": "HDB", "sub": "−50 đ", "val": 0.23, "label": "−0,23%"},
+    {"sym": "VNM", "sub": "Đứng giá", "val": 0, "label": "0,00%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 272 tỷ đồng, TCB dẫn đầu",
+   "body": "TCB được mua ròng 113,9 tỷ đồng, MBB 105,6 tỷ đồng, VIC 79,1 tỷ đồng. Chiều bán, VPB bị bán ròng 93,3 tỷ đồng, FPT 90,0 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 01/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "TCB", "sub": "Mua ròng", "val": 113.9, "label": "+113,9"},
+    {"sym": "MBB", "sub": "Mua ròng", "val": 105.6, "label": "+105,6"},
+    {"sym": "VPB", "sub": "Bán ròng", "val": 93.3, "label": "−93,3"},
+    {"sym": "FPT", "sub": "Bán ròng", "val": 90.0, "label": "−90,0"},
+    {"sym": "VIC", "sub": "Mua ròng", "val": 79.1, "label": "+79,1"}
+   ]
+  }
+ ]
+}
