@@ -1,0 +1,113 @@
+{
+ "tag": "0112",
+ "date": "01/12/2026",
+ "source": "Nguồn: CBTT HNX/HoSE, Vietstock, Tin nhanh Chứng khoán, SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Ba · 01/12/2026",
+   "headline": "Minh Phú: cổ phiếu về vùng thấp nhất năm, anh trai Chủ tịch đăng ký gom 2 triệu cp",
+   "bullets": [
+    "MPC đóng cửa 13.000 đồng, giảm 33% so với đỉnh 19.400 đồng cuối tháng 2",
+    "Quý III/2026: doanh thu +25%, lãi cổ đông công ty mẹ −45%",
+    "Lệnh lớn chờ thực hiện: HPI, PVI, EVE"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Câu chuyện doanh nghiệp · MPC",
+   "headline": "Một năm đi xuống của \"vua tôm\"",
+   "items": [
+    [
+     "27/02/2026",
+     "MPC đóng cửa 19.400 đồng, cao nhất năm 2026 (SSI)."
+    ],
+    [
+     "Tháng 10/2026",
+     "Phó TGĐ Chu Hồng Hà đăng ký bán 275 nghìn cp nhưng không bán được (theo Vietstock)."
+    ],
+    [
+     "5/11/2026",
+     "BCTC quý III: lãi cổ đông công ty mẹ 122,8 tỷ, giảm 45%."
+    ],
+    [
+     "26/11/2026",
+     "Đóng cửa 12.500 đồng, thấp nhất 12 tháng (SSI)."
+    ],
+    [
+     "30/11/2026",
+     "Anh ruột Chủ tịch Chu Thị Bình đăng ký mua 2 triệu cp (CBTT HNX)."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Câu chuyện doanh nghiệp · MPC",
+   "headline": "Bán nhiều hơn, lãi ít đi",
+   "rows": [
+    [
+     "Chỉ tiêu (tỷ đồng)",
+     "Quý III/2026",
+     "So cùng kỳ"
+    ],
+    [
+     "Doanh thu thuần",
+     "4.742",
+     "+25%"
+    ],
+    [
+     "Lợi nhuận gộp",
+     "521",
+     "−13%"
+    ],
+    [
+     "Lãi cổ đông công ty mẹ",
+     "123",
+     "−45%"
+    ],
+    [
+     "Doanh thu 9 tháng",
+     "12.297",
+     "+20%"
+    ],
+    [
+     "Lãi CĐ công ty mẹ 9 tháng",
+     "523",
+     "+30%"
+    ]
+   ],
+   "note": "Ông An đang nắm 420.320 cp (0,1%), đăng ký mua 2 triệu cp từ 10/12/2026 đến 8/1/2027, mục đích \"tài chính cá nhân\"; nếu xong sẽ nắm khoảng 2,42 triệu cp (≈0,6%). Bà Chu Thị Bình (Chủ tịch HĐQT kiêm Phó TGĐ) nắm 70.371.660 cp (17,54%). Theo giá 13.000 đồng (phiên 01/12), lô 2 triệu cp trị giá khoảng 26 tỷ đồng."
+  },
+  {
+   "type": "deals",
+   "title": "Lệnh lớn đang chờ thực hiện",
+   "headline": "Ai đang đăng ký mua/bán?",
+   "items": [
+    {
+     "sym": "HPI",
+     "action": "BÁN",
+     "qty": "20 triệu cp",
+     "who": "CTCP Đầu tư Xây dựng Tuấn Lộc bán toàn bộ vốn tại KCN Hiệp Phước; 2 TV HĐQT HPI là người liên quan",
+     "time": "2/12 – 25/12/2026",
+     "note": "Đang nắm 33,33%"
+    },
+    {
+     "sym": "PVI",
+     "action": "MUA",
+     "qty": "250 nghìn cp",
+     "who": "HDI Global SE, cổ đông lớn, liên quan đến Phó Chủ tịch HĐQT Duong Thanh Danh Francois",
+     "time": "1/12 – 30/12/2026",
+     "note": "Đang nắm 42,38%"
+    },
+    {
+     "sym": "EVE",
+     "action": "BÁN",
+     "qty": "≈ 298 nghìn cp",
+     "who": "Ông Cho Yong Hwan, TV HĐQT Everpia (đã có đơn từ nhiệm), bán toàn bộ",
+     "time": "4/12 – 31/12/2026",
+     "note": "≈ 0,71% vốn"
+    }
+   ]
+  }
+ ]
+}
