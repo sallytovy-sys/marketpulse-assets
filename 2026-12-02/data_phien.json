@@ -1,0 +1,59 @@
+{
+ "date": "02/12/2026",
+ "tag": "0212",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index đảo chiều giảm 6,33 điểm, lùi xuống dưới mốc 1.670",
+   "body": "VN-Index có lúc lên 1.689,23 điểm nhưng đóng cửa giảm 0,38% về 1.669,74 điểm; VN30 giảm 0,72%. Khối lượng khớp khoảng 398 triệu cổ phiếu, thấp hơn 6% so với phiên 01/12; 17/24 mã thanh khoản lớn trên HOSE giảm giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 02/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VPB", "sub": "−600 đ", "val": 2.90, "label": "−2,90%"},
+    {"sym": "TCB", "sub": "−400 đ", "val": 1.85, "label": "−1,85%"},
+    {"sym": "VCB", "sub": "−800 đ", "val": 1.59, "label": "−1,59%"},
+    {"sym": "VN-Index", "sub": "−6,33 điểm", "val": 0.38, "label": "−0,38%"},
+    {"sym": "VIC", "sub": "+700 đ", "val": 0.30, "label": "+0,30%"}
+   ]
+  },
+  {
+   "headline": "Chỉ 5/24 mã lớn tăng giá, ACB tăng 2,78%",
+   "body": "ACB lên 20.350 đồng với khoảng 394,4 tỷ đồng khớp lệnh, gấp hơn 3 lần phiên 01/12. VNM tăng 0,56%, VIC tăng 0,30% lên 237.700 đồng; STB chỉ tăng 0,14% nhưng dẫn đầu HOSE về giá trị khớp với khoảng 615,3 tỷ đồng.",
+   "chart_title": "5 cổ phiếu diễn biến tốt nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 02/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "ACB", "sub": "+550 đ", "val": 2.78, "label": "+2,78%"},
+    {"sym": "VNM", "sub": "+300 đ", "val": 0.56, "label": "+0,56%"},
+    {"sym": "VIC", "sub": "+700 đ", "val": 0.30, "label": "+0,30%"},
+    {"sym": "CTG", "sub": "+50 đ", "val": 0.17, "label": "+0,17%"},
+    {"sym": "STB", "sub": "+100 đ", "val": 0.14, "label": "+0,14%"}
+   ]
+  },
+  {
+   "headline": "VPB giảm 2,90%, TCB lùi lại sau phiên tăng 6,14%",
+   "body": "VPB giảm 600 đồng về 20.100 đồng, mạnh nhất trong 24 mã thanh khoản cao. MSN, VCI, TCB và VCB cùng giảm 1,6–1,9%; TCB về 21.200 đồng sau phiên tăng 6,14% hôm qua.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 02/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VPB", "sub": "−600 đ", "val": 2.90, "label": "−2,90%"},
+    {"sym": "MSN", "sub": "−1.300 đ", "val": 1.87, "label": "−1,87%"},
+    {"sym": "VCI", "sub": "−350 đ", "val": 1.86, "label": "−1,86%"},
+    {"sym": "TCB", "sub": "−400 đ", "val": 1.85, "label": "−1,85%"},
+    {"sym": "VCB", "sub": "−800 đ", "val": 1.59, "label": "−1,59%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 105 tỷ đồng, STB bị bán mạnh nhất",
+   "body": "STB bị bán ròng 126,0 tỷ đồng, VCB 74,8 tỷ đồng. Chiều mua, VIC được mua ròng 47,8 tỷ đồng, TCB 39,2 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 02/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "STB", "sub": "Bán ròng", "val": 126.0, "label": "−126,0"},
+    {"sym": "VCB", "sub": "Bán ròng", "val": 74.8, "label": "−74,8"},
+    {"sym": "VIC", "sub": "Mua ròng", "val": 47.8, "label": "+47,8"},
+    {"sym": "TCB", "sub": "Mua ròng", "val": 39.2, "label": "+39,2"},
+    {"sym": "MBB", "sub": "Bán ròng", "val": 28.0, "label": "−28,0"}
+   ]
+  }
+ ]
+}
