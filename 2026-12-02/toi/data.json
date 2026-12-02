@@ -1,0 +1,53 @@
+{
+ "tag": "0212",
+ "date": "02/12/2026",
+ "source": "Nguồn: CBTT HoSE, Vietstock, Tin nhanh Chứng khoán, SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Tư · 02/12/2026",
+   "headline": "DIG dưới mệnh giá, Chủ tịch DIC Corp đăng ký gom tiếp 5 triệu cp",
+   "bullets": [
+    "DIG đóng cửa 9.550 đồng (02/12), dưới mệnh giá 10.000 đồng",
+    "Quý III/2026: doanh thu −43%, lãi sau thuế −64%",
+    "Lệnh lớn chờ thực hiện: RYG, VNS"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Câu chuyện doanh nghiệp · DIG",
+   "headline": "Từ bị bán giải chấp đến mua gom",
+   "items": [
+    ["17/10/2025", "DIG ở 24.600 đồng; đến 27/11/2026 còn 9.500 đồng, giảm 61,4% (theo TNCK)."],
+    ["27 – 30/7/2026", "Ông Nguyễn Hùng Cường bị bán giải chấp hơn 5,2 triệu cp, sở hữu từ 4,06% còn 3,41%."],
+    ["12/10 – 2/11/2026", "Ông Cường mua 5 triệu cp, nâng sở hữu lên 4% (CBTT HoSE)."],
+    ["30/10/2026", "BCTC quý III: lãi sau thuế 69,2 tỷ đồng, giảm 64,2%."],
+    ["27/11/2026", "Đăng ký mua thêm 5 triệu cp từ 2/12 đến 31/12 (CBTT HoSE)."]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Câu chuyện doanh nghiệp · DIG",
+   "headline": "Lợi nhuận quý III đi lùi",
+   "rows": [
+    ["Chỉ tiêu (tỷ đồng)", "Quý III/2026", "So cùng kỳ"],
+    ["Doanh thu thuần", "761", "−43,2%"],
+    ["Lợi nhuận gộp", "160", "−50,9%"],
+    ["Lãi sau thuế", "69,2", "−64,2%"],
+    ["Doanh thu 9 tháng", "1.519", "−14%"],
+    ["Lãi sau thuế 9 tháng", "202,7", "+1,4%"]
+   ],
+   "note": "Ông Cường đang nắm khoảng 33,76 triệu cp (4%); nếu mua đủ sẽ nắm khoảng 38,76 triệu cp (4,59%). Theo giá 9.550 đồng (phiên 02/12), lô 5 triệu cp trị giá khoảng 47,75 tỷ đồng. Lãi trước thuế 9 tháng 241,9 tỷ, đạt 40,3% kế hoạch năm (600 tỷ)."
+  },
+  {
+   "type": "deals",
+   "title": "Lệnh lớn đang chờ thực hiện",
+   "headline": "Lãnh đạo đăng ký mua vào",
+   "items": [
+    {"sym": "RYG", "action": "MUA", "qty": "1,5 triệu cp", "who": "Ông Đinh Việt Anh, Chủ tịch HĐQT Royal Invest", "time": "30/11 – 23/12/2026", "note": "Sở hữu 22,46% → 24,61%"},
+    {"sym": "RYG", "action": "MUA", "qty": "1,5 triệu cp", "who": "Bà Nguyễn Thị Kim Loan, Kế toán trưởng Royal Invest", "time": "30/11 – 23/12/2026", "note": "Sở hữu 0,86% → 3,01%"},
+    {"sym": "VNS", "action": "MUA", "qty": "4 triệu cp", "who": "Ông Lê Hải Đoàn, thành viên HĐQT Vinasun, mục đích đầu tư", "time": "1/12 – 30/12/2026", "note": "Sở hữu 14,93% → 20,82%"}
+   ]
+  }
+ ]
+}
