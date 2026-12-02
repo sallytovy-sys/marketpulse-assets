@@ -1,0 +1,58 @@
+{
+ "date": "03/12/2026",
+ "tag": "VHM",
+ "source": "Nguồn: SSI · BCTC quý 3/2026",
+ "kind": "sang",
+ "slides": [
+  {
+   "headline": "VHM: nợ phải trả vượt 1 triệu tỷ đồng, gấp 3,35 lần vốn chủ",
+   "body": "Cuối quý 3/2026, Vinhomes có 1.031.406 tỷ đồng nợ phải trả và 307.792 tỷ đồng vốn chủ sở hữu. So với cuối năm 2025, nợ phải trả tăng 91,5%, còn vốn chủ tăng 24,2%.",
+   "chart_title": "Tổng nợ phải trả / vốn chủ sở hữu",
+   "chart_sub": "Đơn vị: lần, cuối mỗi quý, tính từ bảng cân đối theo dữ liệu SSI",
+   "rows": [
+    {"sym": "Q3/2026", "sub": "", "val": 3.35, "label": "3,35"},
+    {"sym": "Q2/2026", "sub": "", "val": 3.05, "label": "3,05"},
+    {"sym": "Q1/2026", "sub": "", "val": 2.19, "label": "2,19"},
+    {"sym": "Q4/2025", "sub": "", "val": 2.17, "label": "2,17"},
+    {"sym": "Q3/2025", "sub": "", "val": 2.27, "label": "2,27"}
+   ]
+  },
+  {
+   "headline": "Tổng tài sản tăng 70% trong 9 tháng, tồn kho gần 250.000 tỷ đồng",
+   "body": "So với cuối năm 2025, tổng tài sản tăng 70,3% lên 1.339.199 tỷ đồng, hàng tồn kho tăng 83,5% lên 247.303 tỷ đồng. Vay ngắn và dài hạn cộng lại 240.622 tỷ đồng (+64,5%), tiền giảm 20,9%. Tài sản ngắn hạn gấp 1,26 lần nợ ngắn hạn (cuối 2025: 1,45 lần).",
+   "chart_title": "Cuối quý 3/2026 so với cuối năm 2025",
+   "chart_sub": "Mức thay đổi (Vay = vay ngắn hạn + dài hạn), theo dữ liệu SSI",
+   "rows": [
+    {"sym": "Tồn kho", "sub": "247.303 tỷ", "val": 83.5, "label": "+83,5%"},
+    {"sym": "Tổng TS", "sub": "1.339.199 tỷ", "val": 70.3, "label": "+70,3%"},
+    {"sym": "Vay", "sub": "240.622 tỷ", "val": 64.5, "label": "+64,5%"},
+    {"sym": "Vốn chủ", "sub": "307.792 tỷ", "val": 24.2, "label": "+24,2%"},
+    {"sym": "Tiền", "sub": "39.530 tỷ", "val": 20.9, "label": "−20,9%"}
+   ]
+  },
+  {
+   "headline": "Dòng tiền kinh doanh 9 tháng đạt 181.070 tỷ đồng, gấp 4,2 lần cùng kỳ",
+   "body": "Riêng quý 3/2026, dòng tiền thuần từ hoạt động kinh doanh đạt 92.494 tỷ đồng (cùng kỳ: 1.815 tỷ). Lũy kế 9 tháng, dòng tiền đầu tư âm 259.781 tỷ đồng. Trong quý 3, VHM chi 24.369 tỷ đồng trả cổ tức; lợi nhuận sau thuế 9 tháng đạt 75.059 tỷ đồng (+390,2%).",
+   "chart_title": "Dòng tiền thuần từ hoạt động kinh doanh",
+   "chart_sub": "Đơn vị: tỷ đồng, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "Q3/2026", "sub": "", "val": 92494, "label": "92.494"},
+    {"sym": "Q3/2025", "sub": "", "val": 1815, "label": "1.815"},
+    {"sym": "9T/2026", "sub": "Lũy kế", "val": 181070, "label": "181.070"},
+    {"sym": "9T/2025", "sub": "Lũy kế", "val": 42908, "label": "42.908"}
+   ]
+  },
+  {
+   "headline": "SSI Research chấm VHM 70/100 điểm cơ bản, xếp 5 sao",
+   "body": "Điểm kết quả kinh doanh 59,8/100, triển vọng ngành 65/100, kỹ thuật (TA) 56/100. Với giá đóng cửa 59.000 đồng (phiên 02/12) và EPS 12 tháng 12.039 đồng, P/E khoảng 4,9 lần, P/B khoảng 1,7 lần; ROE 12 tháng 37,6%. Điểm của SSI là thứ hạng tương đối, không phải khuyến nghị.",
+   "chart_title": "Điểm đánh giá của SSI Research",
+   "chart_sub": "Thang 100, xếp hạng tương đối trong nhóm cổ phiếu được chấm",
+   "rows": [
+    {"sym": "FA", "sub": "Phân tích cơ bản", "val": 70, "label": "70/100"},
+    {"sym": "Ngành", "sub": "Triển vọng ngành", "val": 65, "label": "65/100"},
+    {"sym": "KQKD", "sub": "Kết quả kinh doanh", "val": 59.8, "label": "59,8/100"},
+    {"sym": "TA", "sub": "Phân tích kỹ thuật", "val": 56, "label": "56/100"}
+   ]
+  }
+ ]
+}
