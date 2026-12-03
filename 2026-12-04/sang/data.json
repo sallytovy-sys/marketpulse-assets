@@ -1,0 +1,60 @@
+{
+ "date": "04/12/2026",
+ "tag": "VIX",
+ "source": "Nguồn: SSI · BCTC quý 3/2026 (chưa kiểm toán), giá phiên 03/12/2026",
+ "kind": "sang",
+ "slides": [
+  {
+   "headline": "VIX giảm 2,51% phiên 03/12, mạnh nhất trong 5 mã chứng khoán lớn",
+   "body": "VN-Index mất 1,20%. VIX có giá trị khớp lệnh 356 tỷ đồng, cao nhất nhóm, và bị khối ngoại bán ròng khoảng 18,2 tỷ đồng. HCM và VND đứng giá, VCI được mua ròng 10,1 tỷ đồng.",
+   "chart_title": "Thay đổi giá phiên 03/12",
+   "chart_sub": "5 công ty chứng khoán SSI100 thanh khoản cao nhất HOSE; dòng phụ: khối ngoại mua (+)/bán (−) ròng",
+   "rows": [
+    {"sym": "VIX", "sub": "Ngoại −18,2 tỷ", "val": 2.51, "label": "−2,51%"},
+    {"sym": "SSI", "sub": "Ngoại −15,3 tỷ", "val": 1.06, "label": "−1,06%"},
+    {"sym": "VCI", "sub": "Ngoại +10,1 tỷ", "val": 0.54, "label": "−0,54%"},
+    {"sym": "HCM", "sub": "Ngoại +1,8 tỷ", "val": 0, "label": "0,00%"},
+    {"sym": "VND", "sub": "Ngoại −6,0 tỷ", "val": 0, "label": "0,00%"}
+   ]
+  },
+  {
+   "headline": "ROE 12 tháng của VIX còn 6,2%, thấp nhất nhóm",
+   "body": "ROE của VIX giảm từ 25,6% (quý 1) xuống 16,5% (quý 2) và 6,2% (quý 3/2026). Lợi nhuận sau thuế 9 tháng 2026 đạt 388 tỷ đồng, giảm 90,6% so với cùng kỳ (4.123 tỷ đồng). SSI dẫn đầu nhóm với ROE 11,8%.",
+   "chart_title": "ROE 12 tháng gần nhất (quý 3/2026)",
+   "chart_sub": "Lợi nhuận trên vốn chủ; dòng phụ: biên lợi nhuận ròng 12 tháng",
+   "rows": [
+    {"sym": "VIX", "sub": "Biên ròng 23,4%", "val": 6.2, "label": "6,2%"},
+    {"sym": "SSI", "sub": "Biên ròng 33,6%", "val": 11.8, "label": "11,8%"},
+    {"sym": "VND", "sub": "Biên ròng 30,8%", "val": 9.8, "label": "9,8%"},
+    {"sym": "HCM", "sub": "Biên ròng 22,1%", "val": 8.1, "label": "8,1%"},
+    {"sym": "VCI", "sub": "Biên ròng 25,9%", "val": 8.1, "label": "8,1%"}
+   ]
+  },
+  {
+   "headline": "Nợ phải trả của VIX chỉ bằng 0,21 lần vốn chủ, thấp nhất nhóm",
+   "body": "Cuối quý 3/2026, 4 công ty còn lại có tổng nợ phải trả từ 1,10 đến 1,97 lần vốn chủ, cao nhất là HCM. Tài sản ngắn hạn của VIX gấp 6,33 lần nợ ngắn hạn.",
+   "chart_title": "Tổng nợ phải trả / vốn chủ sở hữu (quý 3/2026)",
+   "chart_sub": "Đơn vị: lần; dòng phụ: tài sản ngắn hạn / nợ ngắn hạn",
+   "rows": [
+    {"sym": "VIX", "sub": "Thanh toán 6,33 lần", "val": 0.21, "label": "0,21"},
+    {"sym": "HCM", "sub": "Thanh toán 1,50 lần", "val": 1.97, "label": "1,97"},
+    {"sym": "SSI", "sub": "Thanh toán 1,63 lần", "val": 1.38, "label": "1,38"},
+    {"sym": "VCI", "sub": "Thanh toán 1,71 lần", "val": 1.38, "label": "1,38"},
+    {"sym": "VND", "sub": "Thanh toán 2,05 lần", "val": 1.10, "label": "1,10"}
+   ]
+  },
+  {
+   "headline": "P/E của VIX khoảng 14,4 lần, P/B dưới 1; SSI Research chấm 39/100 điểm cơ bản",
+   "body": "Theo giá phiên 03/12 và EPS 12 tháng, VND có P/E thấp nhất (9,8), HCM cao nhất (21,7). Điểm FA của SSI: SSI 62, VND 49, VCI 44, HCM 40, VIX 39. Điểm là thứ hạng tương đối, không phải khuyến nghị.",
+   "chart_title": "P/E theo giá phiên 03/12",
+   "chart_sub": "Giá đóng cửa / EPS 12 tháng đến quý 3/2026; dòng phụ: P/B",
+   "rows": [
+    {"sym": "VIX", "sub": "P/B 0,91", "val": 14.4, "label": "14,4"},
+    {"sym": "HCM", "sub": "P/B 1,78", "val": 21.7, "label": "21,7"},
+    {"sym": "VCI", "sub": "P/B 1,25", "val": 14.7, "label": "14,7"},
+    {"sym": "SSI", "sub": "P/B 1,44", "val": 12.1, "label": "12,1"},
+    {"sym": "VND", "sub": "P/B 0,94", "val": 9.8, "label": "9,8"}
+   ]
+  }
+ ]
+}
