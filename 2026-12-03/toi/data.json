@@ -1,0 +1,52 @@
+{
+ "tag": "0312",
+ "date": "03/12/2026",
+ "source": "Nguồn: CBTT HoSE/HNX, Vietstock, Tin nhanh Chứng khoán, Znews, Bnews, SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Năm · 03/12/2026",
+   "headline": "Vinasun: gia đình nhà sáng lập sắp nắm hơn 51% vốn",
+   "bullets": [
+    "Cổ đông chấp thuận cho TGĐ Đặng Thành Duy nhận thêm 6,06 triệu cp, không phải chào mua công khai",
+    "Quý III/2026: Vinasun lỗ sau thuế 54,89 tỷ đồng",
+    "Lệnh lớn chờ thực hiện: BAB, HHP, VCB"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Câu chuyện doanh nghiệp · VNS",
+   "headline": "Đường tới quyền chi phối",
+   "items": [
+    ["30/6/2026", "Ông Đặng Thành Duy (TGĐ) cùng cha mẹ nắm 42,56% vốn Vinasun."],
+    ["Quý III/2026", "Doanh thu 177,02 tỷ đồng (−18,5%), lỗ sau thuế 54,89 tỷ (cùng kỳ lãi 9,25 tỷ)."],
+    ["10/11/2026", "Vinasun công bố tài liệu lấy ý kiến cổ đông miễn chào mua công khai cho ông Duy (CBTT HoSE)."],
+    ["20 – 30/11/2026", "Lấy ý kiến cổ đông bằng văn bản."],
+    ["02/12/2026", "Công bố nghị quyết: cổ đông chấp thuận (CBTT HoSE, theo Vietstock)."]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Câu chuyện doanh nghiệp · VNS",
+   "headline": "Sở hữu gia đình: 42,56% → 51,48%",
+   "rows": [
+    ["Cổ đông", "Hiện tại", "Dự kiến"],
+    ["Ông Đặng Thành Duy (TGĐ)", "5,73%", "≈14,65%"],
+    ["Ông Đặng Phước Thành (cha)", "24,92%", "24,92%"],
+    ["Bà Ngô Thị Thúy Vân (mẹ)", "11,91%", "11,91%"],
+    ["Cả gia đình", "42,56%", "≈51,48%"]
+   ],
+   "note": "Ông Duy nhận tối đa 6.055.451 cp (8,92% vốn) theo phương thức thỏa thuận: khoảng 2,77 triệu cp từ ông Đặng Văn Tám và 3,29 triệu cp từ bà Phạm Kim Liên, thời gian dự kiến 2026–2027. Theo giá đóng cửa 5.240 đồng (phiên 03/12, SSI), lô này trị giá khoảng 31,7 tỷ đồng."
+  },
+  {
+   "type": "deals",
+   "title": "Lệnh lớn đang chờ thực hiện",
+   "headline": "Ai đang đăng ký mua/bán?",
+   "items": [
+    {"sym": "BAB", "action": "BÁN", "qty": "8 triệu cp", "who": "Ông Nguyễn Trọng Trung, Phó Tổng giám đốc Bac A Bank, mục đích cá nhân", "time": "3/12 – 31/12/2026", "note": "Đang nắm 3,58%"},
+    {"sym": "HHP", "action": "MUA", "qty": "2 triệu cp", "who": "Bà Trần Thị Thu Phương, Phó Chủ tịch HĐQT kiêm TGĐ HHP Global", "time": "3/12 – 31/12/2026", "note": "Sở hữu 9,95% → 12,12%"},
+    {"sym": "VCB", "action": "MUA", "qty": "103.000 cp", "who": "Bà Nguyễn Thị Hồng Vân, Phó Tổng giám đốc Vietcombank", "time": "3/12 – 31/12/2026", "note": "Đang nắm 117.000 cp"}
+   ]
+  }
+ ]
+}
