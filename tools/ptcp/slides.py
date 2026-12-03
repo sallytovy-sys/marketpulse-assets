@@ -12,40 +12,40 @@ p,li{font-size:30px;line-height:1.45}.chart{width:100%;border-radius:18px;border
 .card b{display:block;font:800 46px 'Be Vietnam Pro';color:#1D5FD1}.card span{font-size:23px;color:#4B5563}
 ul{padding-left:0;list-style:none}li{margin:14px 0;padding-left:46px;position:relative}li i{position:absolute;left:0;font-style:normal}
 .dark{background:#0F1A33;color:#fff}.dark .hd span:last-child{color:#9AA4B8}.dark .ft{border-color:#24304d;color:#9AA4B8}
-.big{font:800 150px/1 'Be Vietnam Pro';color:#F87171;letter-spacing:-4px}
+.big{font:800 150px/1 'Be Vietnam Pro';color:#4ADE80;letter-spacing:-4px}
 """
-FT='<div class="ft"><span>Nguồn: SSI · Dữ liệu đến 01/12/2026</span><span>Không phải khuyến nghị đầu tư</span></div>'
+FT='<div class="ft"><span>Nguồn: SSI · Dữ liệu đến 03/12/2026</span><span>Không phải khuyến nghị đầu tư</span></div>'
 def page(body,n,dark=False):
     return f'<html><head><style>{CSS}</style></head><body class="{"dark" if dark else ""}"><div class="top"></div><div class="hd"><span>🔍 PHÂN TÍCH CỔ PHIẾU</span><span>MarketPulse.Vn · {n}/6</span></div>{body}{FT}</body></html>'
 S=[]
-S.append(page("""<div class="wrap" style="padding-top:110px"><div class="k" style="background:#1D5FD1;color:#fff">HDC · Phát triển nhà Bà Rịa – Vũng Tàu</div>
-<div class="big">−15,6%</div><p style="font-size:34px;color:#9AA4B8;margin:10px 0 50px">sau 5 phiên (23/11 → 01/12)</p>
-<h1>2 phiên giảm sàn liên tiếp,<br>giá về sát nền tháng 10.<br>Giữ được hay thủng?</h1>
+S.append(page("""<div class="wrap" style="padding-top:110px"><div class="k" style="background:#1D5FD1;color:#fff">NVL · Địa ốc No Va (Novaland)</div>
+<div class="big">+16,4%</div><p style="font-size:34px;color:#9AA4B8;margin:10px 0 50px">sau 5 phiên (26/11 → 03/12)</p>
+<h1>Từ đáy 3 tháng 8.850,<br>giá hồi về sát nền cũ.<br>Hồi phục thật hay nhịp bật?</h1>
 <p style="color:#C9D1E0;margin-top:30px">Đọc 4 lớp dữ liệu: giá · khối lượng · lợi nhuận · định giá 👉</p></div>""",1,True))
-S.append(page(f"""<div class="wrap"><div class="k">① PRICE ACTION</div><h2>Xóa gần 90% nhịp tăng,<br>về sát vùng nền cũ</h2>
+S.append(page(f"""<div class="wrap"><div class="k">① PRICE ACTION</div><h2>Hồi chữ V, chạm cận dưới<br>vùng đi ngang tháng 11</h2>
 <img class="chart" src="{img('c_pa.png')}"><ul>
-<li><i>🔴</i>Từ đỉnh 13.300 (09/11) giá giảm 18,8%, xóa ~88% nhịp tăng bắt đầu từ 10.450 (20/10).</li>
-<li><i>🔵</i>Giá 10.800 nằm ngay trên vùng nền 10.000–10.450, nơi nhịp tăng tháng 10 xuất phát.</li></ul></div>""",2))
-S.append(page(f"""<div class="wrap"><div class="k">② KHỐI LƯỢNG LỊCH SỬ</div><h2>Bán mạnh nhất vào phiên sàn 26/11</h2>
+<li><i>🔴</i>Từ 10.300 (19/11) giá giảm 14,1% xuống 8.850 (26/11), mức đóng cửa thấp nhất 3 tháng.</li>
+<li><i>🟠</i>5 phiên sau hồi 16,4%, về lại 10.300: cận dưới vùng 10.250–10.550, ngay trên giá chào bán thêm 10.000đ.</li></ul></div>""",2))
+S.append(page(f"""<div class="wrap"><div class="k">② KHỐI LƯỢNG LỊCH SỬ</div><h2>Giá hồi, nhưng khối lượng thấp hơn</h2>
 <img class="chart" src="{img('c_vol.png')}"><ul>
-<li><i>🔴</i>26/11: 7,35 triệu cp, gấp 2,2 lần TB 20 phiên trước đó (3,32 triệu).</li>
-<li><i>🔵</i>30/11 và 01/12 khối lượng chỉ còn ~0,5 lần mức trung bình, giá vẫn nhích giảm.</li>
-<li><i>📰</i>Chưa thấy tin cụ thể giải thích 2 phiên sàn. Cùng tuần, nhiều mã BĐS cũng giảm: CII −9,2%, NLG −8,1%, KDH −7,0%.</li></ul></div>""",3))
+<li><i>🔵</i>5 phiên hồi: TB 11,1 triệu cp/phiên, ~0,7 lần TB 20 phiên trước đó (15,8 triệu).</li>
+<li><i>📈</i>03/12: 16,4 triệu cp, phiên duy nhất vượt mức TB, giá +2,0% khi VN-Index −1,2%.</li>
+<li><i>📰</i>Chưa thấy tin cụ thể giải thích đợt hồi. Tin gần nhất 30/11: HĐQT thông qua thế chấp vốn góp tại Địa ốc Gia Huy.</li></ul></div>""",3))
 S.append(page(f"""<div class="wrap"><div class="k">③ BÁO CÁO TÀI CHÍNH</div><h2>LNST cổ đông công ty mẹ theo quý</h2>
 <img class="chart" src="{img('c_fin.png')}" style="margin-bottom:8px">
-<div class="grid"><div class="card"><b>+63,3%</b><span>Doanh thu thuần 9 tháng 2026<br>459 tỷ so với cùng kỳ</span></div>
-<div class="card"><b style="color:#DC2626">−73,2%</b><span>LNST cổ đông mẹ 9 tháng 2026<br>163 tỷ so với cùng kỳ</span></div></div>
-<p style="font-size:24px;color:#4B5563">Q3/2025 có lợi nhuận hoạt động 675 tỷ trên doanh thu 102 tỷ: nền so sánh cùng kỳ rất cao.</p></div>""",4))
-S.append(page("""<div class="wrap"><div class="k">④ ĐỊNH GIÁ & HIỆU QUẢ</div><h2>Quý đột biến rời khỏi 4 quý:<br>P/E không còn "rẻ"</h2>
-<div class="grid"><div class="card"><b>~12,9x</b><span>P/E (giá 10.800 ÷ EPS 4 quý<br>gần nhất ~840đ)</span></div>
-<div class="card"><b>~0,83x</b><span>P/B (giá trị sổ sách<br>~12.936đ/cp, Q3/2026)</span></div>
-<div class="card"><b>6,6%</b><span>ROE 4 quý gần nhất</span></div><div class="card"><b>3,3%</b><span>ROA 4 quý gần nhất</span></div></div>
-<p style="margin-top:20px">Đến Q2/2026, EPS 4 quý còn ~2.909đ vì gồm cả Q3/2025. Sang Q3/2026 chỉ còn ~840đ, ROE từ ~23% xuống 6,6%. Giá dưới giá trị sổ sách, nhưng khả năng sinh lời hiện tại thấp hơn nhiều.</p></div>""",5))
+<div class="grid"><div class="card"><b>2.989 tỷ</b><span>LNST cổ đông mẹ<br>9 tháng 2026</span></div>
+<div class="card"><b>4 quý</b><span>lãi liên tiếp<br>(Q4/2025 → Q3/2026)</span></div></div>
+<p style="font-size:24px;color:#4B5563">Q4/2025 lãi 3.226 tỷ trên doanh thu thuần 1.568 tỷ. Q3/2026 doanh thu thuần 5.120 tỷ, cao nhất trong các quý có số liệu.</p></div>""",4))
+S.append(page("""<div class="wrap"><div class="k">④ ĐỊNH GIÁ & HIỆU QUẢ</div><h2>P/B thấp, đòn bẩy cao</h2>
+<div class="grid"><div class="card"><b>~4,1x</b><span>P/E (giá 10.300 ÷ EPS 4 quý<br>gần nhất ~2.498đ)</span></div>
+<div class="card"><b>~0,57x</b><span>P/B (giá trị sổ sách<br>~18.014đ/cp, Q3/2026)</span></div>
+<div class="card"><b>13,1%</b><span>ROE 4 quý gần nhất</span></div><div class="card"><b>2,4%</b><span>ROA 4 quý gần nhất</span></div></div>
+<p style="margin-top:20px">Tổng nợ phải trả gấp ~2,9 lần vốn chủ (Q3/2026). Số cổ phiếu đang thay đổi (chuyển đổi trái phiếu, chào bán tối đa ~800,7 triệu cp mới), nên EPS và giá trị sổ sách mỗi cổ phiếu có thể thay đổi.</p></div>""",5))
 S.append(page("""<div class="wrap"><div class="k">KẾT LUẬN</div><h2>3 điều MarketPulse theo dõi tiếp</h2><ul>
-<li><i>1️⃣</i><b>Vùng 10.000–10.450:</b> giá giữ được nền tháng 10, hay thủng xuống dưới?</li>
-<li><i>2️⃣</i><b>Khối lượng:</b> giá đi ngang với khối lượng thấp là dấu hiệu cân bằng; giảm tiếp kèm khối lượng tăng trở lại là áp lực bán còn.</li>
-<li><i>3️⃣</i><b>Chuyển đổi trái phiếu HDC425001 đợt 1</b> (đã công bố ngày đăng ký cuối cùng) và lợi nhuận Q4/2026.</li></ul>
-<p style="margin-top:34px;color:#4B5563">Theo bạn, HDC có giữ được nền 10.000–10.450? Bình luận bên dưới 👇</p></div>""",6))
+<li><i>1️⃣</i><b>Vùng 10.250–10.550:</b> giá vượt lên đứng vững trong vùng đi ngang tháng 11, hay bị đẩy ngược về dưới 10.000?</li>
+<li><i>2️⃣</i><b>Khối lượng:</b> đợt hồi đến nay đi kèm khối lượng thấp hơn trung bình. Khối lượng có tăng theo nếu giá vượt vùng cũ?</li>
+<li><i>3️⃣</i><b>Đợt chào bán ~800,7 triệu cp giá 10.000đ</b> (UBCKNN gia hạn đến 11/1/2027) và lợi nhuận Q4/2026.</li></ul>
+<p style="margin-top:34px;color:#4B5563">Theo bạn, NVL có lấy lại được vùng đi ngang tháng 11? Bình luận bên dưới 👇</p></div>""",6))
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path='/usr/bin/google-chrome')

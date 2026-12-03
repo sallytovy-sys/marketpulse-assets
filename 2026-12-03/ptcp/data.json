@@ -1,0 +1,12 @@
+{"kind":"ptcp","symbol":"NVL","date":"03/12/2026","title":"NVL +16,4% SAU 5 PHIÊN: HỒI VỀ SÁT NỀN CŨ, VƯỢT ĐƯỢC KHÔNG?",
+ "screen":{"rule":"biến động ≥15% trong ≤5 phiên","close_26_11":8850,"close_03_12":10300,"pct":16.384,"sessions":5,"avg_value_20d_ty":162.3,
+  "ceiling_floor_check":{"26/11":{"floor":8840,"close":8850},"27/11":{"ceiling":9460,"close":9390}},
+  "excluded":{"KLB":"đã phân tích 30/11","VPX":"−32,2% tuần nhưng thanh khoản ~14,2 tỷ/phiên < 20 tỷ"}},
+ "price":{"drop_19_11_to_26_11":-14.08,"low_3m_close":8850,"low_3m_intraday":8700,"support":[8700,8850],"resistance":[10250,10550],"rights_offer_price":10000},
+ "volume":{"avg20_to_26_11":15793410,"avg_5_rebound":11142980,"ratio_5":0.71,"v_03_12":16403800,"ratio_03_12":1.04},
+ "npat_parent_ty":{"Q1/25":-443.3,"Q2/25":-160.6,"Q3/25":null,"Q4/25":3225.9,"Q1/26":901.2,"Q2/26":968.9,"Q3/26":1118.7},
+ "9m2026":{"net_revenue_ty":10215.9,"npat_parent_ty":2988.8},
+ "valuation":{"price":10300,"eps_ttm":2497.5,"bvps":18013.7,"pe":4.12,"pb":0.572,"roe_ttm":0.131,"roa_ttm":0.0244,"liabilities_to_equity":2.90},
+ "market_03_12":{"vnindex_pct":-1.20,"nvl_pct":1.98},
+ "news":"30/11 HOSE: NQ HĐQT thế chấp toàn bộ vốn góp tại Địa ốc Gia Huy; 23/11 NQ HĐQT chuyển nhượng vốn góp Nova Phúc Nguyên, Novaland Đất Tâm; 19/11 UBCKNN gia hạn GCN chào bán ~800,7 triệu cp (3:1, 10.000đ) đến 11/1/2027 (VnExpress). Không có tin giải thích trực tiếp đợt hồi 27/11–03/12. Q3/2025 không có trong income_summary SSI.",
+ "source":"SSI MCP: top_stocks, daily_stock_infor, company_news, income_summary, financial_ratios"}
