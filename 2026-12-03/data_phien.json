@@ -1,0 +1,59 @@
+{
+ "date": "03/12/2026",
+ "tag": "0312",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index mất 20 điểm, VHM giảm 6,78%",
+   "body": "VN-Index giảm 1,20% về 1.649,74 điểm, phiên giảm thứ 2 liên tiếp, có lúc xuống 1.634,41 điểm; VN30 giảm 1,09%. Khối lượng khớp khoảng 418 triệu cổ phiếu, cao hơn 5% so với phiên 02/12; 18/24 mã thanh khoản lớn trên HOSE giảm giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 03/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VHM", "sub": "−4.000 đ", "val": 6.78, "label": "−6,78%"},
+    {"sym": "STB", "sub": "−2.000 đ", "val": 2.80, "label": "−2,80%"},
+    {"sym": "ACB", "sub": "−500 đ", "val": 2.46, "label": "−2,46%"},
+    {"sym": "VN-Index", "sub": "−20,00 điểm", "val": 1.20, "label": "−1,20%"},
+    {"sym": "VIC", "sub": "−1.700 đ", "val": 0.72, "label": "−0,72%"}
+   ]
+  },
+  {
+   "headline": "Chỉ 5/24 mã lớn tăng giá, NVL và VNM dẫn đầu",
+   "body": "NVL tăng 1,98%, VNM tăng 1,66% lên 55.200 đồng và được khối ngoại mua ròng 60,1 tỷ đồng. FPT tăng 1,11% lên 45.600 đồng với khoảng 645 tỷ đồng khớp lệnh; VPB và HPG tăng nhẹ.",
+   "chart_title": "5 cổ phiếu diễn biến tốt nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 03/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "NVL", "sub": "+200 đ", "val": 1.98, "label": "+1,98%"},
+    {"sym": "VNM", "sub": "+900 đ", "val": 1.66, "label": "+1,66%"},
+    {"sym": "FPT", "sub": "+500 đ", "val": 1.11, "label": "+1,11%"},
+    {"sym": "VPB", "sub": "+100 đ", "val": 0.50, "label": "+0,50%"},
+    {"sym": "HPG", "sub": "+50 đ", "val": 0.25, "label": "+0,25%"}
+   ]
+  },
+  {
+   "headline": "VHM có lúc chạm giá sàn, khớp hơn 1.000 tỷ đồng",
+   "body": "VHM chạm giá sàn 54.900 đồng trong phiên, đóng cửa 55.000 đồng (−6,78%), dẫn đầu HOSE với khoảng 1.085 tỷ đồng khớp lệnh. GEX, CII, STB và VIX cùng giảm 2,5–3,2%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 03/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VHM", "sub": "−4.000 đ", "val": 6.78, "label": "−6,78%"},
+    {"sym": "GEX", "sub": "−600 đ", "val": 3.15, "label": "−3,15%"},
+    {"sym": "CII", "sub": "−350 đ", "val": 2.90, "label": "−2,90%"},
+    {"sym": "STB", "sub": "−2.000 đ", "val": 2.80, "label": "−2,80%"},
+    {"sym": "VIX", "sub": "−300 đ", "val": 2.51, "label": "−2,51%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 691 tỷ đồng, dồn vào VIC và VHM",
+   "body": "VIC bị bán ròng 403,8 tỷ đồng, VHM 384,9 tỷ đồng. Chiều mua, FPT được mua ròng 60,4 tỷ đồng, VNM 60,1 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 03/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VIC", "sub": "Bán ròng", "val": 403.8, "label": "−403,8"},
+    {"sym": "VHM", "sub": "Bán ròng", "val": 384.9, "label": "−384,9"},
+    {"sym": "FPT", "sub": "Mua ròng", "val": 60.4, "label": "+60,4"},
+    {"sym": "VNM", "sub": "Mua ròng", "val": 60.1, "label": "+60,1"},
+    {"sym": "STB", "sub": "Bán ròng", "val": 41.3, "label": "−41,3"}
+   ]
+  }
+ ]
+}
