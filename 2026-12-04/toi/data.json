@@ -1,0 +1,113 @@
+{
+ "tag": "0412",
+ "date": "04/12/2026",
+ "source": "Nguồn: PNJ, CafeF, Znews, VietTimes, VnExpress, CBTT HNX, SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Sáu · 04/12/2026",
+   "headline": "PNJ: Tổng giám đốc nhận “sai lầm về chính sách” thu đổi",
+   "bullets": [
+    "Trang sức kim cương trong phạm vi thu đổi lên gần 26.000 tỷ đồng (30/11)",
+    "Cổ phiếu PNJ đóng cửa 11.750 đồng (−3,3%), thấp nhất 6 tháng",
+    "Lệnh lớn chờ thực hiện: QNS, HPI, ILA"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Câu chuyện doanh nghiệp · PNJ",
+   "headline": "Từ cam kết mua lại đến lời xin lỗi",
+   "items": [
+    [
+     "03/4/2026",
+     "Ông Phan Quốc Công nhận chức Tổng giám đốc PNJ (theo VnExpress)."
+    ],
+    [
+     "3/7 – 21/7/2026",
+     "PNJ dùng gần 4.000 tỷ đồng trả tiền cho khách theo cam kết; sau 18 ngày gần như cạn."
+    ],
+    [
+     "Tháng 7/2026",
+     "Giá trị hàng đổi lấy hàng vượt 7.000 tỷ đồng."
+    ],
+    [
+     "01/12/2026",
+     "HĐQT thông qua chủ trương thu đổi mới: định giá theo giá thị trường."
+    ],
+    [
+     "02/12/2026",
+     "Ông Công: “Đó là sai lầm về chính sách” và xin lỗi khách hàng (PNJ công bố)."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Câu chuyện doanh nghiệp · PNJ",
+   "headline": "Bài toán thu đổi qua các con số",
+   "rows": [
+    [
+     "Khoản mục",
+     "Giá trị",
+     "Thời điểm"
+    ],
+    [
+     "Hàng trong phạm vi thu đổi",
+     "≈26.000 tỷ",
+     "30/11"
+    ],
+    [
+     "Tồn kho thuần",
+     "≈14.300 tỷ",
+     "30/10"
+    ],
+    [
+     "Trong đó vàng",
+     "&gt;6.000 tỷ",
+     "30/10"
+    ],
+    [
+     "Tồn kho cho chuyển đổi",
+     "≈8.300 tỷ",
+     "–"
+    ],
+    [
+     "Lỗ kinh doanh/tháng",
+     "120–150 tỷ",
+     "Ước tính"
+    ]
+   ],
+   "note": "Phần lớn số vàng đang thế chấp cho khoảng 3.700 tỷ đồng vay ngắn hạn và gần 2.000 tỷ đồng nợ khác. Chương trình chuyển đổi dự kiến 3 tháng; hàng bán trước 1/12 vẫn theo cam kết cũ, trừ khi khách tự nguyện chuyển đổi."
+  },
+  {
+   "type": "deals",
+   "title": "Lệnh lớn đang chờ thực hiện",
+   "headline": "Ai đang đăng ký mua/bán?",
+   "items": [
+    {
+     "sym": "QNS",
+     "action": "MUA",
+     "qty": "2 triệu cp",
+     "who": "CTCP Thực phẩm Dinh dưỡng Nutifood Bình Dương, tổ chức liên quan TV HĐQT Trần Thị Lệ",
+     "time": "2/12 – 31/12/2026",
+     "note": "Sở hữu 4,54% → ≈5,08%"
+    },
+    {
+     "sym": "HPI",
+     "action": "BÁN",
+     "qty": "20 triệu cp",
+     "who": "CTCP Đầu tư Xây dựng Tuấn Lộc (liên quan 2 lãnh đạo HPI) – bán toàn bộ",
+     "time": "2/12 – 25/12/2026",
+     "note": "Đang nắm 33,33% vốn"
+    },
+    {
+     "sym": "ILA",
+     "action": "BÁN",
+     "qty": "1 triệu cp",
+     "who": "Ông Võ Xuân Phong, Chủ tịch HĐQT, nhu cầu tài chính cá nhân",
+     "time": "7/12/2026 – 5/1/2027",
+     "note": "Đang nắm 18,37%"
+    }
+   ]
+  }
+ ]
+}
