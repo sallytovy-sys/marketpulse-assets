@@ -1,0 +1,59 @@
+{
+ "date": "04/12/2026",
+ "tag": "0412",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index tăng gần 10 điểm, ngắt chuỗi 2 phiên giảm",
+   "body": "VN-Index tăng 0,59% lên 1.659,55 điểm sau 2 phiên giảm liên tiếp, VN30 tăng 0,78%. Khối lượng khớp khoảng 422 triệu cổ phiếu, tương đương phiên 03/12; 17/24 mã thanh khoản lớn trên HOSE tăng giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 04/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "+1.200 đ", "val": 2.63, "label": "+2,63%"},
+    {"sym": "TCB", "sub": "+400 đ", "val": 1.90, "label": "+1,90%"},
+    {"sym": "VCB", "sub": "+600 đ", "val": 1.22, "label": "+1,22%"},
+    {"sym": "VN-Index", "sub": "+9,81 điểm", "val": 0.59, "label": "+0,59%"},
+    {"sym": "HPG", "sub": "−100 đ", "val": 0.50, "label": "−0,50%"}
+   ]
+  },
+  {
+   "headline": "FRT tăng trần 6,98%, FPT dẫn đầu thanh khoản",
+   "body": "FRT tăng kịch trần lên 160.900 đồng. FPT tăng 2,63% lên 46.800 đồng với khoảng 826 tỷ đồng khớp lệnh, cao nhất HOSE. CII, MWG và TCB cùng tăng 1,9–2,6%.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 04/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FRT", "sub": "+10.500 đ", "val": 6.98, "label": "+6,98%"},
+    {"sym": "FPT", "sub": "+1.200 đ", "val": 2.63, "label": "+2,63%"},
+    {"sym": "CII", "sub": "+300 đ", "val": 2.56, "label": "+2,56%"},
+    {"sym": "MWG", "sub": "+1.600 đ", "val": 2.37, "label": "+2,37%"},
+    {"sym": "TCB", "sub": "+400 đ", "val": 1.90, "label": "+1,90%"}
+   ]
+  },
+  {
+   "headline": "Chỉ 5/24 mã lớn giảm, MSB giảm mạnh nhất 1,54%",
+   "body": "MSB, NVL, VNM, SHB và HPG là 5 mã giảm trong nhóm thanh khoản cao, mức giảm đều dưới 2%. VNM lùi 1,27% về 54.500 đồng sau phiên tăng 1,66% hôm qua; VHM và VIC đứng giá.",
+   "chart_title": "5 cổ phiếu giảm trong nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 04/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "MSB", "sub": "−250 đ", "val": 1.54, "label": "−1,54%"},
+    {"sym": "NVL", "sub": "−150 đ", "val": 1.46, "label": "−1,46%"},
+    {"sym": "VNM", "sub": "−700 đ", "val": 1.27, "label": "−1,27%"},
+    {"sym": "SHB", "sub": "−100 đ", "val": 0.97, "label": "−0,97%"},
+    {"sym": "HPG", "sub": "−100 đ", "val": 0.50, "label": "−0,50%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 57 tỷ đồng, gom FPT và TCB",
+   "body": "FPT được mua ròng 169,2 tỷ đồng, TCB 94,7 tỷ đồng, FRT 43,9 tỷ đồng. Chiều bán, HDB bị bán ròng 142,9 tỷ đồng, STB 47,0 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 04/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "Mua ròng", "val": 169.2, "label": "+169,2"},
+    {"sym": "HDB", "sub": "Bán ròng", "val": 142.9, "label": "−142,9"},
+    {"sym": "TCB", "sub": "Mua ròng", "val": 94.7, "label": "+94,7"},
+    {"sym": "STB", "sub": "Bán ròng", "val": 47.0, "label": "−47,0"},
+    {"sym": "FRT", "sub": "Mua ròng", "val": 43.9, "label": "+43,9"}
+   ]
+  }
+ ]
+}
