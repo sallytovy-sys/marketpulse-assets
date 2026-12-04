@@ -1,0 +1,22 @@
+📐 PRICE ACTION CUỐI TUẦN · Bài 6: Phá vỡ giả (false breakout)
+
+Tiếp bài hôm qua: không phải cú phá vỡ nào cũng thật. Ví dụ thật: VN30 đóng cửa thủng vùng hỗ trợ 1.825–1.837 điểm ngày 2/11/2026, nhưng chỉ hai phiên sau đã quay lại.
+
+📌 Thế nào là phá vỡ giả:
+• Giá đóng cửa vượt ra ngoài vùng hỗ trợ hoặc kháng cự, như một cú phá vỡ thật
+• Chỉ sau 1–3 phiên, giá đóng cửa trở lại bên trong vùng
+• Người bán theo cú thủng hỗ trợ (hoặc mua theo cú vượt kháng cự) bị kẹt ở phía sai
+• Giá thường đi mạnh theo hướng ngược lại khi những người này phải thoát ra
+
+🔎 Ví dụ thật VN30: vùng 1.825–1.837 điểm được tạo bởi các đáy 1.836,56 (15/10), 1.836,86 (19/10) và 1.825,19 (20/10). Ngày 2/11 VN30 giảm 2,2%, đóng cửa 1.813,41 điểm, dưới vùng, khối lượng cao nhất kể từ 9/10. Ngày 3/11 vẫn ở 1.815,60. Nhưng phiên 4/11 VN30 tăng 46,5 điểm (+2,6%), đóng cửa 1.862,07 điểm, trở lại trên vùng: cú thủng 2/11 là phá vỡ giả.
+
+Lần thứ hai thì khác: 18/11 VN30 lại đóng cửa dưới vùng (1.806,54) và lần này không quay lại. Ngày 26/11 chỉ số về 1.728,88 điểm, đến 4/12 vẫn ở 1.766,97, dưới vùng. Cùng một vùng, cùng một kiểu thủng, kết quả có thể khác.
+
+⚠️ 4 cách tránh bẫy: chờ thêm 1–2 phiên đóng cửa ngoài vùng, xem khối lượng và các phiên sau có giữ được không, xác định trước điểm sai (giá quay lại trong vùng), và không vào lệnh lớn ngay phiên phá vỡ.
+
+👉 Vuốt để xem biểu đồ VN30 và cách đối phó.
+💬 Bạn đã từng bị "bẫy" bởi một cú phá vỡ giả chưa?
+🔔 Theo dõi @marketpulse.vn: cuối tuần học Nến Nhật (8h45) và Price Action (16h05).
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#priceaction #phantichkythuat #vn30 #chungkhoan #hocchungkhoan #marketpulse

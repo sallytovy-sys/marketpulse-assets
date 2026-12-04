@@ -1,0 +1,21 @@
+🕯️ HỌC NẾN NHẬT CUỐI TUẦN · Bài 5: Nến Sao băng (Shooting Star)
+
+Giá vọt lên trong phiên rồi bị đẩy xuống, để lại một bóng trên dài như vệt sao băng: dấu vết của lực bán ở vùng giá cao.
+
+📌 3 điều kiện nhận diện:
+1. Thân nến nhỏ, nằm ở phần dưới của cây nến (xanh hay đỏ đều được)
+2. Bóng trên dài ít nhất gấp 2 lần thân nến; bóng dưới rất ngắn hoặc không có
+3. Xuất hiện sau một nhịp tăng (sau nhịp giảm thì đó là nến Búa ngược, bài tuần sau)
+
+🔎 Ví dụ thật VN-Index: sau khi hồi từ 1.699,62 điểm (3/11), phiên 16/11 chỉ số mở cửa 1.733,71, lên tới 1.753,01 rồi đóng cửa 1.736,89 điểm. Bóng trên 16,1 điểm, gấp 5,1 lần thân nến, không có bóng dưới. Đỉnh phiên chạm đúng vùng kháng cự 1.745–1.755 điểm (bài Price Action 22/11). Phiên 17/11 xác nhận: đóng cửa 1.726,72 điểm, dưới thân cây nến. Đến 20/11 VN-Index về 1.688,79 điểm (−2,8%), và 26/11 đóng cửa 1.629,68 điểm.
+
+Một điểm cần lưu ý: khối lượng phiên 16/11 chỉ bằng 0,69 lần trung bình 20 phiên. Lần này tín hiệu đúng, nhưng Sao băng kèm khối lượng thấp thường kém tin cậy hơn.
+
+⚠️ Không phải cây nến bóng trên dài nào cũng là Sao băng: xem bối cảnh, kiểm tra tỷ lệ bóng/thân, chờ phiên sau xác nhận và luôn có kế hoạch rủi ro.
+
+👉 Vuốt để xem biểu đồ VN-Index và các lỗi thường gặp.
+💬 Bạn có để ý cây nến Sao băng nào ở vùng kháng cự gần đây không?
+🔔 Theo dõi @marketpulse.vn: cuối tuần học Nến Nhật (8h45) và Price Action (16h05).
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#nennhat #phantichkythuat #vnindex #chungkhoan #hocchungkhoan #marketpulse

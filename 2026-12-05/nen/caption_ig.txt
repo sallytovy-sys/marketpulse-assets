@@ -1,0 +1,21 @@
+🕯️ HỌC NẾN NHẬT CUỐI TUẦN · Bài 4: Nến Người treo cổ (Hanging Man)
+
+Cùng hình dạng với nến Búa, nhưng xuất hiện ở đỉnh sau nhịp tăng: bóng dưới dài lúc này là dấu hiệu phe bán đã bắt đầu thử sức.
+
+📌 3 điều kiện nhận diện:
+1. Thân nến nhỏ, nằm ở phần trên của cây nến (xanh hay đỏ đều được)
+2. Bóng dưới dài ít nhất gấp 2 lần thân nến; bóng trên rất ngắn hoặc không có
+3. Xuất hiện sau một nhịp tăng (sau nhịp giảm thì đó là nến Búa, bài tuần trước)
+
+🔎 Ví dụ thật VN-Index: sau nhịp tăng từ 1.691,97 điểm (20/10) lên 1.774,15 điểm (23/10), phiên 28/10 chỉ số mở cửa 1.762,64, có lúc xuống 1.753,95 rồi đóng cửa 1.766,65 điểm. Bóng dưới 8,7 điểm, gấp 2,2 lần thân nến; bóng trên chỉ 0,8 điểm. Phiên 29/10 xác nhận: đóng cửa 1.755,61 điểm, dưới thân cây nến. Đến 3/11 VN-Index về 1.699,62 điểm, giảm 3,8% so với phiên 28/10.
+
+Nhưng tín hiệu không phải là đỉnh chắc chắn: ngay phiên 4/11 chỉ số bật lên 1.733,02 điểm. Người treo cổ chỉ cảnh báo phe bán đang mạnh dần, không cho biết giá sẽ giảm bao xa.
+
+⚠️ Không phải cây nến bóng dưới dài nào cũng đáng lo: xem bối cảnh (sau tăng hay sau giảm), kiểm tra tỷ lệ bóng/thân, chờ phiên sau xác nhận và luôn có kế hoạch rủi ro.
+
+👉 Vuốt để xem biểu đồ VN-Index và các lỗi thường gặp.
+💬 Bạn từng gặp nến Người treo cổ ở đỉnh cổ phiếu nào?
+🔔 Theo dõi @marketpulse.vn: cuối tuần học Nến Nhật (8h45) và Price Action (16h05).
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#nennhat #phantichkythuat #vnindex #chungkhoan #hocchungkhoan #marketpulse

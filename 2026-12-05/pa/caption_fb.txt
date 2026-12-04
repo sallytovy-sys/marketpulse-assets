@@ -1,0 +1,26 @@
+📐 PRICE ACTION CUỐI TUẦN · BÀI 5: PHÁ VỠ (BREAKOUT)
+
+Giá bị chặn ở một vùng nhiều lần, rồi một phiên đóng cửa vượt hẳn ra ngoài: đó là phá vỡ. Ví dụ thật: VN-Index vượt vùng kháng cự 1.790–1.799 điểm phiên 26/8/2026.
+
+📌 Thế nào là phá vỡ:
+• Phá vỡ lên: giá đóng cửa trên vùng kháng cự; phá vỡ xuống: đóng cửa dưới vùng hỗ trợ
+• Tính theo giá đóng cửa, không tính lúc giá vượt trong phiên
+• Vùng càng bị chạm nhiều lần, cú phá vỡ càng được chú ý
+• Sau phá vỡ, giá hay quay lại kiểm tra vùng cũ: vùng giữ được là dấu hiệu tốt
+
+🔎 Ví dụ thật VN-Index: vùng 1.790–1.799 điểm được tạo bởi các đỉnh 1.790,87 điểm (5/8), 1.794,01 điểm (12/8) và 1.798,79 điểm (13/8). Ngày 25/8 giá vượt lên 1.812,18 điểm trong phiên nhưng đóng cửa 1.791,41 điểm, vẫn trong vùng: chưa phải phá vỡ. Phiên 26/8 chỉ số tăng 29,9 điểm (+1,7%), đóng cửa 1.821,32 điểm, cao nhất phiên. Ngày 3/9 giá quay về 1.802,11 điểm rồi bật lên, vùng cũ giữ được.
+
+Sau đó: ngày 4/9 VN-Index đóng cửa 1.853,08 điểm, cao hơn giá đóng cửa phiên phá vỡ 1,7%, và ngày 7/9 lên 1.874,48 điểm trong phiên. Nhưng khối lượng phiên 26/8 chỉ bằng 1,06 lần trung bình 20 phiên, tín hiệu chưa thật mạnh. Ngày 11/9 chỉ số quay lại trong vùng (1.795,21 điểm) và 14/9 về 1.788,23 điểm, dưới vùng. Giá quay lại dưới vùng vừa phá là mức cho thấy tín hiệu đã sai.
+
+⚠️ 4 lỗi khi giao dịch phá vỡ:
+1. Vội vàng khi giá mới vượt trong phiên, như 25/8: đóng cửa vẫn nằm trong vùng
+2. Bỏ qua khối lượng: phá vỡ kèm khối lượng lớn đáng tin hơn
+3. Mua đuổi khi giá đã chạy xa khỏi vùng: điểm sai ở quá xa
+4. Không có kế hoạch khi giá quay lại dưới vùng (bài phá vỡ giả ngày mai)
+
+👉 Xem biểu đồ VN-Index và các lỗi thường gặp trong 5 hình.
+💬 Bạn chờ giá đóng cửa hay vào lệnh ngay khi giá vượt kháng cự?
+🔔 Theo dõi MarketPulse.Vn: cuối tuần học Nến Nhật (8h45) và Price Action (16h05).
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#priceaction #phantichkythuat #vnindex #chungkhoan #hocchungkhoan #marketpulse
