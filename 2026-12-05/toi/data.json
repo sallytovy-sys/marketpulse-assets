@@ -1,0 +1,131 @@
+{
+ "tag": "0512",
+ "date": "05/12/2026",
+ "source": "Nguồn: CafeF (theo An ninh tiền tệ), VietTimes, Vietstock, Mekong ASEAN, CBTT HoSE, SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Bảy · 05/12/2026",
+   "headline": "Vietcombank chào bán 357,7 triệu cổ phiếu cho 6 nhà đầu tư, thu gần 17.820 tỷ đồng",
+   "bullets": [
+    "Mizuho mua ≈184,7 triệu cp, nâng sở hữu từ 15% lên 16,5%",
+    "Giá chào bán 49.815 đồng, sát giá đóng cửa 49.800 đồng phiên 04/12",
+    "KLB tăng 51,5% sau 8 phiên; lệnh lớn chờ: TCI, DIG, ILA"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Câu chuyện doanh nghiệp · VCB",
+   "headline": "Kế hoạch bán vốn sau 7 năm",
+   "items": [
+    [
+     "2019",
+     "Vietcombank đưa ra kế hoạch phát hành riêng lẻ 6,5% vốn; nhiều lần chưa thực hiện."
+    ],
+    [
+     "2024",
+     "Ngân hàng rút nội dung này khỏi chương trình ĐHCĐ bất thường."
+    ],
+    [
+     "Cuối tháng 10/2026",
+     "Ngân hàng Nhà nước chấp thuận cho Vietcombank tăng vốn theo phương án này."
+    ],
+    [
+     "04/12/2026",
+     "HĐQT thông qua chào bán ≈357,7 triệu cổ phiếu (≈4,28% số cổ phiếu lưu hành), giá 49.815 đồng."
+    ],
+    [
+     "Tháng 12/2026",
+     "Dự kiến thực hiện sau khi Ủy ban Chứng khoán Nhà nước chấp thuận hồ sơ."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Câu chuyện doanh nghiệp · VCB",
+   "headline": "6 nhà đầu tư mua bao nhiêu?",
+   "rows": [
+    [
+     "Nhà đầu tư",
+     "Số cổ phiếu",
+     "Ghi chú"
+    ],
+    [
+     "Mizuho Bank",
+     "≈184,7 triệu",
+     "15% → 16,5%"
+    ],
+    [
+     "SCIC",
+     "≈100,4 triệu",
+     "≈5.000 tỷ đồng"
+    ],
+    [
+     "FWD Việt Nam",
+     "≈63,8 triệu",
+     "≈0,73% vốn"
+    ],
+    [
+     "3 quỹ ngoại",
+     "8,8 triệu",
+     "KIM, TMAM, KITMC"
+    ]
+   ],
+   "note": "Cổ phiếu bán cho Mizuho hạn chế chuyển nhượng 3 năm, các nhà đầu tư khác 1 năm. Vốn điều lệ dự kiến lên ≈87.133 tỷ đồng; toàn bộ tiền thu được bổ sung vốn cho vay giai đoạn 2027–2028. Nguồn: CafeF, VietTimes, Vietstock 05/12."
+  },
+  {
+   "type": "deals",
+   "title": "Lệnh lớn đang chờ thực hiện",
+   "headline": "Ai đang đăng ký mua/bán?",
+   "items": [
+    {
+     "sym": "TCI",
+     "action": "BÁN",
+     "qty": "5,8 triệu cp",
+     "who": "Công ty TNHH Đầu tư Sài Gòn 3 Capital, công ty mẹ của Chứng khoán Thành Công",
+     "time": "1/12 – 30/12/2026",
+     "note": "Sở hữu 54,06% → 49,04%"
+    },
+    {
+     "sym": "DIG",
+     "action": "MUA",
+     "qty": "5 triệu cp",
+     "who": "Ông Nguyễn Hùng Cường, Chủ tịch HĐQT DIC Corp",
+     "time": "2/12 – 31/12/2026",
+     "note": "Sở hữu 4% → 4,59%"
+    },
+    {
+     "sym": "ILA",
+     "action": "BÁN",
+     "qty": "1 triệu cp",
+     "who": "Ông Võ Xuân Phong, Chủ tịch HĐQT, nhu cầu tài chính cá nhân",
+     "time": "7/12/2026 – 5/1/2027",
+     "note": "Đang nắm 18,37%"
+    }
+   ]
+  },
+  {
+   "type": "deals",
+   "title": "Tuần qua đã diễn ra",
+   "headline": "Vinaconex và nhóm CII xuống tiền",
+   "items": [
+    {
+     "sym": "GDT",
+     "action": "MUA",
+     "qty": "≈53,1 triệu cp",
+     "who": "Vinaconex (VCG) mua cổ phiếu phát hành riêng lẻ của Giày Thượng Đình, giá 10.000 đồng/cp, tổng hơn 531 tỷ đồng",
+     "time": "Công bố 05/12/2026",
+     "note": "Sở hữu dự kiến 24,51%"
+    },
+    {
+     "sym": "PC1",
+     "action": "MUA",
+     "qty": "969.100 cp",
+     "who": "CII Invest (công ty con của CII) mua ở giá khoảng 16.500 đồng/cp",
+     "time": "04/12/2026",
+     "note": "Nhóm CII nắm 15,02% PC1"
+    }
+   ]
+  }
+ ]
+}
