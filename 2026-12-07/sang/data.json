@@ -1,0 +1,52 @@
+{
+ "date": "07/12/2026",
+ "tag": "SUKIEN",
+ "source": "Nguồn: SSI · Lịch sự kiện doanh nghiệp, giá phiên 04/12/2026",
+ "kind": "sang",
+ "slides": [
+  {
+   "headline": "Tuần 07–11/12: VHC trả 3.000 đồng, FOX trả 2.000 đồng và thưởng thêm 15% cổ phiếu",
+   "body": "Vĩnh Hoàn (VHC) và Viễn thông FPT (FOX) cùng có ngày GDKHQ 09/12, đăng ký cuối cùng 10/12. VHC thanh toán 22/12. FOX vừa trả tiền vừa phát hành 110,8 triệu cổ phiếu thưởng tỷ lệ 15%. Vinamilk (VNM) mới công bố cổ tức đợt 2 là 1.500 đồng, GDKHQ 17/12. BID và MSB có ngày GDKHQ 08/12.",
+   "chart_title": "Cổ tức tiền mặt sắp chốt quyền",
+   "chart_sub": "Đơn vị: đồng/cổ phiếu, theo lịch sự kiện SSI",
+   "rows": [
+    {"sym": "VHC", "sub": "GDKHQ 09/12", "val": 3000, "label": "3.000"},
+    {"sym": "FOX", "sub": "GDKHQ 09/12", "val": 2000, "label": "2.000"},
+    {"sym": "VNM", "sub": "GDKHQ 17/12", "val": 1500, "label": "1.500"}
+   ]
+  },
+  {
+   "headline": "So với giá phiên 04/12, cổ tức VHC bằng khoảng 6,0% thị giá, FOX 3,5%, VNM 2,8%",
+   "body": "Giá đóng cửa phiên 04/12: VHC 50.100 đồng (+1,9%), FOX 56.400 đồng (+2,2%), VNM 54.500 đồng (−1,3%). Muốn nhận cổ tức, nhà đầu tư cần sở hữu cổ phiếu trước ngày GDKHQ: phiên 08/12 là phiên cuối với VHC và FOX, phiên 16/12 với VNM. VNM thanh toán đợt này vào 25/03/2027.",
+   "chart_title": "Cổ tức / giá đóng cửa phiên 04/12",
+   "chart_sub": "Tính từ dữ liệu SSI, chỉ tính đợt cổ tức này",
+   "rows": [
+    {"sym": "VHC", "sub": "Giá 50.100 đ", "val": 5.99, "label": "6,0%"},
+    {"sym": "FOX", "sub": "Giá 56.400 đ", "val": 3.55, "label": "3,5%"},
+    {"sym": "VNM", "sub": "Giá 54.500 đ", "val": 2.75, "label": "2,8%"}
+   ]
+  },
+  {
+   "headline": "7 lãnh đạo Coteccons đăng ký mua tổng cộng 238.146 cổ phiếu CTD đến 31/12",
+   "body": "Chủ tịch HĐQT Bolat Duisenov, 4 Phó Tổng Giám đốc, Thư ký HĐQT và Kế toán trưởng đăng ký mua từ 03/12, tổng khoảng 16 tỷ đồng theo giá 67.300 đồng phiên 04/12. Ông Bolat vừa mua xong 350.000 cổ phiếu (26/10–23/11) và nay đăng ký thêm 100.000. CTD cũng đăng ký bán 1.153.847 cổ phiếu quỹ.",
+   "chart_title": "Khối lượng đăng ký mua lớn nhất",
+   "chart_sub": "Đơn vị: nghìn cổ phiếu, thực hiện 03–31/12",
+   "rows": [
+    {"sym": "CT", "sub": "Bolat Duisenov", "val": 100.0, "label": "100,0"},
+    {"sym": "PTGĐ", "sub": "Nguyễn Chí Thiện", "val": 59.981, "label": "60,0"},
+    {"sym": "PTGĐ", "sub": "N. Trình Thuỳ Trang", "val": 30.288, "label": "30,3"}
+   ]
+  },
+  {
+   "headline": "Chủ tịch DIG đăng ký mua thêm 5 triệu cổ phiếu, Nutifood Bình Dương muốn mua 2 triệu cổ phiếu QNS",
+   "body": "Ông Nguyễn Hùng Cường đã mua 5 triệu cổ phiếu DIG (12/10–02/11) lên 4,00%, nay đăng ký mua thêm 5 triệu (02–31/12), khoảng 47,5 tỷ đồng theo giá phiên 04/12. Nutifood Bình Dương nắm 4,54% QNS, đăng ký mua 2 triệu cổ phiếu (02–31/12). Phó TGĐ ANV Doãn Chí Thiên đăng ký mua 1 triệu cổ phiếu. Đăng ký chưa chắc được thực hiện hết.",
+   "chart_title": "Đăng ký mua của lãnh đạo, cổ đông lớn",
+   "chart_sub": "Đơn vị: triệu cổ phiếu, theo thông báo trên SSI",
+   "rows": [
+    {"sym": "DIG", "sub": "Mua · 02–31/12", "val": 5, "label": "5"},
+    {"sym": "QNS", "sub": "Mua · 02–31/12", "val": 2, "label": "2"},
+    {"sym": "ANV", "sub": "Mua · 02–31/12", "val": 1, "label": "1"}
+   ]
+  }
+ ]
+}
