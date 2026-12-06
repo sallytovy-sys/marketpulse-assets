@@ -1,0 +1,104 @@
+{
+ "tag": "0612",
+ "date": "06/12/2026",
+ "source": "Nguồn: CafeF, VnEconomy, Thị trường Tài chính Tiền tệ, Người Quan sát, VietTimes, Tinnhanhchungkhoan, Vietstock, CBTT HNX, SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Chủ Nhật · 06/12/2026",
+   "headline": "Tuần chốt quyền lớn: BIDV chia gần 1,4 tỷ cổ phiếu, MSB chào bán 936 triệu cổ phiếu",
+   "bullets": [
+    "BID và MSB cùng giao dịch không hưởng quyền ngày 8/12",
+    "MSB chào bán giá 10.000 đồng, thấp hơn 37,5% giá đóng cửa phiên 04/12",
+    "FOX, VHC chốt cổ tức tiền mặt; lệnh lớn chờ: TIN, YBM, ILA"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Câu chuyện doanh nghiệp · BID",
+   "headline": "Lộ trình chia cổ tức cổ phiếu",
+   "items": [
+    [
+     "18/8/2026",
+     "BIDV phân phối khoảng 498,16 triệu cổ phiếu, vốn điều lệ lên hơn 77.782 tỷ đồng."
+    ],
+    [
+     "25/11/2026",
+     "Ngân hàng Nhà nước chấp thuận tăng vốn thêm tối đa gần 13.973 tỷ đồng."
+    ],
+    [
+     "08/12/2026",
+     "Ngày giao dịch không hưởng quyền: tỷ lệ 100:17,9636, nguồn lợi nhuận chưa phân phối năm 2023."
+    ],
+    [
+     "09/12/2026",
+     "Ngày đăng ký cuối cùng. Số cổ phiếu lưu hành dự kiến từ gần 7,78 tỷ lên khoảng 9,18 tỷ."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Lịch chốt quyền tuần 7–11/12",
+   "headline": "Ai chốt quyền tuần này?",
+   "rows": [
+    [
+     "Mã",
+     "Quyền",
+     "Không hưởng quyền"
+    ],
+    [
+     "BID",
+     "Cổ phiếu 17,96%",
+     "08/12"
+    ],
+    [
+     "MSB",
+     "Mua 100:25, 10.000đ",
+     "08/12"
+    ],
+    [
+     "FOX",
+     "Tiền 20% + CP 15%",
+     "09/12"
+    ],
+    [
+     "VHC",
+     "Tiền 3.000 đ/cp",
+     "ĐKCC 10/12"
+    ]
+   ],
+   "note": "MSB: chuyển nhượng quyền 14/12–29/12, đăng ký mua và nộp tiền 14/12/2026–5/1/2027, dự kiến thu 9.360 tỷ đồng, vốn điều lệ từ 37.440 lên 46.800 tỷ đồng. FOX trả tiền ngày 29/12 (hơn 1.477 tỷ đồng); VHC trả ngày 22/12. Giá tham chiếu ngày không hưởng quyền được điều chỉnh theo quy định."
+  },
+  {
+   "type": "deals",
+   "title": "Lệnh lớn đang chờ thực hiện",
+   "headline": "Ai đang đăng ký mua/bán?",
+   "items": [
+    {
+     "sym": "TIN",
+     "action": "MUA",
+     "qty": "1.226.709 cp",
+     "who": "Ông Lê Hữu Toàn, Phó Tổng giám đốc, nhu cầu cá nhân",
+     "time": "9/12 – 31/12/2026",
+     "note": "Đang nắm 935.977 cp (1,02%)"
+    },
+    {
+     "sym": "YBM",
+     "action": "MUA",
+     "qty": "245.000 cp",
+     "who": "Ông Phan Thế Tùng, Phó Tổng giám đốc",
+     "time": "8/12 – 30/12/2026",
+     "note": "Sở hữu dự kiến 9,29%"
+    },
+    {
+     "sym": "ILA",
+     "action": "BÁN",
+     "qty": "1 triệu cp",
+     "who": "Ông Võ Xuân Phong, Chủ tịch HĐQT, nhu cầu tài chính cá nhân",
+     "time": "7/12/2026 – 5/1/2027",
+     "note": "Đang nắm 18,37%"
+    }
+   ]
+  }
+ ]
+}
