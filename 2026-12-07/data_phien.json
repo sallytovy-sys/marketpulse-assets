@@ -1,0 +1,59 @@
+{
+ "date": "07/12/2026",
+ "tag": "0712",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index giảm nhẹ 1,75 điểm, VHM mất 3,82%",
+   "body": "VN-Index giảm 0,11% về 1.657,80 điểm sau 1 phiên tăng, trong khi VN30 nhích 0,02%. Khối lượng khớp khoảng 339 triệu cổ phiếu, thấp nhất trong 3 tháng; 13/24 mã thanh khoản lớn trên HOSE giảm giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 07/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VHM", "sub": "−2.100 đ", "val": 3.82, "label": "−3,82%"},
+    {"sym": "BID", "sub": "−550 đ", "val": 1.84, "label": "−1,84%"},
+    {"sym": "STB", "sub": "+1.100 đ", "val": 1.55, "label": "+1,55%"},
+    {"sym": "FPT", "sub": "+450 đ", "val": 0.96, "label": "+0,96%"},
+    {"sym": "VN-Index", "sub": "−1,75 điểm", "val": 0.11, "label": "−0,11%"}
+   ]
+  },
+  {
+   "headline": "STB tăng 1,55%, VNM nối dài đà hồi",
+   "body": "STB tăng 1,55% lên 71.900 đồng với khoảng 477 tỷ đồng khớp lệnh. VNM tăng 1,47% lên 55.300 đồng, TPB tăng 1,23%. FPT tăng 0,96% và được khối ngoại mua ròng 70,3 tỷ đồng.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 07/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "STB", "sub": "+1.100 đ", "val": 1.55, "label": "+1,55%"},
+    {"sym": "VNM", "sub": "+800 đ", "val": 1.47, "label": "+1,47%"},
+    {"sym": "TPB", "sub": "+150 đ", "val": 1.23, "label": "+1,23%"},
+    {"sym": "FPT", "sub": "+450 đ", "val": 0.96, "label": "+0,96%"},
+    {"sym": "VJC", "sub": "+900 đ", "val": 0.68, "label": "+0,68%"}
+   ]
+  },
+  {
+   "headline": "VHM giảm 3,82%, dẫn đầu thanh khoản với 654 tỷ đồng",
+   "body": "VHM, BID, NVL, TCB và HDB giảm mạnh nhất trong 24 mã thanh khoản cao. VHM về 52.900 đồng, khớp khoảng 653,9 tỷ đồng, cao nhất HOSE. BID mất 1,84% trước ngày GDKHQ 08/12.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 07/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VHM", "sub": "−2.100 đ", "val": 3.82, "label": "−3,82%"},
+    {"sym": "BID", "sub": "−550 đ", "val": 1.84, "label": "−1,84%"},
+    {"sym": "NVL", "sub": "−170 đ", "val": 1.67, "label": "−1,67%"},
+    {"sym": "TCB", "sub": "−300 đ", "val": 1.40, "label": "−1,40%"},
+    {"sym": "HDB", "sub": "−250 đ", "val": 1.18, "label": "−1,18%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 154 tỷ đồng, gom HPG và FPT",
+   "body": "HPG được mua ròng 76,5 tỷ đồng, FPT 70,3 tỷ đồng, TCB 32,2 tỷ đồng. Chiều bán, HDB bị bán ròng 24,6 tỷ đồng, STB 10,9 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 07/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "HPG", "sub": "Mua ròng", "val": 76.5, "label": "+76,5"},
+    {"sym": "FPT", "sub": "Mua ròng", "val": 70.3, "label": "+70,3"},
+    {"sym": "TCB", "sub": "Mua ròng", "val": 32.2, "label": "+32,2"},
+    {"sym": "HDB", "sub": "Bán ròng", "val": 24.6, "label": "−24,6"},
+    {"sym": "STB", "sub": "Bán ròng", "val": 10.9, "label": "−10,9"}
+   ]
+  }
+ ]
+}
