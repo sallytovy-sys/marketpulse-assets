@@ -1,0 +1,142 @@
+{
+ "date": "08/12/2026",
+ "tag": "BID",
+ "source": "Nguồn: SSI · BCTC quý 3/2026",
+ "slides": [
+  {
+   "headline": "BID: lợi nhuận cổ đông mẹ quý 3 tăng gần 40%, thu nhập hoạt động tăng 9,7%",
+   "body": "Quý 3/2026, BIDV (BID) đạt 23.206 tỷ đồng tổng thu nhập hoạt động (+9,7% so với cùng kỳ), trong đó thu nhập lãi thuần 17.056 tỷ (+12,4%). Lợi nhuận trước thuế tăng 39,3% lên 10.579 tỷ đồng; lợi nhuận thuộc cổ đông công ty mẹ đạt 8.331 tỷ đồng (+39,9%).",
+   "chart_title": "Quý 3/2026 so với quý 3/2025",
+   "chart_sub": "Mức thay đổi so với cùng kỳ, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "LN mẹ",
+     "sub": "8.331 tỷ",
+     "val": 39.9,
+     "label": "+39,9%"
+    },
+    {
+     "sym": "LNTT",
+     "sub": "10.579 tỷ",
+     "val": 39.3,
+     "label": "+39,3%"
+    },
+    {
+     "sym": "Lãi thuần",
+     "sub": "17.056 tỷ",
+     "val": 12.4,
+     "label": "+12,4%"
+    },
+    {
+     "sym": "Tổng TNHĐ",
+     "sub": "23.206 tỷ",
+     "val": 9.7,
+     "label": "+9,7%"
+    }
+   ]
+  },
+  {
+   "headline": "Lợi nhuận cổ đông mẹ tăng 2 quý liên tiếp, lũy kế 9 tháng tăng 25,5%",
+   "body": "Lợi nhuận thuộc cổ đông công ty mẹ quý 3/2026 đạt 8.331 tỷ đồng, tăng 2,3% so với quý 2 và cao thứ hai trong 8 quý gần đây, sau quý 4/2025 (11.356 tỷ). Lũy kế 9 tháng 2026 đạt 23.278 tỷ đồng, tăng 25,5% và bằng 77,8% cả năm 2025.",
+   "chart_title": "Lợi nhuận cổ đông công ty mẹ theo quý",
+   "chart_sub": "Đơn vị: tỷ đồng, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "Q3/2026",
+     "sub": "",
+     "val": 8331,
+     "label": "8.331"
+    },
+    {
+     "sym": "Q2/2026",
+     "sub": "",
+     "val": 8146,
+     "label": "8.146"
+    },
+    {
+     "sym": "Q1/2026",
+     "sub": "",
+     "val": 6801,
+     "label": "6.801"
+    },
+    {
+     "sym": "Q4/2025",
+     "sub": "",
+     "val": 11356,
+     "label": "11.356"
+    },
+    {
+     "sym": "Q3/2025",
+     "sub": "",
+     "val": 5953,
+     "label": "5.953"
+    },
+    {
+     "sym": "Q2/2025",
+     "sub": "",
+     "val": 6755,
+     "label": "6.755"
+    }
+   ]
+  },
+  {
+   "headline": "Chi phí dự phòng rủi ro tín dụng giảm 25%, lợi nhuận tăng nhanh hơn thu nhập",
+   "body": "Lợi nhuận trước dự phòng quý 3/2026 đạt 15.219 tỷ đồng (+10,4%), chi phí hoạt động tăng 8,3% lên 7.987 tỷ. Chi phí dự phòng rủi ro tín dụng giảm 25,0%, từ 6.186 tỷ xuống 4.640 tỷ đồng, giúp lợi nhuận trước thuế tăng 39,3%. Tỷ lệ chi phí trên thu nhập khoảng 34,4%.",
+   "chart_title": "Các khoản chính quý 3/2026 so với cùng kỳ",
+   "chart_sub": "Mức thay đổi so với quý 3/2025, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "Dự phòng",
+     "sub": "4.640 tỷ",
+     "val": 25.0,
+     "label": "−25,0%"
+    },
+    {
+     "sym": "Trước DP",
+     "sub": "15.219 tỷ",
+     "val": 10.4,
+     "label": "+10,4%"
+    },
+    {
+     "sym": "Chi phí HĐ",
+     "sub": "7.987 tỷ",
+     "val": 8.3,
+     "label": "+8,3%"
+    },
+    {
+     "sym": "Phí dịch vụ",
+     "sub": "1.858 tỷ",
+     "val": 7.2,
+     "label": "+7,2%"
+    }
+   ]
+  },
+  {
+   "headline": "SSI Research chấm BID 60/100 điểm cơ bản; P/E khoảng 6,5 lần (phiên 07/12)",
+   "body": "Với giá đóng cửa 29.350 đồng (phiên 07/12) và EPS 12 tháng 4.524 đồng, P/E của BID khoảng 6,5 lần (quý 3/2025: 14,4 lần), P/B khoảng 1,16 lần, ROE 12 tháng 18,1%. Điểm của SSI là thứ hạng tương đối, không phải khuyến nghị.",
+   "chart_title": "Điểm đánh giá của SSI Research",
+   "chart_sub": "Thang 100, xếp hạng tương đối trong nhóm cổ phiếu được chấm",
+   "rows": [
+    {
+     "sym": "FA",
+     "sub": "Phân tích cơ bản",
+     "val": 60,
+     "label": "60/100"
+    },
+    {
+     "sym": "Ngành",
+     "sub": "Triển vọng ngành",
+     "val": 47,
+     "label": "47/100"
+    },
+    {
+     "sym": "TA",
+     "sub": "Phân tích kỹ thuật",
+     "val": 42,
+     "label": "42/100"
+    }
+   ]
+  }
+ ],
+ "kind": "sang"
+}
