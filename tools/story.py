@@ -5,7 +5,7 @@
                  "rows":[["Doanh thu thuan Q3","-20,1%","down"],["LN co dong me","+11,8%","up"],["P/E","8,6 lan","flat"]],
                  "date":"19/11"}   (rows: 3-4 dong; label tu dong theo kind)
   Ky thuat T7-CN: python3 tools/story.py <story.json> <out.jpg> --kind ta (json: series nen|pa, date, big, sub, rows)
-  Tin toi:         python3 tools/story.py <story.json> <out.jpg> --kind toi  (json: date, big, sub, rows)
+  Tin toi:         python3 tools/story.py <story.json> <out.jpg> --kind toi  (json: date, big, sub, rows [, cta, cta_size, foot] - story-only T3/T5 tu 08/12: cta = dong nguon)
   Chuyen F0:       python3 tools/story.py <tapN_1.png> <out.jpg> --kind f0
 Mau KHOA theo kind: sang=#1D5FD1, chieu=#E85D00 (khong doc accent tu data).
 """
@@ -44,8 +44,8 @@ def toi(d):
 <div id="big" style="margin-top:40px;font-weight:800;font-size:150px;letter-spacing:-6px;line-height:.95;color:{acc};white-space:nowrap">{d['big']}</div>
 <div style="margin-top:24px;font-weight:700;font-size:52px;line-height:1.2">{d['sub']}</div>
 <div style="margin-top:50px">{rows}</div>
-<div style="position:absolute;left:80px;right:80px;bottom:380px;border:4px dashed {acc};border-radius:28px;padding:30px;text-align:center;font-weight:700;font-size:40px;color:{acc}">{CTA['toi']}</div>
-<div style="position:absolute;left:80px;right:80px;bottom:300px;text-align:center;font-size:26px;color:#9AA0AA">Tổng hợp từ thông tin công bố · Không phải khuyến nghị đầu tư</div>
+<div style="position:absolute;left:80px;right:80px;bottom:380px;border:4px dashed {acc};border-radius:28px;padding:30px;text-align:center;font-weight:700;font-size:{d.get('cta_size',40)}px;color:{acc}">{d.get('cta') or CTA['toi']}</div>
+<div style="position:absolute;left:80px;right:80px;bottom:300px;text-align:center;font-size:26px;color:#9AA0AA">{d.get('foot') or 'Tổng hợp từ thông tin công bố · Không phải khuyến nghị đầu tư'}</div>
 </div><script>const b=document.getElementById('big');let s=150;while(b.scrollWidth>920&&s>70){{s-=6;b.style.fontSize=s+'px'}}</script></body></html>'''
 def f0(cover):
     im=Image.open(cover).convert('RGB'); bg=im.getpixel((20,20))
