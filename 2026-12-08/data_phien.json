@@ -1,0 +1,59 @@
+{
+ "date": "08/12/2026",
+ "tag": "0812",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index mất 14,84 điểm, VCB giảm 3,93%",
+   "body": "VN-Index giảm 0,90% về 1.642,96 điểm, phiên giảm thứ 2 liên tiếp; VN30 mất 0,99%. Khối lượng khớp khoảng 494 triệu cổ phiếu, tăng 45,6% so với phiên trước. 19/24 mã thanh khoản lớn trên HOSE giảm giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 08/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VCB", "sub": "−1.950 đ", "val": 3.93, "label": "−3,93%"},
+    {"sym": "VHM", "sub": "−900 đ", "val": 1.70, "label": "−1,70%"},
+    {"sym": "BID", "sub": "−400 đ", "val": 1.61, "label": "−1,61%"},
+    {"sym": "FPT", "sub": "+650 đ", "val": 1.38, "label": "+1,38%"},
+    {"sym": "VN-Index", "sub": "−14,84 điểm", "val": 0.90, "label": "−0,90%"}
+   ]
+  },
+  {
+   "headline": "Chỉ 4/24 mã lớn tăng giá, MSB tăng 4,08%",
+   "body": "MSB lên 15.300 đồng so với giá tham chiếu 14.700 đồng. FPT tăng 1,38% lên 47.850 đồng, dẫn đầu HOSE với khoảng 1.076 tỷ đồng khớp lệnh. MWG và VIC tăng nhẹ, MBB đứng giá.",
+   "chart_title": "5 cổ phiếu diễn biến tốt nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 08/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "MSB", "sub": "+600 đ", "val": 4.08, "label": "+4,08%"},
+    {"sym": "FPT", "sub": "+650 đ", "val": 1.38, "label": "+1,38%"},
+    {"sym": "MWG", "sub": "+400 đ", "val": 0.58, "label": "+0,58%"},
+    {"sym": "VIC", "sub": "+1.000 đ", "val": 0.42, "label": "+0,42%"},
+    {"sym": "MBB", "sub": "0 đ", "val": 0.0, "label": "0,00%"}
+   ]
+  },
+  {
+   "headline": "VCI giảm 4,40%, nhóm chứng khoán và ngân hàng chịu áp lực",
+   "body": "VCI về 17.400 đồng, VCB mất 3,93% xuống 47.700 đồng. VIX giảm 3,39%, GEX giảm 3,23%, BSR giảm 3,02%; SSI cũng mất 2,96% với khoảng 449 tỷ đồng khớp lệnh.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 08/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VCI", "sub": "−800 đ", "val": 4.40, "label": "−4,40%"},
+    {"sym": "VCB", "sub": "−1.950 đ", "val": 3.93, "label": "−3,93%"},
+    {"sym": "VIX", "sub": "−400 đ", "val": 3.39, "label": "−3,39%"},
+    {"sym": "GEX", "sub": "−600 đ", "val": 3.23, "label": "−3,23%"},
+    {"sym": "BSR", "sub": "−700 đ", "val": 3.02, "label": "−3,02%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 326 tỷ đồng, riêng FPT được mua 223 tỷ",
+   "body": "FPT được mua ròng 223,3 tỷ đồng, MBB 44,3 tỷ đồng, ACB 19,3 tỷ đồng. Chiều bán, VIC bị bán ròng 78,0 tỷ đồng, STB 73,3 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 08/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "Mua ròng", "val": 223.3, "label": "+223,3"},
+    {"sym": "MBB", "sub": "Mua ròng", "val": 44.3, "label": "+44,3"},
+    {"sym": "ACB", "sub": "Mua ròng", "val": 19.3, "label": "+19,3"},
+    {"sym": "VIC", "sub": "Bán ròng", "val": 78.0, "label": "−78,0"},
+    {"sym": "STB", "sub": "Bán ròng", "val": 73.3, "label": "−73,3"}
+   ]
+  }
+ ]
+}
