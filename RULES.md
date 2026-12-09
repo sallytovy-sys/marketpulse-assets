@@ -9,11 +9,12 @@ Chủ kênh: Sally. Chốt ngày 19/11/2026. Chỉ chủ kênh được thay đ�
 ## 1. Thiết kế đã duyệt (KHÓA)
 | Giờ | Bài | Màu nhấn | Template | Lệnh dựng |
 |---|---|---|---|---|
-| 7h45 T2–T6 | Doanh nghiệp sáng nay | XANH DƯƠNG #1D5FD1 | Trắng 1080×1080, Inter Tight, 4 slide | `tools/render.py ... --kind sang` |
+| 7h45 T2–T6 (TẠM HOÃN từ 08/12/2026) | Doanh nghiệp sáng nay | XANH DƯƠNG #1D5FD1 | Trắng 1080×1080, Inter Tight, 4 slide | `tools/render.py ... --kind sang` |
 | 11h45 hằng ngày | Chuyện F0 | Tím #6A4CF5, nền kem | Truyện tranh 1080×1350, 6 slide | Chỉ đăng tập đã duyệt trong `chuyen-f0/queue.json` |
 | 19h00 T2–CN | 🔥 Tin nóng tối nay | ĐỎ #E5484D trên nền tối #0F1115 | 1080×1350, Inter Tight, 4–5 slide (cover / timeline / table / deals) | `tools/render_toi.py <data.json> <thư mục>` (mẫu tools/examples/toi_2111.json) |
 | 8h45 T7–CN | 🕯️ Học nến Nhật | XANH NGỌC #0D9488 trên nền trắng | 1080×1350, 5 slide (cover/explain/list/chart/list) | `tools/render_ta.py` series "nen" (mẫu tools/examples/nen_2211.json) |
 | 16h05 T7–CN | 📐 Price Action | XANH NGỌC #0D9488 trên nền trắng | 1080×1350, 5 slide | `tools/render_ta.py` series "pa" (mẫu tools/examples/pa_2111.json) |
+| 8h00 T2/T4/T6 | 📐 Price Action (phân tích 1 mã) | XANH NGỌC #0D9488 nền trắng | 1080×1350, 7 slide | `tools/render_ta.py` series "pa" (mẫu tools/examples/pa_sang_mau.json) |
 | 16h05 T2–T6 | Thị trường phiên | CAM #E85D00 | Trắng 1080×1080, Inter Tight, 4 slide | `tools/render.py ... --kind chieu` |
 
 ### Story sau mỗi bài (Sally duyệt 19/11/2026)

@@ -29,14 +29,16 @@
 ## 4. Lịch
 | Giờ | Ngày | Việc | Slot |
 |---|---|---|---|
-| 7:43 | T2–T6 | ĐĂNG bài sáng đã chuẩn bị (thiếu thì dựng gấp theo §5.1 rồi đăng) | sang |
+| 7:43 | T2–T6 | ~~ĐĂNG bài sáng "Doanh nghiệp sáng nay"~~ TẠM HOÃN từ 08/12/2026 | sang |
+| 7:58 | T2/T4/T6 | ĐĂNG bài Price Action sáng đã chuẩn bị (§5.7) | pa |
 | 8:43 | T7–CN | ĐĂNG bài nến (thiếu thì dựng gấp §5.4) | nen |
 | 11:43 | Hằng ngày | ĐĂNG Chuyện F0 theo queue.json | F0 |
 | 16:03 | T7–CN | ĐĂNG bài price action (thiếu thì dựng gấp §5.4) | pa |
 | 16:05 | T2–T6 | DỰNG + ĐĂNG bài phiên (dữ liệu chỉ có sau giờ đóng cửa) | chieu |
 | 17:47 | Hằng ngày | CHUẨN BỊ tin tối hôm nay (§5.3), không đụng Buffer | toi |
 | 18:58 | Hằng ngày | ĐĂNG tin tối đã chuẩn bị | toi |
-| 20:43 | CN–T5 | CHUẨN BỊ bài sáng của phiên kế tiếp (§5.1), không đụng Buffer | sang |
+| 20:43 | CN–T5 | ~~CHUẨN BỊ bài sáng (§5.1)~~ TẠM HOÃN từ 08/12/2026 | sang |
+| 20:33 | CN/T3/T5 | CHUẨN BỊ Price Action sáng hôm sau (§5.7), không đụng Buffer | pa |
 | 20:23 | T2–T6 | SÀNG LỌC + CHUẨN BỊ phân tích cổ phiếu (§5.6), không đụng Buffer | ptcp |
 | 20:58 | T2–T6 | ĐĂNG phân tích cổ phiếu nếu đã chuẩn bị (lúc 21:00) | ptcp |
 | 20:13 | T6 | CHUẨN BỊ 4 bài kỹ thuật T7 + CN (§5.4), không đụng Buffer | nen, pa |
@@ -82,3 +84,19 @@ Mỗi lần CHUẨN BỊ xong: báo Sally (tiêu đề, nội dung chính, đư�
 - Dựng: sửa `tools/ptcp/data.py` (OHLCV), các vùng/nhãn trong `charts.py`, chữ trong `slides.py`; story.jpg = slide 1 trên nền #0F1A33 1080×1920 kèm "PHÂN TÍCH CỔ PHIẾU MỚI". Mở ảnh kiểm tra chữ chồng chữ trước khi lưu.
 - Caption: "🔍 PHÂN TÍCH CỔ PHIẾU | <MÃ> <±x%> <TIÊU ĐỀ IN HOA>" · 4 đoạn ①–④ · "👉 3 điều cần theo dõi" · câu hỏi · Nguồn SSI · "⚠️ Bài viết chỉ nhằm mục đích thông tin, không phải khuyến nghị đầu tư." · #MarketPulse #<MÃ> #PhanTichCoPhieu #ChungKhoan. Lưu `<YYYY-MM-DD>/ptcp/`.
 - Kiểm tra số liệu trước khi lưu: mọi % tính lại bằng code, không nói "trần" nếu giá đóng cửa chưa bằng giá trần.
+
+### 5.7 Price Action sáng T2/T4/T6 (XANH NGỌC, `tools/render_ta.py` series "pa") – Sally duyệt mẫu FPT 08/12/2026
+- Đăng 8h00 T2/T4/T6; chuẩn bị tối hôm trước (CN/T3/T5). Thư mục `<ngày đăng YYYY-MM-DD>/pa/`. Đã là bài sẵn sàng (§1) thì không làm lại.
+- Chọn 1 mã VN30 (hoặc VNINDEX/VN30) có cấu trúc giá rõ ràng ở phiên vừa đóng cửa (vừa chạm/vượt/thủng vùng hỗ trợ–kháng cự quan trọng, đáy/đỉnh cao hơn hoặc thấp hơn, nến có khối lượng lớn). Không lặp mã đã làm trong 10 ngày (xem */pa/data.json). Dữ liệu SSI marketdata_list_stock_daily_data khoảng 2–3 tháng; MỌI mốc giá, % và tỷ lệ khối lượng tính bằng script Python trên OHLCV.
+- data.json theo tools/examples/pa_sang_mau.json: "series":"pa" (nhãn "📐 PRICE ACTION", không ghi "chuyên sâu"), "tag":"DDMM", "kicker":"<Thứ> · DD/MM/YYYY · Price Action", "source":"Nguồn: SSI · giá <MÃ> theo ngày". 7 slide:
+  1 cover: "<MÃ>: <điểm chính>" + sub 1–2 câu;
+  2 chart "Bước 1 · Xác định xu hướng": toàn giai đoạn, hl đỉnh/đáy then chốt, marks giá;
+  3 chart "Bước 2 · Vùng hỗ trợ": ~15 phiên gần nhất, zone hỗ trợ, marks các lần chạm;
+  4 chart "Bước 3 · Vùng kháng cự": ~20 phiên gần nhất, zone kháng cự, hl phiên gần nhất, marks là ngày (DD/MM);
+  5 list "Bước 4 · Đọc cây nến <DD/MM>": OHLC, râu/thân, khối lượng so với TB 20 phiên, ý nghĩa;
+  6 list "Bước 5 · Kịch bản theo dõi": 3–4 mốc "Nếu đóng cửa trên/dưới X: …" (chỉ mô tả cấu trúc, không dự báo, không khuyên mua/bán);
+  7 list "Bài học price action": 4 nguyên tắc.
+- `python3 tools/render_ta.py <data.json> <ngày>/pa`; overflow True thì rút gọn. Mở slide 1, 2, 4 kiểm tra chữ không tràn, nhãn không đè nhau.
+- story.json theo tools/examples/story_ta_pa.json ("series":"pa") → `python3 tools/story.py <story.json> <ngày>/pa/story.jpg --kind ta`.
+- Caption (caption_ig.txt dài, caption_fb.txt) theo mẫu 2026-12-09/pa/: dòng đầu "📐 PRICE ACTION · <MÃ>: <TIÊU ĐỀ>", tóm tắt 5 bước, câu hỏi kéo bình luận, "🔔 Theo dõi @marketpulse.vn" (FB "MarketPulse.Vn"), "📊 Nguồn: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.", #<MÃ> #priceaction #phantichkythuat #chungkhoan #marketpulse.
+- Không dòng công khai hoa hồng, không link UTM dài, không khuyến nghị mua/bán, không giá mục tiêu, không dự báo giá bằng con số.
