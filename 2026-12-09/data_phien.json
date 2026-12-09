@@ -1,0 +1,59 @@
+{
+ "date": "09/12/2026",
+ "tag": "0912",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index tăng 29,02 điểm, VHM tăng 5,77%",
+   "body": "VN-Index tăng 1,77% lên 1.671,98 điểm, phiên tăng đầu tiên sau 2 phiên giảm; VN30 tăng 1,33%. Khối lượng khớp khoảng 521 triệu cổ phiếu, tăng 5,6% so với phiên trước. 20/24 mã thanh khoản lớn trên HOSE tăng giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 09/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VHM", "sub": "+3.000 đ", "val": 5.77, "label": "+5,77%"},
+    {"sym": "VCB", "sub": "+1.650 đ", "val": 3.46, "label": "+3,46%"},
+    {"sym": "VIC", "sub": "+6.500 đ", "val": 2.73, "label": "+2,73%"},
+    {"sym": "FPT", "sub": "−400 đ", "val": 0.84, "label": "−0,84%"},
+    {"sym": "VN-Index", "sub": "+29,02 điểm", "val": 1.77, "label": "+1,77%"}
+   ]
+  },
+  {
+   "headline": "Nhóm chứng khoán bật tăng, VIX tăng 6,14%",
+   "body": "VIX lên 12.100 đồng, VND tăng 5,79% lên 13.700 đồng, SSI tăng 3,60%. VHM tăng 5,77% lên 55.000 đồng, khớp khoảng 619 tỷ đồng. GEX tăng 5,00% lên 18.900 đồng.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 09/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VIX", "sub": "+700 đ", "val": 6.14, "label": "+6,14%"},
+    {"sym": "VND", "sub": "+750 đ", "val": 5.79, "label": "+5,79%"},
+    {"sym": "VHM", "sub": "+3.000 đ", "val": 5.77, "label": "+5,77%"},
+    {"sym": "GEX", "sub": "+900 đ", "val": 5.00, "label": "+5,00%"},
+    {"sym": "SSI", "sub": "+650 đ", "val": 3.60, "label": "+3,60%"}
+   ]
+  },
+  {
+   "headline": "Chỉ 3/24 mã lớn giảm, FPT có lúc chạm giá sàn",
+   "body": "BSR giảm 1,78% về 22.100 đồng, HDB giảm 0,97%. FPT có lúc xuống giá sàn 44.550 đồng rồi hồi về 47.400 đồng, giảm 0,84%. ACB đứng giá, MBB tăng nhẹ 0,27%.",
+   "chart_title": "5 cổ phiếu diễn biến kém nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 09/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "BSR", "sub": "−400 đ", "val": 1.78, "label": "−1,78%"},
+    {"sym": "HDB", "sub": "−200 đ", "val": 0.97, "label": "−0,97%"},
+    {"sym": "FPT", "sub": "−400 đ", "val": 0.84, "label": "−0,84%"},
+    {"sym": "ACB", "sub": "0 đ", "val": 0.0, "label": "0,00%"},
+    {"sym": "MBB", "sub": "+50 đ", "val": 0.27, "label": "+0,27%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 330 tỷ đồng, VIC dẫn đầu",
+   "body": "VIC được mua ròng 166,9 tỷ đồng, FPT 101,1 tỷ đồng, VHM 43,2 tỷ đồng. Chiều bán, HDB bị bán ròng 58,9 tỷ đồng, BSR 34,8 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 09/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VIC", "sub": "Mua ròng", "val": 166.9, "label": "+166,9"},
+    {"sym": "FPT", "sub": "Mua ròng", "val": 101.1, "label": "+101,1"},
+    {"sym": "VHM", "sub": "Mua ròng", "val": 43.2, "label": "+43,2"},
+    {"sym": "HDB", "sub": "Bán ròng", "val": 58.9, "label": "−58,9"},
+    {"sym": "BSR", "sub": "Bán ròng", "val": 34.8, "label": "−34,8"}
+   ]
+  }
+ ]
+}
