@@ -33,7 +33,6 @@
 | 7:58 | T2/T4/T6 | ĐĂNG bài Price Action sáng đã chuẩn bị (§5.7) | pa |
 | 8:43 | T7–CN | ĐĂNG bài nến (thiếu thì dựng gấp §5.4) | nen |
 | 11:43 | Hằng ngày | ĐĂNG Chuyện F0 theo queue.json | F0 |
-| 16:03 | T7–CN | ĐĂNG bài price action (thiếu thì dựng gấp §5.4) | pa |
 | 16:05 | T2–T6 | DỰNG + ĐĂNG bài phiên (dữ liệu chỉ có sau giờ đóng cửa) | chieu |
 | 17:47 | Hằng ngày | CHUẨN BỊ tin tối hôm nay (§5.3), không đụng Buffer | toi |
 | 18:58 | Hằng ngày | ĐĂNG tin tối đã chuẩn bị | toi |
@@ -41,6 +40,8 @@
 | 20:33 | CN/T3/T5 | CHUẨN BỊ Price Action sáng hôm sau (§5.7), không đụng Buffer | pa |
 | 20:23 | T2–T6 | SÀNG LỌC + CHUẨN BỊ phân tích cổ phiếu (§5.6), không đụng Buffer | ptcp |
 | 20:58 | T2–T6 | ĐĂNG phân tích cổ phiếu nếu đã chuẩn bị (lúc 21:00) | ptcp |
+| 19:13 | T2/T4/T6 | CHUẨN BỊ Tin nóng phân tích 1 mã (§5.8), không đụng Buffer | toi |
+| 20:58 | T2/T4/T6 | ĐĂNG Tin nóng phân tích 1 mã đã chuẩn bị (lúc 21:00) | toi |
 | 20:13 | T6 | CHUẨN BỊ 4 bài kỹ thuật T7 + CN (§5.4), không đụng Buffer | nen, pa |
 Mỗi lần CHUẨN BỊ xong: báo Sally (tiêu đề, nội dung chính, đường dẫn thư mục) để Sally xem trước; Sally muốn sửa thì sửa trong repo trước giờ đăng.
 
@@ -100,3 +101,20 @@ Mỗi lần CHUẨN BỊ xong: báo Sally (tiêu đề, nội dung chính, đư�
 - story.json theo tools/examples/story_ta_pa.json ("series":"pa") → `python3 tools/story.py <story.json> <ngày>/pa/story.jpg --kind ta`.
 - Caption (caption_ig.txt dài, caption_fb.txt) theo mẫu 2026-12-09/pa/: dòng đầu "📐 PRICE ACTION · <MÃ>: <TIÊU ĐỀ>", tóm tắt 5 bước, câu hỏi kéo bình luận, "🔔 Theo dõi @marketpulse.vn" (FB "MarketPulse.Vn"), "📊 Nguồn: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.", #<MÃ> #priceaction #phantichkythuat #chungkhoan #marketpulse.
 - Không dòng công khai hoa hồng, không link UTM dài, không khuyến nghị mua/bán, không giá mục tiêu, không dự báo giá bằng con số.
+
+### 5.8 Tin nóng phân tích 1 mã T2/T4/T6 (ĐỎ nền tối, `tools/render_toi.py`) – Sally duyệt mẫu TLG 08/12/2026
+- Đăng 21h00 T2/T4/T6 (feed + story); chuẩn bị 19h13 cùng ngày. Thư mục `<hôm nay YYYY-MM-DD>/toi/`. Đã là bài sẵn sàng thì không làm lại. (Story Tin nóng tối T3/T5 là lịch khác.)
+- Chọn 1 mã có tin quan trọng nhất trong 24–48 giờ (M&A/chào mua, giao dịch lớn của nội bộ/cổ đông lớn, KQKD bất ngờ, sự kiện ảnh hưởng giá…), ưu tiên mã được báo tài chính nhắc nhiều nhất; không lặp mã chính của 7 ngày gần nhất (*/toi/data.json, story.json) trừ khi có diễn biến mới. Lưu nguồn đã xác minh vào `toi/nguon.md`.
+- Dữ liệu SSI: marketdata_list_stock_daily_data (3 tháng), fundamental_list_income_summary, fundamental_list_financial_ratios. Mọi %, P/E, P/B, tỷ lệ khối lượng tự tính bằng code (P/E, P/B theo giá đóng cửa mới nhất và EPS/BVPS quý gần nhất của SSI).
+- data.json theo tools/examples/toi_1ma_mau.json (cấu trúc toi_2111.json), "source":"Nguồn: <các nguồn chính>, dữ liệu SSI". 6 slide `python3 tools/render_toi.py <data.json> <hôm nay>/toi`:
+  1 cover: kicker "<Thứ> · DD/MM/YYYY", headline "<MÃ>: <tin chính>", 3 bullets (tin, phản ứng giá, khối lượng so với TB 20 phiên);
+  2 timeline "Diễn biến": 3–4 mốc đã xác minh (bối cảnh giá trước tin → công bố → phản ứng giá từng phiên);
+  3 table "Thương vụ / Sự kiện": 3 dòng số liệu chính + note ghi nguồn;
+  4 table "Kết quả kinh doanh": LN cổ đông công ty mẹ quý gần nhất và lũy kế, doanh thu, so cùng kỳ; note ghi kỳ báo cáo, đã/chưa kiểm toán;
+  5 table "Định giá": P/E, P/B (giá hiện tại và, nếu có, giá thương vụ), ROE 12 tháng; note "Không phải định giá hay giá mục tiêu";
+  6 cover kicker "MarketPulse theo dõi tiếp", headline "3 điều cần chú ý", 3 bullets.
+  overflow True thì rút gọn. Mở slide 1, 3, 5 kiểm tra chữ không tràn.
+- story.json theo tools/examples/story_toi_2111.json → `python3 tools/story.py <story.json> <hôm nay>/toi/story.jpg --kind toi`.
+- caption_ig.txt (DÀI) và caption_fb.txt theo mẫu 2026-11-21/toi/caption_*.txt, dòng đầu "🔥 TIN NÓNG TỐI NAY · <MÃ>: <TIÊU ĐỀ>", ghi nguồn, "Không phải khuyến nghị đầu tư". Không dòng công khai hoa hồng, không link UTM dài, không khuyến nghị mua/bán, không giá mục tiêu.
+- Không đủ thông tin chắc chắn cho bất kỳ mã nào → KHÔNG tạo bài, báo Sally lý do.
+- Commit + push; kiểm tra raw.githubusercontent.com của ảnh 1 trả 200.

@@ -15,6 +15,7 @@ Chủ kênh: Sally. Chốt ngày 19/11/2026. Chỉ chủ kênh được thay đ�
 | 8h45 T7–CN | 🕯️ Học nến Nhật | XANH NGỌC #0D9488 trên nền trắng | 1080×1350, 5 slide (cover/explain/list/chart/list) | `tools/render_ta.py` series "nen" (mẫu tools/examples/nen_2211.json) |
 | 16h05 T7–CN | 📐 Price Action | XANH NGỌC #0D9488 trên nền trắng | 1080×1350, 5 slide | `tools/render_ta.py` series "pa" (mẫu tools/examples/pa_2111.json) |
 | 8h00 T2/T4/T6 | 📐 Price Action (phân tích 1 mã) | XANH NGỌC #0D9488 nền trắng | 1080×1350, 7 slide | `tools/render_ta.py` series "pa" (mẫu tools/examples/pa_sang_mau.json) |
+| 21h00 T2/T4/T6 | 🔥 Tin nóng tối nay – phân tích 1 mã | ĐỎ #E5484D nền tối #0F1115 | 1080×1350, 6 slide | `tools/render_toi.py` (mẫu tools/examples/toi_1ma_mau.json) |
 | 16h05 T2–T6 | Thị trường phiên | CAM #E85D00 | Trắng 1080×1080, Inter Tight, 4 slide | `tools/render.py ... --kind chieu` |
 
 ### Story sau mỗi bài (Sally duyệt 19/11/2026)
