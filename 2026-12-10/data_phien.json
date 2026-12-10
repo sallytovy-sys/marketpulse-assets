@@ -1,0 +1,59 @@
+{
+ "date": "10/12/2026",
+ "tag": "1012",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index nhích 0,05 điểm, thanh khoản giảm 34,5%",
+   "body": "VN-Index đóng cửa 1.672,03 điểm (+0,003%), phiên tăng thứ 2 liên tiếp; VN30 giảm 0,18 điểm (−0,01%). Khối lượng khớp khoảng 341 triệu cổ phiếu, giảm 34,5% so với phiên trước. FPT, VIC nâng đỡ, nhóm ngân hàng lớn VCB, BID giảm.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 10/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "+900 đ", "val": 1.90, "label": "+1,90%"},
+    {"sym": "VIC", "sub": "+2.500 đ", "val": 1.02, "label": "+1,02%"},
+    {"sym": "VCB", "sub": "−700 đ", "val": 1.42, "label": "−1,42%"},
+    {"sym": "BID", "sub": "−350 đ", "val": 1.39, "label": "−1,39%"},
+    {"sym": "VN-Index", "sub": "+0,05 điểm", "val": 0.003, "label": "+0,003%"}
+   ]
+  },
+  {
+   "headline": "FPT tăng 1,90%, dẫn đầu nhóm thanh khoản cao",
+   "body": "FPT lên 48.300 đồng, khớp khoảng 473 tỷ đồng. BSR tăng 1,81%, TPB tăng 1,63%. HDB tăng 1,23% lên 20.650 đồng, VIC tăng 1,02% lên 247.500 đồng.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 10/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "+900 đ", "val": 1.90, "label": "+1,90%"},
+    {"sym": "BSR", "sub": "+400 đ", "val": 1.81, "label": "+1,81%"},
+    {"sym": "TPB", "sub": "+200 đ", "val": 1.63, "label": "+1,63%"},
+    {"sym": "HDB", "sub": "+250 đ", "val": 1.23, "label": "+1,23%"},
+    {"sym": "VIC", "sub": "+2.500 đ", "val": 1.02, "label": "+1,02%"}
+   ]
+  },
+  {
+   "headline": "14/24 mã lớn giảm, VPI giảm 3,71%",
+   "body": "VPI giảm 3,71%, GEX giảm 2,12%. Nhóm chứng khoán điều chỉnh sau phiên bật tăng: VIX giảm 2,07% về 11.850 đồng, VND giảm 1,46%. VCB giảm 1,42% về 48.650 đồng.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 10/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VPI", "sub": "−2.300 đ", "val": 3.71, "label": "−3,71%"},
+    {"sym": "GEX", "sub": "−400 đ", "val": 2.12, "label": "−2,12%"},
+    {"sym": "VIX", "sub": "−250 đ", "val": 2.07, "label": "−2,07%"},
+    {"sym": "VND", "sub": "−200 đ", "val": 1.46, "label": "−1,46%"},
+    {"sym": "VCB", "sub": "−700 đ", "val": 1.42, "label": "−1,42%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 70 tỷ đồng, FPT dẫn đầu",
+   "body": "FPT được mua ròng 81,3 tỷ đồng, HPG 53,6 tỷ đồng, SHB 44,7 tỷ đồng. Chiều bán, VHM bị bán ròng 61,7 tỷ đồng, VCB 34,8 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 10/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "Mua ròng", "val": 81.3, "label": "+81,3"},
+    {"sym": "HPG", "sub": "Mua ròng", "val": 53.6, "label": "+53,6"},
+    {"sym": "SHB", "sub": "Mua ròng", "val": 44.7, "label": "+44,7"},
+    {"sym": "VHM", "sub": "Bán ròng", "val": 61.7, "label": "−61,7"},
+    {"sym": "VCB", "sub": "Bán ròng", "val": 34.8, "label": "−34,8"}
+   ]
+  }
+ ]
+}
