@@ -1,0 +1,59 @@
+{
+ "date": "11/12/2026",
+ "tag": "1112",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index giảm 11,93 điểm, ngắt chuỗi 2 phiên tăng",
+   "body": "VN-Index đóng cửa 1.660,10 điểm (−0,71%); VN30 giảm 16,93 điểm (−0,95%). Khối lượng khớp khoảng 393 triệu cổ phiếu, tăng 15,0% so với phiên trước. FPT, HPG, VCB, VPB giảm; HDB tăng 0,73%, VIC đứng giá.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 11/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "HPG", "sub": "−400 đ", "val": 1.98, "label": "−1,98%"},
+    {"sym": "FPT", "sub": "−700 đ", "val": 1.45, "label": "−1,45%"},
+    {"sym": "VCB", "sub": "−600 đ", "val": 1.23, "label": "−1,23%"},
+    {"sym": "HDB", "sub": "+150 đ", "val": 0.73, "label": "+0,73%"},
+    {"sym": "VN-Index", "sub": "−11,93 điểm", "val": 0.71, "label": "−0,71%"}
+   ]
+  },
+  {
+   "headline": "PNJ tăng trần 6,70%, dẫn đầu nhóm thanh khoản cao",
+   "body": "PNJ tăng trần lên 11.950 đồng, khớp khoảng 190 tỷ đồng. VPI tăng 3,52%, EIB tăng 2,61%, CII tăng 1,69%. HDB tăng 0,73% lên 20.800 đồng.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 11/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "PNJ", "sub": "+750 đ", "val": 6.70, "label": "+6,70%"},
+    {"sym": "VPI", "sub": "+2.100 đ", "val": 3.52, "label": "+3,52%"},
+    {"sym": "EIB", "sub": "+400 đ", "val": 2.61, "label": "+2,61%"},
+    {"sym": "CII", "sub": "+200 đ", "val": 1.69, "label": "+1,69%"},
+    {"sym": "HDB", "sub": "+150 đ", "val": 0.73, "label": "+0,73%"}
+   ]
+  },
+  {
+   "headline": "14/24 mã lớn giảm, BSR giảm 3,56%",
+   "body": "BSR giảm 3,56%, VPL giảm 2,04%. HPG giảm 1,98% về 19.800 đồng, MWG giảm 1,98%. Nhóm chứng khoán tiếp tục điều chỉnh: SSI giảm 1,63% về 18.150 đồng.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 11/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "BSR", "sub": "−800 đ", "val": 3.56, "label": "−3,56%"},
+    {"sym": "VPL", "sub": "−2.100 đ", "val": 2.04, "label": "−2,04%"},
+    {"sym": "HPG", "sub": "−400 đ", "val": 1.98, "label": "−1,98%"},
+    {"sym": "MWG", "sub": "−1.400 đ", "val": 1.98, "label": "−1,98%"},
+    {"sym": "SSI", "sub": "−300 đ", "val": 1.63, "label": "−1,63%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 498 tỷ đồng, tập trung ở HDB",
+   "body": "HDB bị bán ròng 520,8 tỷ đồng, phần lớn qua thỏa thuận; PNJ 80,0 tỷ đồng, VHM 25,2 tỷ đồng. Chiều mua, FPT được mua ròng 108,9 tỷ đồng, SHB 28,9 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 11/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "HDB", "sub": "Bán ròng", "val": 520.8, "label": "−520,8"},
+    {"sym": "PNJ", "sub": "Bán ròng", "val": 80.0, "label": "−80,0"},
+    {"sym": "VHM", "sub": "Bán ròng", "val": 25.2, "label": "−25,2"},
+    {"sym": "FPT", "sub": "Mua ròng", "val": 108.9, "label": "+108,9"},
+    {"sym": "SHB", "sub": "Mua ròng", "val": 28.9, "label": "+28,9"}
+   ]
+  }
+ ]
+}
