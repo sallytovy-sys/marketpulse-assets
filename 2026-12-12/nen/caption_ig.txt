@@ -1,0 +1,29 @@
+🕯️ HỌC NẾN NHẬT CUỐI TUẦN · Bài 6: Nến Búa ngược (Inverted Hammer)
+
+Tuần trước là Sao băng, hôm nay là "người anh em" của nó: cùng hình dạng bóng trên dài, thân nhỏ, nhưng xuất hiện sau một nhịp GIẢM. Đó là dấu hiệu phe mua bắt đầu thử sức.
+
+📌 3 điều kiện nhận diện:
+1. Thân nến nhỏ, nằm ở phần dưới của cây nến (xanh hay đỏ đều được)
+2. Bóng trên dài ít nhất gấp 2 lần thân nến; bóng dưới rất ngắn hoặc không có
+3. Xuất hiện sau một nhịp giảm (sau nhịp tăng thì đó là Sao băng, bài 6/12)
+
+💡 Ý nghĩa: trong phiên giá được mua lên cao, cuối phiên lùi về gần giá mở cửa. Phe mua chưa thắng, nhưng phe bán không còn áp đảo. Tín hiệu đáng chú ý hơn tại vùng hỗ trợ, và bắt buộc phải chờ phiên sau đóng cửa cao hơn thân nến để xác nhận.
+
+🔎 Ví dụ thật VN-Index: sau nhịp giảm 3,7% từ 1.793,18 điểm (12/8), phiên 18/8/2026 chỉ số mở cửa 1.727,62, lên tới 1.750,86 rồi đóng cửa 1.732,02 điểm. Bóng trên 18,8 điểm, gấp 4,3 lần thân nến; bóng dưới chỉ 3,3 điểm. Cây nến nằm ngay vùng hỗ trợ 1.715–1.725 điểm.
+
+Xác nhận không đến ngay: phiên 19/8 VN-Index còn đóng cửa thấp hơn (1.726,69). Phải đến 20/8 chỉ số mới đóng cửa 1.734,24, trên thân nến, và 21/8 tăng 2,0% lên 1.768,12 điểm. Đến 4/9 VN-Index đạt 1.853,08 điểm, +7,0% so với phiên Búa ngược.
+
+Lưu ý: khối lượng phiên 18/8 chỉ bằng 0,77 lần trung bình 20 phiên; phiên xác nhận 21/8 đạt 1,24 lần. Khối lượng tăng ở phiên xác nhận giúp tín hiệu đáng tin hơn.
+
+⚠️ 4 lỗi thường gặp:
+1. Nhầm bối cảnh: hình dạng này sau nhịp tăng là Sao băng, ý nghĩa ngược lại
+2. Vội vàng: phiên ngay sau có thể vẫn giảm, hãy chờ giá đóng cửa xác nhận
+3. Bóng trên chưa tới 2 lần thân hoặc bóng dưới dài: chưa đạt chuẩn
+4. Bỏ qua khối lượng khi đánh giá độ tin cậy của tín hiệu
+
+👉 Vuốt để xem biểu đồ VN-Index và các lỗi thường gặp.
+💬 Bạn thấy Búa ngược và Sao băng, cây nào khó nhận ra hơn?
+🔔 Theo dõi @marketpulse.vn: cuối tuần 8h45, Thứ Bảy học Nến Nhật, Chủ nhật học Price Action.
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#nennhat #phantichkythuat #vnindex #chungkhoan #hocchungkhoan #marketpulse

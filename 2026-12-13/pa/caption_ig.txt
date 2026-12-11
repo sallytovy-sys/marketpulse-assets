@@ -1,0 +1,26 @@
+📐 PRICE ACTION CUỐI TUẦN · Bài 7: Pin bar tại vùng giá quan trọng
+
+Một cây nến đuôi dài chưa nói lên nhiều điều. Nhưng khi cái đuôi ấy "quét" qua vùng hỗ trợ rồi giá đóng cửa quay lại, đó là pin bar đáng để ý. Ví dụ thật: HPG phiên 2/10/2026.
+
+📌 Thế nào là pin bar:
+• Đuôi (bóng) dài chiếm ít nhất 2/3 biên độ phiên, thân nhỏ nằm ở một đầu cây nến
+• Đuôi dưới dài: giá bị bán xuống rồi được mua lên (pin bar tăng); đuôi trên dài thì ngược lại (pin bar giảm)
+• Chỉ đáng chú ý khi đuôi chạm hoặc xuyên qua vùng hỗ trợ/kháng cự rồi đóng cửa quay lại
+• Xác nhận: phiên sau đóng cửa vượt đỉnh (pin bar tăng) hoặc dưới đáy (pin bar giảm)
+
+🔎 Ví dụ thật HPG: sau nhịp giảm 9,9% từ 22.250 đồng (24/8) về 20.050 đồng (1/10), các đáy 28/9–1/10 tạo vùng hỗ trợ 20.050–20.150 đồng, sát mốc tròn 20.000. Phiên 2/10 HPG có lúc xuống 19.600 đồng rồi đóng cửa 20.050 đồng: đuôi dưới 450 đồng, chiếm 82% biên độ phiên, thân chỉ 50 đồng. Khối lượng gấp 2,1 lần trung bình 20 phiên.
+
+Phiên 5/10 xác nhận: HPG đóng cửa 20.500 đồng, vượt đỉnh pin bar (20.150). Đến 4/11 cổ phiếu đóng cửa 21.700 đồng (+8,2% so với 2/10), đỉnh trong phiên 5/11 là 21.900 đồng.
+
+Sau đó giá quay lại vùng cũ: ngày 26/11 HPG đóng cửa 19.600 đồng, đúng bằng đáy cây pin bar; 9/12 có lúc xuống 19.350 nhưng đóng cửa 20.000; 11/12 đóng cửa 19.800 đồng. Đến 11/12, chưa phiên nào đóng cửa dưới 19.600 đồng: đáy đuôi pin bar vẫn là mốc "điểm sai" để theo dõi.
+
+❌ Pin bar thất bại: phiên 6/10 VN-Index xuống 1.734,94 rồi đóng cửa 1.759,08 điểm, đuôi dưới chiếm 71% biên độ. Nhưng cây nến nằm giữa xu hướng giảm từ 18/9, không ở vùng hỗ trợ đã được thử nhiều lần. Phiên 7/10 không xác nhận (đóng cửa 1.753,39, dưới thân nến), 12/10 đóng cửa 1.720,98, thủng đáy đuôi, và 19/10 chỉ số về 1.689,84 điểm (−3,9%).
+
+⚠️ 4 nguyên tắc dùng pin bar: vị trí quan trọng hơn hình dạng; luôn chờ phiên xác nhận; khối lượng lớn tăng độ tin cậy; điểm sai nằm dưới đáy đuôi (hoặc trên đỉnh đuôi với pin bar giảm).
+
+👉 Vuốt để xem biểu đồ HPG và ví dụ pin bar thất bại.
+💬 Bạn có đang theo dõi cây pin bar nào ở vùng hỗ trợ/kháng cự không?
+🔔 Theo dõi @marketpulse.vn: cuối tuần 8h45, Thứ Bảy học Nến Nhật, Chủ nhật học Price Action.
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#priceaction #pinbar #HPG #phantichkythuat #chungkhoan #hocchungkhoan #marketpulse
