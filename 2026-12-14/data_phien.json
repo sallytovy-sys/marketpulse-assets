@@ -1,0 +1,159 @@
+{
+ "date": "14/12/2026",
+ "tag": "1412",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index nhích 1,92 điểm, VHM tăng 5,28%",
+   "body": "VN-Index đóng cửa 1.662,02 điểm (+0,12%), có lúc lên 1.679,17 điểm; VN30 tăng 9,44 điểm (+0,54%). Khối lượng khớp khoảng 359 triệu cổ phiếu, giảm 8,5% so với phiên trước. VHM, VJC tăng mạnh; VIC, VCB giảm.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 14/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VHM",
+     "sub": "+2.900 đ",
+     "val": 5.28,
+     "label": "+5,28%"
+    },
+    {
+     "sym": "VJC",
+     "sub": "+6.000 đ",
+     "val": 4.51,
+     "label": "+4,51%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "−2.500 đ",
+     "val": 1.01,
+     "label": "−1,01%"
+    },
+    {
+     "sym": "VCB",
+     "sub": "−200 đ",
+     "val": 0.42,
+     "label": "−0,42%"
+    },
+    {
+     "sym": "VN-Index",
+     "sub": "+1,92 điểm",
+     "val": 0.12,
+     "label": "+0,12%"
+    }
+   ]
+  },
+  {
+   "headline": "PNJ tăng trần phiên thứ hai liên tiếp",
+   "body": "PNJ tăng trần 6,69% lên 12.750 đồng, khớp khoảng 160 tỷ đồng. VHM tăng 5,28% lên 57.800 đồng, VJC tăng 4,51%. MWG tăng 1,15%, MBB tăng 0,83%.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 14/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "PNJ",
+     "sub": "+800 đ",
+     "val": 6.69,
+     "label": "+6,69%"
+    },
+    {
+     "sym": "VHM",
+     "sub": "+2.900 đ",
+     "val": 5.28,
+     "label": "+5,28%"
+    },
+    {
+     "sym": "VJC",
+     "sub": "+6.000 đ",
+     "val": 4.51,
+     "label": "+4,51%"
+    },
+    {
+     "sym": "MWG",
+     "sub": "+800 đ",
+     "val": 1.15,
+     "label": "+1,15%"
+    },
+    {
+     "sym": "MBB",
+     "sub": "+150 đ",
+     "val": 0.83,
+     "label": "+0,83%"
+    }
+   ]
+  },
+  {
+   "headline": "7/24 mã lớn giảm, BSR giảm 3,46%",
+   "body": "BSR giảm 3,46% về 20.950 đồng, EIB giảm 2,55%, CII giảm 1,67%. VIC giảm 1,01% về 245.000 đồng, MSN giảm 0,75%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 14/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "BSR",
+     "sub": "−750 đ",
+     "val": 3.46,
+     "label": "−3,46%"
+    },
+    {
+     "sym": "EIB",
+     "sub": "−400 đ",
+     "val": 2.55,
+     "label": "−2,55%"
+    },
+    {
+     "sym": "CII",
+     "sub": "−200 đ",
+     "val": 1.67,
+     "label": "−1,67%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "−2.500 đ",
+     "val": 1.01,
+     "label": "−1,01%"
+    },
+    {
+     "sym": "MSN",
+     "sub": "−500 đ",
+     "val": 0.75,
+     "label": "−0,75%"
+    }
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 330 tỷ đồng, tập trung ở HDB",
+   "body": "HDB bị bán ròng 696,3 tỷ đồng, phần lớn qua thỏa thuận; STB 37,4 tỷ đồng. Chiều mua, VHM được mua ròng 161,5 tỷ đồng, FPT 61,7 tỷ đồng. Số liệu tính trên các mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 14/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "HDB",
+     "sub": "Bán ròng",
+     "val": 696.3,
+     "label": "−696,3"
+    },
+    {
+     "sym": "STB",
+     "sub": "Bán ròng",
+     "val": 37.4,
+     "label": "−37,4"
+    },
+    {
+     "sym": "VHM",
+     "sub": "Mua ròng",
+     "val": 161.5,
+     "label": "+161,5"
+    },
+    {
+     "sym": "FPT",
+     "sub": "Mua ròng",
+     "val": 61.7,
+     "label": "+61,7"
+    },
+    {
+     "sym": "HPG",
+     "sub": "Mua ròng",
+     "val": 47.4,
+     "label": "+47,4"
+    }
+   ]
+  }
+ ]
+}
