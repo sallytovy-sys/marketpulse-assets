@@ -1,0 +1,74 @@
+{
+ "tag": "1412",
+ "date": "14/12/2026",
+ "source": "Nguồn: Thanh tra Chính phủ (qua CafeF, Tiền Phong, Pháp Luật TP.HCM), Vietnamnet, dữ liệu SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Hai · 14/12/2026",
+   "headline": "TRA: mở cửa giá sàn sau kết luận thanh tra",
+   "bullets": [
+    "11/12: Thanh tra Chính phủ công khai kết luận, nêu Traphaco dùng bột talc “phụ gia thực phẩm” cho 1.347 lô của 21 thuốc",
+    "14/12: TRA mở cửa giá sàn 31.250 đ, đóng cửa 32.750 đ (−2,53%)",
+    "Khớp 20.700 cp, gấp ~4,2 lần TB 20 phiên (≈4.900 cp) – thanh khoản vốn rất thấp"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Diễn biến",
+   "headline": "TRA trước và sau kết luận thanh tra",
+   "items": [
+    ["15/09 → 11/12", "TRA từ 37.000 đ về 33.600 đ (−9,2%), khớp lệnh thường chỉ vài nghìn cp/phiên."],
+    ["11/12", "Thanh tra Chính phủ công khai Thông báo kết luận 4793/TB-TTCP (giai đoạn 2023–2025). TRA đứng giá 33.600 đ."],
+    ["13/12", "Theo Tiền Phong, Cục Quản lý Dược chưa ghi nhận lô nào kiểm nghiệm không đạt, chưa có căn cứ thu hồi."],
+    ["14/12", "Mở cửa giá sàn 31.250 đ, hồi về 32.750 đ (−2,53%); khớp 20.700 cp."]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Thương vụ / Sự kiện",
+   "headline": "Theo kết luận thanh tra",
+   "rows": [
+    ["Nội dung", "Số liệu", "Ghi chú"],
+    ["Talc “phụ gia TP”", "1.347 lô / 21 thuốc", "2023–2025"],
+    ["Thay đổi chưa duyệt", "473 lô Methorphan", "đã bán ~473 tỷ*"],
+    ["Xử phạt hành chính", "160 triệu đ", "QĐ 869, 08/10/2026"]
+   ],
+   "note": "*Giá trị đã bán của các thuốc có thay đổi chưa được phê duyệt, theo kết luận. TTCP kiến nghị Bộ Y tế kiểm tra chất lượng các lô liên quan. Traphaco chưa có phản hồi trên các báo đã dẫn. Nguồn: Thông báo 4793/TB-TTCP qua CafeF, Tiền Phong, Pháp Luật TP.HCM."
+  },
+  {
+   "type": "table",
+   "title": "Kết quả kinh doanh",
+   "headline": "Quý III/2026 lãi 64 tỷ, giảm 5%",
+   "rows": [
+    ["Chỉ tiêu", "Giá trị", "So cùng kỳ"],
+    ["Doanh thu thuần quý III", "704 tỷ", "+4,2%"],
+    ["LN cổ đông mẹ quý III", "64,4 tỷ", "−5,3%"],
+    ["LN cổ đông mẹ 9 tháng", "178,7 tỷ", "−0,1%"]
+   ],
+   "note": "BCTC hợp nhất quý III/2026, chưa kiểm toán (dữ liệu SSI). Doanh thu thuần 9 tháng 2.068 tỷ (+6,8%). Năm 2025: doanh thu 2.657 tỷ, LN cổ đông mẹ 250 tỷ (đã kiểm toán)."
+  },
+  {
+   "type": "table",
+   "title": "Định giá",
+   "headline": "P/E quá khứ ~10,9 lần, P/B ~1,76 lần",
+   "rows": [
+    ["Chỉ số", "Giá 32.750 đ", "Cơ sở"],
+    ["P/E", "10,9 lần", "EPS 12T 3.002 đ"],
+    ["P/B", "1,76 lần", "BVPS 18.569 đ"],
+    ["ROE 12 tháng", "16,6%", "quý III/2026"]
+   ],
+   "note": "Theo EPS, BVPS quý III/2026 của SSI (sau thưởng cổ phiếu 1:1 tháng 7/2026), giá đóng cửa 14/12. Không phải định giá hay giá mục tiêu."
+  },
+  {
+   "type": "cover",
+   "kicker": "MarketPulse theo dõi tiếp",
+   "headline": "3 điều cần chú ý",
+   "bullets": [
+    "Kết quả Bộ Y tế kiểm tra chất lượng các lô thuốc liên quan theo kiến nghị của TTCP",
+    "Công bố thông tin, giải trình chính thức của Traphaco về kết luận thanh tra",
+    "Thanh khoản TRA những phiên tới và KQKD quý IV/2026"
+   ]
+  }
+ ]
+}
