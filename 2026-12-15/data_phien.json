@@ -1,0 +1,159 @@
+{
+ "date": "15/12/2026",
+ "tag": "1512",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index giảm 2,84 điểm, VIC mất 1,63%",
+   "body": "VN-Index đóng cửa 1.659,18 điểm (−0,17%), có lúc về 1.652,12 điểm; VN30 ngược chiều, tăng 3,74 điểm (+0,21%). Khối lượng khớp khoảng 361 triệu cổ phiếu, gần như đi ngang. FPT, HPG tăng; VIC, VCB giảm.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 15/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "FPT",
+     "sub": "+1.000 đ",
+     "val": 2.1,
+     "label": "+2,10%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "−4.000 đ",
+     "val": 1.63,
+     "label": "−1,63%"
+    },
+    {
+     "sym": "HPG",
+     "sub": "+250 đ",
+     "val": 1.26,
+     "label": "+1,26%"
+    },
+    {
+     "sym": "VCB",
+     "sub": "−300 đ",
+     "val": 0.63,
+     "label": "−0,63%"
+    },
+    {
+     "sym": "VN-Index",
+     "sub": "−2,84 điểm",
+     "val": 0.17,
+     "label": "−0,17%"
+    }
+   ]
+  },
+  {
+   "headline": "PNJ tăng trần phiên thứ ba liên tiếp",
+   "body": "PNJ tăng trần 6,67% lên 13.600 đồng, khớp khoảng 144 tỷ đồng. FPT tăng 2,10% lên 48.700 đồng, dẫn đầu giá trị khớp lệnh trong nhóm. SSI tăng 1,37%, HPG tăng 1,26%, VPB tăng 1,25%.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 15/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "PNJ",
+     "sub": "+850 đ",
+     "val": 6.67,
+     "label": "+6,67%"
+    },
+    {
+     "sym": "FPT",
+     "sub": "+1.000 đ",
+     "val": 2.1,
+     "label": "+2,10%"
+    },
+    {
+     "sym": "SSI",
+     "sub": "+250 đ",
+     "val": 1.37,
+     "label": "+1,37%"
+    },
+    {
+     "sym": "HPG",
+     "sub": "+250 đ",
+     "val": 1.26,
+     "label": "+1,26%"
+    },
+    {
+     "sym": "VPB",
+     "sub": "+250 đ",
+     "val": 1.25,
+     "label": "+1,25%"
+    }
+   ]
+  },
+  {
+   "headline": "7/24 mã lớn giảm, VIC giảm mạnh nhất",
+   "body": "VIC giảm 1,63% về 241.000 đồng, mức thấp nhất trong phiên. TPB giảm 1,22% về 12.100 đồng, CII giảm 0,85%, VCB giảm 0,63% về 47.500 đồng, STB giảm 0,43%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 15/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VIC",
+     "sub": "−4.000 đ",
+     "val": 1.63,
+     "label": "−1,63%"
+    },
+    {
+     "sym": "TPB",
+     "sub": "−150 đ",
+     "val": 1.22,
+     "label": "−1,22%"
+    },
+    {
+     "sym": "CII",
+     "sub": "−100 đ",
+     "val": 0.85,
+     "label": "−0,85%"
+    },
+    {
+     "sym": "VCB",
+     "sub": "−300 đ",
+     "val": 0.63,
+     "label": "−0,63%"
+    },
+    {
+     "sym": "STB",
+     "sub": "−300 đ",
+     "val": 0.43,
+     "label": "−0,43%"
+    }
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 219 tỷ đồng, FPT dẫn đầu",
+   "body": "FPT được mua ròng 135,6 tỷ đồng, HPG 73,5 tỷ đồng, CTG 57,7 tỷ đồng. Chiều bán, VHM bị bán ròng 35,5 tỷ đồng, VIC và TPB cùng 34,7 tỷ đồng. Số liệu tính trên 24 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 15/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "FPT",
+     "sub": "Mua ròng",
+     "val": 135.6,
+     "label": "+135,6"
+    },
+    {
+     "sym": "HPG",
+     "sub": "Mua ròng",
+     "val": 73.5,
+     "label": "+73,5"
+    },
+    {
+     "sym": "CTG",
+     "sub": "Mua ròng",
+     "val": 57.7,
+     "label": "+57,7"
+    },
+    {
+     "sym": "VHM",
+     "sub": "Bán ròng",
+     "val": 35.5,
+     "label": "−35,5"
+    },
+    {
+     "sym": "VIC",
+     "sub": "Bán ròng",
+     "val": 34.7,
+     "label": "−34,7"
+    }
+   ]
+  }
+ ]
+}
