@@ -1,0 +1,10 @@
+{"kind":"ptcp","symbol":"CMG","date":"15/12/2026","title":"CMG +20,3% SAU 5 PHIÊN: LÊN CAO NHẤT 3 THÁNG, ĐÀ CÒN ĐỦ LỰC?",
+ "screen":{"rule":"biến động ≥15% trong ≤5 phiên, thanh khoản TB20 ≥20 tỷ","close_08_12":20150,"close_15_12":24250,"pct":20.35,"sessions":5,"avg_value_20d_ty":20.4,
+  "excluded":{"PNJ":"+22,5%/5 phiên, đạt chuẩn nhưng đã là Tin nóng 04/12 và 11/12","KLB":"đạt biến động nhưng đã phân tích 30/11 (trong 4 tuần)"}},
+ "price":{"low_close_3m":15900,"low_date":"26/11","from_low_pct":52.5,"old_high_22_09":23700,"rest_zone_07_09_12":[19200,20750],"ceiling_sessions":["30/11","03/12","04/12","10/12","11/12","15/12"]},
+ "volume":{"avg20_to_27_11":280115,"avg_12_sessions":1501533,"v_15_12":2557900,"ratio_prev20":2.85,"value_15_12_ty":60.05},
+ "npat_parent_ty":{"Q1/25":79.97,"Q2/25":94.15,"Q3/25":89.99,"Q4/25":134.50,"Q1/26":94.35,"Q2/26":75.07,"Q3/26":88.94},
+ "note_9m":"Cùng kỳ 264,1 tỷ = cộng 3 quý 2025 của SSI; dòng lũy kế 9T/2025 của SSI ghi 260,9 tỷ (trước soát xét)",
+ "valuation":{"price":24250,"eps_ttm":1686.86,"bvps":14521.87,"pe":14.38,"pb":1.67,"roe_ttm":0.1194,"roa_ttm":0.0371,"liabilities_to_equity":1.59,"liabilities_to_equity_q3_25":1.22},
+ "news":["https://www.hsx.vn/vi/tin-tuc/cmg-cbtt-ngay-dkcc-thuc-hien-quyen-nhan-co-tuc-nam-2025/2520004","https://nguoiquansat.vn/co-phieu-tap-doan-cmc-lien-tiep-tang-tran-giua-luc-de-nghi-xu-ly-khoan-chenh-lech-tien-dien-tai-trung-tam-du-lieu-332932.html","https://nhipsongkinhdoanh.vn/co-phieu-mot-tap-doan-cong-nghe-tang--boc--sau-loat-thong-tin-dang-chu-y-36028.htm","https://index.vn/tin-tuc/co-phieu-cmc-tang-gan-40-chuan-bi-chia-co-tuc-10"],
+ "source":"SSI MCP: top_stocks, stock_daily_data, daily_stock_infor, company_news, income_summary, financial_ratios"}
