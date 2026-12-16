@@ -1,0 +1,74 @@
+{
+ "tag": "1612",
+ "date": "16/12/2026",
+ "source": "Nguồn: CBTT của DCL trên HoSE, CafeF, Tiền Phong, VietTimes, dữ liệu SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Tư · 16/12/2026",
+   "headline": "DCL: giảm sàn phiên thứ 20 liên tiếp",
+   "bullets": [
+    "Từ 18/11 đến 16/12, Dược Cửu Long giảm sàn cả 20 phiên; công ty đã 3 lần giải trình với HoSE",
+    "16/12: DCL đóng cửa 10.550 đ (−6,64%), mất 76% so với 44.000 đ ngày 17/11",
+    "Khớp 99.500 cp, cao nhất kể từ 18/11, gấp ~1,6 lần TB 20 phiên (≈64.100 cp)"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Diễn biến",
+   "headline": "Một tháng của cổ phiếu DCL",
+   "items": [
+    ["17/11 → 23/11", "Ít nhất 6 công ty chứng khoán đưa DCL khỏi danh sách margin (VietTimes). 18/11: phiên sàn đầu tiên, 44.000 → 40.950 đ."],
+    ["26/11 và 03/12", "DCL giải trình lần 1, lần 2 với HoSE. Giá về 19.950 đ ngày 03/12."],
+    ["09/12 → 10/12", "HĐQT ra nghị quyết thoái vốn công ty con. Hôm sau giải trình lần 3: hoạt động bình thường."],
+    ["14/12 → 16/12", "Sàn tiếp 3 phiên: 12.100 → 11.300 → 10.550 đ."]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Thương vụ / Sự kiện",
+   "headline": "Thoái vốn công ty con Benovas",
+   "rows": [
+    ["Nội dung", "Số liệu", "Ghi chú"],
+    ["Số cp dự kiến bán", "9,15 triệu cp", "75% vốn Benovas"],
+    ["Giá tối thiểu", "4.000 đ/cp", "≈36,6 tỷ đồng"],
+    ["Tỷ lệ sở hữu của DCL", "84,22% → 9,22%", "nếu bán hết"]
+   ],
+   "note": "CTCP Thiết bị y tế Benovas. Nghị quyết HĐQT DCL công bố trên HoSE ngày 09/12/2026, số liệu chi tiết theo CafeF (16/12)."
+  },
+  {
+   "type": "table",
+   "title": "Kết quả kinh doanh",
+   "headline": "Quý III/2026 lỗ 18,5 tỷ đồng",
+   "rows": [
+    ["Chỉ tiêu", "Năm 2026", "Cùng kỳ"],
+    ["Doanh thu thuần quý III", "339 tỷ", "286 tỷ (+18,8%)"],
+    ["LN cổ đông mẹ quý III", "−18,5 tỷ", "−5,9 tỷ"],
+    ["LN cổ đông mẹ 9 tháng", "−18,5 tỷ", "+15,9 tỷ"]
+   ],
+   "note": "BCTC hợp nhất quý III/2026, chưa kiểm toán (dữ liệu SSI). Doanh thu thuần 9 tháng 949 tỷ, đi ngang. Năm 2025: doanh thu thuần 1.322 tỷ, LN cổ đông mẹ 19,5 tỷ (đã kiểm toán)."
+  },
+  {
+   "type": "table",
+   "title": "Định giá",
+   "headline": "P/B từ ~2,17 về ~0,52 lần",
+   "rows": [
+    ["Chỉ số", "Giá 10.550 đ", "Giá 44.000 đ (17/11)"],
+    ["P/B", "0,52 lần", "2,17 lần"],
+    ["P/E", "không tính", "EPS 12T âm (−203 đ)"],
+    ["ROE 12 tháng", "−1,0%", "quý III/2026"]
+   ],
+   "note": "BVPS 20.306 đ, EPS 12 tháng quý III/2026 theo SSI, giá đóng cửa 16/12. P/B thấp không đồng nghĩa cổ phiếu rẻ. Không phải định giá hay giá mục tiêu."
+  },
+  {
+   "type": "cover",
+   "kicker": "MarketPulse theo dõi tiếp",
+   "headline": "3 điều cần chú ý",
+   "bullets": [
+    "Khối lượng khớp tại giá sàn và lượng dư bán: thanh khoản có trở lại hay không",
+    "Giải trình, công bố thông tin tiếp theo của DCL nếu chuỗi giảm sàn kéo dài",
+    "Tiến độ thoái vốn Benovas và kết quả kinh doanh quý IV/2026"
+   ]
+  }
+ ]
+}

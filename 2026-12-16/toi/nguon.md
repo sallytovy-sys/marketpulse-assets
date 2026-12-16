@@ -1,0 +1,12 @@
+# Tin nóng phân tích 1 mã 16/12/2026 – DCL (Dược phẩm Cửu Long) – nguồn đã đối chiếu
+- Lý do chọn: giảm sàn phiên thứ 20 liên tiếp ngày 16/12; CafeF, Tiền Phong, VietTimes, VnEconomy, VnBusiness, Vietstock cùng đưa tin 11–16/12; kênh chưa từng làm DCL.
+- Đã cân nhắc và loại: PNJ (đã làm 11/12), TLG (đã làm 08/12), SGP/CTG thoái vốn (ít được nhắc hơn), GEE (trần nhưng không thấy tin DN kèm theo).
+- Giá, KL: SSI daily. 17/11 44.000; 18/11 40.950 (sàn) … 14/12 12.100; 15/12 11.300; 16/12 10.550 (sàn 10.550, TC 11.300, −6,64%), KL khớp 99.500 (thêm thỏa thuận 165.300 cp, không đưa vào bài). Từ 17/11: −76,0%. TB 20 phiên trước (17/11–15/12) = 64.120 cp → 1,55 lần; TB này bị kéo bởi 17/11 (876.900) và 18/11 (219.300).
+- Số phiên sàn: tự đếm theo SSI = 20 phiên (24/11 không giao dịch), khớp Tiền Phong và CafeF. VnEconomy (Báo Mới) và index.vn ghi 14/12 là phiên thứ 19 – lệch, không dùng.
+- Tiền Phong 16/12 16:45: https://tienphong.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-post1903632.tpo (bản CafeF 17:45: https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn) – phiên thứ 20, nội dung giải trình lần 3.
+- CafeF 16/12 00:02: https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn – margin, Benovas (9,15 triệu cp, 75%, ≥4.000 đ/cp, ~36,6 tỷ, sở hữu 84,221% → ~9,22%), KQKD.
+- VietTimes 15/12: https://viettimes.vn/co-phieu-duoc-pham-cuu-long-mat-hon-72-gia-tri-chuyen-gi-dang-dien-ra-post209596.html – ít nhất 6 CTCK cắt margin 17–23/11; dư bán sàn ~14,9 triệu cp phiên 14/12; ngày giải trình 26/11, 03/12, 10/12.
+- VnBusiness 11/12: https://vnbusiness.vn/dcl-giam-san-17-phien-lien-tiep-doanh-nghiep-khang-dinh-hoat-dong-binh-thuong.html – giải trình 10/12.
+- CBTT HoSE (danh mục tin SSI): giải trình 26/11, 03/12, 10/12; NQ HĐQT thoái vốn công ty con 09/12. CHƯA MỞ ĐƯỢC file PDF gốc → số liệu Benovas chỉ dựa trên CafeF, trên slide ghi rõ "theo CafeF".
+- KQKD SSI income_summary: Q3/2026 (is_audit 0) DT thuần 339,38 vs 285,74 tỷ (+18,8%; báo làm tròn 18,6–19%); LN CĐ mẹ −18,50 vs −5,94; 9T DT thuần 948,84 vs 949,00; LN CĐ mẹ −18,48 vs +15,86. Năm 2025 (kiểm toán) DT thuần 1.321,6; LN CĐ mẹ 19,52. (VnEconomy ghi DT 9T 938,844 tỷ – lệch, dùng số SSI.)
+- Định giá SSI ratios Q3/2026: EPS 12T −202,89; BVPS 20.306,35; ROE −0,99%. P/B = 10.550/20.306 = 0,52; 44.000/20.306 = 2,17.
