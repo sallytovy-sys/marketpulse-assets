@@ -1,0 +1,159 @@
+{
+ "date": "16/12/2026",
+ "tag": "1612",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index giảm 1,58 điểm, FPT và VHM kéo lùi",
+   "body": "VN-Index đóng cửa 1.657,60 điểm (−0,10%), phiên giảm thứ hai liên tiếp; VN30 giảm mạnh hơn, mất 11,23 điểm (−0,63%). Khối lượng khớp khoảng 403 triệu cổ phiếu, tăng 11,8%. VIC tăng ngược dòng.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 16/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "FPT",
+     "sub": "−950 đ",
+     "val": 1.95,
+     "label": "−1,95%"
+    },
+    {
+     "sym": "VHM",
+     "sub": "−1.000 đ",
+     "val": 1.72,
+     "label": "−1,72%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "+2.500 đ",
+     "val": 1.04,
+     "label": "+1,04%"
+    },
+    {
+     "sym": "VCB",
+     "sub": "−250 đ",
+     "val": 0.53,
+     "label": "−0,53%"
+    },
+    {
+     "sym": "VN-Index",
+     "sub": "−1,58 điểm",
+     "val": 0.1,
+     "label": "−0,10%"
+    }
+   ]
+  },
+  {
+   "headline": "PNJ tăng trần phiên thứ tư liên tiếp",
+   "body": "PNJ tăng trần 6,99% lên 14.550 đồng, khớp khoảng 230 tỷ đồng. GEX tăng 2,15% lên 19.000 đồng. VIX tăng 1,68%, dẫn đầu giá trị khớp lệnh trong nhóm. EIB tăng 1,66%, VIC tăng 1,04%.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 16/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "PNJ",
+     "sub": "+950 đ",
+     "val": 6.99,
+     "label": "+6,99%"
+    },
+    {
+     "sym": "GEX",
+     "sub": "+400 đ",
+     "val": 2.15,
+     "label": "+2,15%"
+    },
+    {
+     "sym": "VIX",
+     "sub": "+200 đ",
+     "val": 1.68,
+     "label": "+1,68%"
+    },
+    {
+     "sym": "EIB",
+     "sub": "+250 đ",
+     "val": 1.66,
+     "label": "+1,66%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "+2.500 đ",
+     "val": 1.04,
+     "label": "+1,04%"
+    }
+   ]
+  },
+  {
+   "headline": "12/24 mã lớn giảm, VJC giảm mạnh nhất",
+   "body": "VJC giảm 3,71% về 134.800 đồng, mức thấp nhất trong phiên. FPT giảm 1,95% về 47.750 đồng, VHM giảm 1,72% về 57.000 đồng, VNM giảm 1,65%, VPB giảm 1,24%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 16/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VJC",
+     "sub": "−5.200 đ",
+     "val": 3.71,
+     "label": "−3,71%"
+    },
+    {
+     "sym": "FPT",
+     "sub": "−950 đ",
+     "val": 1.95,
+     "label": "−1,95%"
+    },
+    {
+     "sym": "VHM",
+     "sub": "−1.000 đ",
+     "val": 1.72,
+     "label": "−1,72%"
+    },
+    {
+     "sym": "VNM",
+     "sub": "−900 đ",
+     "val": 1.65,
+     "label": "−1,65%"
+    },
+    {
+     "sym": "VPB",
+     "sub": "−250 đ",
+     "val": 1.24,
+     "label": "−1,24%"
+    }
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 401 tỷ đồng, VCB dẫn đầu",
+   "body": "VCB bị bán ròng 74,1 tỷ đồng, FPT 62,3 tỷ đồng, MSN 43,4 tỷ đồng. Chiều mua, CTG được mua ròng 30,3 tỷ đồng, SSI 27,5 tỷ đồng. Số liệu tính trên 24 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 16/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VCB",
+     "sub": "Bán ròng",
+     "val": 74.1,
+     "label": "−74,1"
+    },
+    {
+     "sym": "FPT",
+     "sub": "Bán ròng",
+     "val": 62.3,
+     "label": "−62,3"
+    },
+    {
+     "sym": "MSN",
+     "sub": "Bán ròng",
+     "val": 43.4,
+     "label": "−43,4"
+    },
+    {
+     "sym": "CTG",
+     "sub": "Mua ròng",
+     "val": 30.3,
+     "label": "+30,3"
+    },
+    {
+     "sym": "SSI",
+     "sub": "Mua ròng",
+     "val": 27.5,
+     "label": "+27,5"
+    }
+   ]
+  }
+ ]
+}
