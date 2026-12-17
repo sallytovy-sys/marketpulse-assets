@@ -1,0 +1,159 @@
+{
+ "date": "17/12/2026",
+ "tag": "1712",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index giảm 8,97 điểm, phiên giảm thứ ba liên tiếp",
+   "body": "VN-Index đóng cửa 1.648,63 điểm (−0,54%), mức đóng cửa thấp nhất kể từ phiên 08/12; VN30 mất 13,68 điểm (−0,78%). Khối lượng khớp khoảng 367 triệu cổ phiếu, giảm 9,0%. VIC nhích nhẹ 0,12%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 17/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VHM",
+     "sub": "−1.300 đ",
+     "val": 2.28,
+     "label": "−2,28%"
+    },
+    {
+     "sym": "TCB",
+     "sub": "−350 đ",
+     "val": 1.69,
+     "label": "−1,69%"
+    },
+    {
+     "sym": "VCB",
+     "sub": "−350 đ",
+     "val": 0.74,
+     "label": "−0,74%"
+    },
+    {
+     "sym": "VN-Index",
+     "sub": "−8,97 điểm",
+     "val": 0.54,
+     "label": "−0,54%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "+300 đ",
+     "val": 0.12,
+     "label": "+0,12%"
+    }
+   ]
+  },
+  {
+   "headline": "Chỉ 4/24 mã lớn tăng giá, PNJ tăng 1,72%",
+   "body": "PNJ lên 14.800 đồng, dừng chuỗi 4 phiên tăng trần dù có lúc chạm 15.400 đồng. GEE tăng 0,63%, VIC và FPT chỉ nhích nhẹ. HPG, GEX, VPB và VPI đứng giá.",
+   "chart_title": "5 cổ phiếu diễn biến tốt nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 17/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "PNJ",
+     "sub": "+250 đ",
+     "val": 1.72,
+     "label": "+1,72%"
+    },
+    {
+     "sym": "GEE",
+     "sub": "+400 đ",
+     "val": 0.63,
+     "label": "+0,63%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "+300 đ",
+     "val": 0.12,
+     "label": "+0,12%"
+    },
+    {
+     "sym": "FPT",
+     "sub": "+50 đ",
+     "val": 0.1,
+     "label": "+0,10%"
+    },
+    {
+     "sym": "HPG",
+     "sub": "0 đ",
+     "val": 0.0,
+     "label": "0,00%"
+    }
+   ]
+  },
+  {
+   "headline": "16/24 mã lớn giảm, VHM giảm mạnh nhất",
+   "body": "VHM giảm 2,28% về 55.700 đồng, phiên giảm thứ hai liên tiếp. TCB giảm 1,69% và HDB giảm 1,46%, đều đóng cửa ở mức thấp nhất phiên. VIX giảm 1,24%, MWG giảm 1,14%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 17/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VHM",
+     "sub": "−1.300 đ",
+     "val": 2.28,
+     "label": "−2,28%"
+    },
+    {
+     "sym": "TCB",
+     "sub": "−350 đ",
+     "val": 1.69,
+     "label": "−1,69%"
+    },
+    {
+     "sym": "HDB",
+     "sub": "−300 đ",
+     "val": 1.46,
+     "label": "−1,46%"
+    },
+    {
+     "sym": "VIX",
+     "sub": "−150 đ",
+     "val": 1.24,
+     "label": "−1,24%"
+    },
+    {
+     "sym": "MWG",
+     "sub": "−800 đ",
+     "val": 1.14,
+     "label": "−1,14%"
+    }
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 577 tỷ đồng, mua mạnh FPT",
+   "body": "FPT được mua ròng 103,2 tỷ đồng. Chiều bán, TCB bị bán ròng 93,6 tỷ đồng, VIC 79,2 tỷ đồng, ACB 74,7 tỷ đồng. Số liệu tính trên 24 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 17/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "FPT",
+     "sub": "Mua ròng",
+     "val": 103.2,
+     "label": "+103,2"
+    },
+    {
+     "sym": "TCB",
+     "sub": "Bán ròng",
+     "val": 93.6,
+     "label": "−93,6"
+    },
+    {
+     "sym": "VIC",
+     "sub": "Bán ròng",
+     "val": 79.2,
+     "label": "−79,2"
+    },
+    {
+     "sym": "ACB",
+     "sub": "Bán ròng",
+     "val": 74.7,
+     "label": "−74,7"
+    },
+    {
+     "sym": "VCB",
+     "sub": "Bán ròng",
+     "val": 69.1,
+     "label": "−69,1"
+    }
+   ]
+  }
+ ]
+}
