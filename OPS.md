@@ -76,7 +76,13 @@ Mỗi lần CHUẨN BỊ xong: báo Sally (tiêu đề, nội dung chính, đư�
 
 ### 5.5 Chuyện F0
 - Chỉ đăng tập trong chuyen-f0/queue.json có date = hôm nay, status = pending; caption ig/fb và alt lấy nguyên văn; story là chuyen-f0/tap<N>/story.jpg (thiếu thì `tools/story.py chuyen-f0/tap<N>/tap<N>_1.png chuyen-f0/tap<N>/story.jpg --kind f0`). Đăng xong đổi status = posted, push.
-- Không tự viết tập mới. Hàng chờ còn ≤ 2 ngày thì nhắc Sally duyệt tập mới.
+- TỰ SOẠN TẬP MỚI (Sally cho phép 17/12/2026, không cần duyệt): sau khi đăng xong, nếu số tập pending cho các ngày SAU hôm nay ≤ 2 thì soạn thêm 7 tập, xếp vào các ngày còn trống kế tiếp, status = pending, báo Sally danh sách tiêu đề. Hôm nay không có tập nào thì soạn 7 tập trước, tập đầu xếp vào hôm nay rồi đăng.
+  1. Ý tưởng: 1 sai lầm/hiểu lầm thật của người mới, 1 bài học rõ; không trùng chủ đề với bất kỳ tập nào trong queue.json. Nhân vật và công ty hư cấu, không nêu mã thật hay doanh nghiệp thật.
+  2. Kiến thức phải đúng; điều gì phụ thuộc quy định hiện hành (thuế, phí, T+, loại lệnh, biên độ…) thì tra nguồn chính thức, không chắc thì không dùng. Mọi phép tính kiểm tra lại bằng code. Không khuyến nghị mua/bán, không giá mục tiêu.
+  3. Ảnh: thêm file mới theo mẫu `chuyen-f0/eps4.py` (6 slide: bìa · 2–4 diễn biến · 5 bài học + chú nến · 6 checklist), thiết kế giữ nguyên. Chuẩn bị: `mkdir -p /home/claude/post /home/claude/story && cp chuyen-f0/mascot.py /home/claude/post/ && cp tools/icon.png /home/claude/story/`; font BeVietnamPro-Medium, BeVietnamPro-Bold, Anton-Regular (google/fonts ofl/bevietnampro, ofl/anton) vào /root/.fonts. Story: `tools/story.py ... --kind f0`.
+  4. Caption + alt: file mới theo mẫu `chuyen-f0/captions4.py`; ig ≤ 2.100 ký tự (đếm UTF-16).
+  5. Mở xem đủ 6 slide của từng tập: chữ không tràn, không đè, số trên ảnh khớp caption. Tập nào không đạt thì sửa; vẫn không đạt thì không đưa vào hàng chờ.
+  6. Commit + push, kiểm tra link ảnh trả 200.
 
 ### 5.6 Phân tích cổ phiếu "🔍 PHÂN TÍCH CỔ PHIẾU" (XANH DƯƠNG, `tools/ptcp/`)
 - Tần suất: tối đa 3 bài/tuần (T2–T6), mục tiêu 2. Đếm bài tuần này bằng thư mục `*/ptcp/` có từ thứ Hai. Đã đủ 3 thì bỏ qua. Không lặp lại cùng mã trong 4 tuần.

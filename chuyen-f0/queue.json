@@ -1,5 +1,5 @@
 {
-  "note": "Hàng chờ Chuyện F0. Lịch 11h43 chỉ đăng tập có date = hôm nay và status = pending, sau đó đổi status = posted. Tập status = cho_duyet: CHƯA được đăng, chờ Sally duyệt rồi Claude đổi sang pending.",
+  "note": "Hàng chờ Chuyện F0. Lịch 11h43 chỉ đăng tập có date = hôm nay và status = pending, sau đó đổi status = posted. Từ 17/12/2026 Sally cho phép Claude tự lên ý tưởng, tự soạn tập mới và đăng, không cần duyệt (xem OPS.md §5.5).",
   "queue": [
     {
       "tap": 3,
@@ -349,25 +349,9 @@
       "fb": "🎬 CHUYỆN F0 · TẬP 25: CHỜ ĐÚNG ĐÁY SUỐT 2 NĂM, TÔI CHƯA MUA CỔ NÀO\n\nKhánh để dành 100 triệu để đầu tư dài hạn. Mỗi lần giá giảm, Khánh chờ giảm thêm. Mỗi lần giá tăng, Khánh chờ điều chỉnh. Hai năm trôi qua, Khánh vẫn chưa mua cổ phiếu nào.\n\nMột cách khác là chia nhỏ tiền và mua định kỳ: mỗi tháng 25 triệu, không cần đoán giá. Ví dụ minh họa 4 tháng với giá 20.000đ, 16.000đ, 18.000đ, 22.000đ: tháng giá thấp mua được nhiều, tháng giá cao mua được ít. Giá vốn trung bình khoảng 18.700đ, thấp hơn trung bình 4 mức giá là 19.000đ.\n\nMua định kỳ khác \"bình quân giá xuống\": có lịch và số tiền cố định từ trước. Nó không đảm bảo có lãi và vẫn cần chọn đúng tài sản, nhưng giúp bạn bắt đầu thay vì chờ một thời điểm hoàn hảo.\n\n⏳ Với tiền đầu tư dài hạn, F0 nên nhớ:\n1. Không ai đoán đúng đáy mọi lần\n2. Chia nhỏ tiền, mua theo lịch cố định\n3. Chỉ dùng tiền không cần đến trong 3–5 năm\n4. Mua định kỳ không đảm bảo lãi, cần chọn kỹ\n\n📩 Chia sẻ cho người bạn vẫn đang \"chờ đúng đáy\".\n\n💬 Bạn thích mua một lần hay chia nhỏ mua định kỳ?\n\n🔔 Theo dõi MarketPulse.Vn để đọc \"Chuyện F0\" lúc 11h45 mỗi trưa.\n\n📌 Câu chuyện minh họa, tổng hợp từ các tình huống phổ biến. Nội dung chỉ mang tính thông tin, không phải khuyến nghị đầu tư.\n\n#chungkhoan #F0 #dautudinhky #DCA #kienthucdautu #marketpulse"
     },
     {
-      "tap": 26,
-      "date": "2026-12-14",
-      "status": "loi_chua_dang",
-      "alt": [
-        "Chuyện F0 tập 26: Tôi ghi lại 30 lệnh, và thấy mình sai ở đâu",
-        "Sau 3 tháng: 30 lệnh, 12 lãi, 18 lỗ",
-        "Nhật ký 4 cột: ngày mã giá, lý do mua, lý do bán, kết quả",
-        "Mua theo tin: 10/12 lệnh lỗ; có kế hoạch: 7/10 lệnh lãi",
-        "Tùng thay đổi: bỏ mua theo tin, có kế hoạch, đọc lại nhật ký",
-        "Ghi lại để không lặp lại"
-      ],
-      "ig": "🎬 CHUYỆN F0 · TẬP 26: \"Tôi ghi lại 30 lệnh, và thấy mình sai ở đâu\"\n\nSau 3 tháng, Tùng có 30 lệnh: 12 lãi, 18 lỗ, nhưng không biết vì sao. Tùng bắt đầu ghi nhật ký: mua vì sao, bán vì sao, kết quả ra sao.\n\nNhóm lại theo lý do mua: 10/12 lệnh mua theo tin, theo nhóm bị lỗ. 7/10 lệnh có kế hoạch có lãi.\n\nVấn đề không nằm ở thị trường, mà ở cách Tùng ra quyết định. Nhật ký giúp nhìn rõ thói quen của chính mình.\n\n📒 Bắt đầu nhật ký giao dịch:\n1. Ghi ngày, mã, giá, lý do mua và bán\n2. Ghi cả cảm xúc lúc đặt lệnh\n3. Cuối tháng nhóm lệnh theo lý do để so sánh\n4. Sửa thói quen, không chỉ sửa từng lệnh\n\n👉 Vuốt để xem trọn câu chuyện.\n\n📩 Gửi cho người bạn muốn giao dịch có kỷ luật\n\n💬 Bạn có ghi nhật ký giao dịch không?\n\n🔔 Theo dõi @marketpulse.vn để đọc \"Chuyện F0\" mỗi trưa.\n\n📌 Câu chuyện minh họa, tổng hợp từ các tình huống phổ biến. Nội dung chỉ mang tính thông tin, không phải khuyến nghị đầu tư.\n\n#chungkhoan #F0 #nhatkygiaodich #kyluat #kienthucdautu #marketpulse",
-      "fb": "🎬 CHUYỆN F0 · TẬP 26: TÔI GHI LẠI 30 LỆNH, VÀ THẤY MÌNH SAI Ở ĐÂU\n\nSau 3 tháng giao dịch, Tùng có 30 lệnh: 12 lệnh lãi, 18 lệnh lỗ. Tùng không biết mình sai ở đâu. Tùng quyết định ghi lại từng lệnh: ngày, mã, giá, lý do mua, lý do bán, kết quả. Mỗi dòng chỉ mất 2 phút.\n\nKhi nhóm các lệnh theo lý do mua, Tùng thấy rõ: 12 lệnh mua theo tin, theo nhóm thì 10 lệnh lỗ. 10 lệnh có kế hoạch từ trước thì 7 lệnh có lãi. 8 lệnh mua theo cảm giác thì 5 lệnh lỗ. Vấn đề không nằm ở thị trường, mà ở cách Tùng ra quyết định.\n\nNhật ký không làm bạn thắng mọi lệnh. Nó giúp bạn thấy rõ thói quen của chính mình, để bớt lặp lại những lỗi cũ.\n\n📒 Bắt đầu nhật ký giao dịch, F0 nên nhớ:\n1. Ghi ngày, mã, giá, lý do mua và bán\n2. Ghi cả cảm xúc lúc đặt lệnh\n3. Cuối tháng nhóm lệnh theo lý do để so sánh\n4. Sửa thói quen, không chỉ sửa từng lệnh\n\n📩 Chia sẻ cho người bạn muốn giao dịch có kỷ luật.\n\n💬 Bạn có ghi nhật ký giao dịch không?\n\n🔔 Theo dõi MarketPulse.Vn để đọc \"Chuyện F0\" lúc 11h45 mỗi trưa.\n\n📌 Câu chuyện minh họa, tổng hợp từ các tình huống phổ biến. Nội dung chỉ mang tính thông tin, không phải khuyến nghị đầu tư.\n\n#chungkhoan #F0 #nhatkygiaodich #kyluat #kienthucdautu #marketpulse",
-      "note": "14/12 11h44: create_post 1 lần mỗi kênh, cả 2 lỗi. IG (6b1f742a409ff95798b00d5c): \"failed due to a recent Meta outage... Please retry\". FB (6b1f742cbee0e9daae211546): \"issue with this social network. Please retry later\". Không đăng lại theo quy định; story IG (6b1f7462bee0e9daae211da5) + FB (6b1f7462bee0e9daae211da6) lưu nháp. Chờ Sally quyết định."
-    },
-    {
       "tap": 27,
       "date": "2026-12-18",
-      "status": "cho_duyet",
+      "status": "pending",
       "alt": [
         "Chuyện F0 tập 27: Lỗ 50%, tôi tưởng lãi 50% là về bờ",
         "Dũng bỏ 100 triệu, giảm 50% còn 50 triệu",
@@ -382,7 +366,7 @@
     {
       "tap": 28,
       "date": "2026-12-19",
-      "status": "cho_duyet",
+      "status": "pending",
       "alt": [
         "Chuyện F0 tập 28: Đọc mã OTP cho nhân viên, tôi mất 80 triệu",
         "Số lạ gọi, đọc đúng họ tên Thảo, báo tài khoản sắp bị khóa",
@@ -397,7 +381,7 @@
     {
       "tap": 29,
       "date": "2026-12-20",
-      "status": "cho_duyet",
+      "status": "pending",
       "alt": [
         "Chuyện F0 tập 29: Bỏ qua 1 tin nhắn, tài sản bay 10 triệu",
         "Hà có 1.000 cổ phiếu giá 30.000 đồng, được mua thêm 1.000 cổ phiếu giá 10.000 đồng",
@@ -412,7 +396,7 @@
     {
       "tap": 30,
       "date": "2026-12-21",
-      "status": "cho_duyet",
+      "status": "pending",
       "alt": [
         "Chuyện F0 tập 30: Vay app mua cổ phiếu, lãi 5% mà vẫn mất tiền",
         "Khoa vay 50 triệu, lãi 3% mỗi tháng, tiền lãi 1,5 triệu mỗi tháng",
@@ -427,7 +411,7 @@
     {
       "tap": 31,
       "date": "2026-12-22",
-      "status": "cho_duyet",
+      "status": "pending",
       "alt": [
         "Chuyện F0 tập 31: Mở app 60 lần một ngày, tôi bán đúng đáy phiên",
         "Một ngày của Vy: xem bảng điện lúc họp, lúc lấy nước, lúc làm báo cáo",
@@ -442,7 +426,7 @@
     {
       "tap": 32,
       "date": "2026-12-23",
-      "status": "cho_duyet",
+      "status": "pending",
       "alt": [
         "Chuyện F0 tập 32: Công ty tốt, lãi vẫn tăng, sao tôi lỗ 45%?",
         "Quân mê chuỗi cà phê Q nên mua cổ phiếu giá 80.000 đồng",
@@ -457,7 +441,7 @@
     {
       "tap": 33,
       "date": "2026-12-24",
-      "status": "cho_duyet",
+      "status": "pending",
       "alt": [
         "Chuyện F0 tập 33: Khoe lãi 30%, cộng hết lại thì đang lỗ",
         "Đạt khoe mã A lãi 15 triệu, tương đương 30%",
@@ -468,6 +452,22 @@
       ],
       "ig": "🎬 CHUYỆN F0 · TẬP 33: \"Khoe lãi 30%, cộng hết lại thì đang lỗ\"\n\nĐạt chốt lời mã A, lãi 15 triệu (+30%), chụp màn hình đăng ngay. Bạn bè vào khen, Đạt tin mình có năng khiếu.\n\nNhưng Đạt không nhắc đến 4 mã còn lại, đang lỗ tổng cộng 27 triệu. \"Chưa bán là chưa lỗ.\"\n\nTính đủ 5 mã trên 250 triệu vốn, Đạt đang lỗ 12 triệu (−4,8%). Lãi 30% là thật, nhưng chỉ là một góc của bức tranh.\n\n📸 Khi nhìn vào kết quả đầu tư:\n1. Tính trên toàn bộ tài khoản, không chỉ 1 mã\n2. Lỗ chưa bán vẫn là lỗ trên tài sản\n3. So với VN-Index để biết mình ở đâu\n4. Đừng vội tin ảnh chụp màn hình lãi\n\n👉 Vuốt để xem trọn câu chuyện.\n\n📩 Gửi cho người bạn hay khoe ảnh lãi\n\n💬 Bạn có tính lãi lỗ trên toàn bộ tài khoản không, hay chỉ nhớ lệnh thắng?\n\n🔔 Theo dõi @marketpulse.vn để đọc \"Chuyện F0\" mỗi trưa.\n\n📌 Câu chuyện minh họa, tổng hợp từ các tình huống phổ biến. Nội dung chỉ mang tính thông tin, không phải khuyến nghị đầu tư.\n\n#chungkhoan #F0 #tamlydautu #hieuquadautu #kienthucdautu #marketpulse",
       "fb": "🎬 CHUYỆN F0 · TẬP 33: KHOE LÃI 30%, CỘNG HẾT LẠI THÌ ĐANG LỖ\n\nĐạt chốt lời mã A, vốn 50 triệu, lãi 15 triệu (+30%), chụp màn hình đăng ngay: \"Chốt lời đẹp! Ai hỏi nhận dạy nhé.\" Bạn bè vào khen, Đạt tin mình có năng khiếu.\n\nNhưng Đạt không nhắc đến 4 mã còn lại, mỗi mã cũng 50 triệu: mã B lỗ 6 triệu, mã C lỗ 9 triệu, mã D lỗ 4 triệu, mã E lỗ 8 triệu. \"Chưa bán là chưa lỗ.\" Cộng lại, Đạt lãi 15 triệu, lỗ 27 triệu, kết quả thật là lỗ 12 triệu trên 250 triệu vốn (−4,8%).\n\nĐiều này đúng cả khi bạn xem ảnh khoe lãi của người khác. Bạn chỉ thấy lệnh thắng, không thấy những lệnh họ không đăng.\n\n📸 Khi nhìn vào kết quả đầu tư, F0 nên nhớ:\n1. Tính trên toàn bộ tài khoản, không chỉ 1 mã\n2. Lỗ chưa bán vẫn là lỗ trên tài sản\n3. So với VN-Index để biết mình ở đâu\n4. Đừng vội tin ảnh chụp màn hình lãi\n\n📩 Chia sẻ cho người bạn hay khoe ảnh lãi.\n\n💬 Bạn có tính lãi lỗ trên toàn bộ tài khoản không, hay chỉ nhớ lệnh thắng?\n\n🔔 Theo dõi MarketPulse.Vn để đọc \"Chuyện F0\" lúc 11h45 mỗi trưa.\n\n📌 Câu chuyện minh họa, tổng hợp từ các tình huống phổ biến. Nội dung chỉ mang tính thông tin, không phải khuyến nghị đầu tư.\n\n#chungkhoan #F0 #tamlydautu #hieuquadautu #kienthucdautu #marketpulse"
+    },
+    {
+      "tap": 26,
+      "date": "2026-12-25",
+      "status": "pending",
+      "alt": [
+        "Chuyện F0 tập 26: Tôi ghi lại 30 lệnh, và thấy mình sai ở đâu",
+        "Sau 3 tháng: 30 lệnh, 12 lãi, 18 lỗ",
+        "Nhật ký 4 cột: ngày mã giá, lý do mua, lý do bán, kết quả",
+        "Mua theo tin: 10/12 lệnh lỗ; có kế hoạch: 7/10 lệnh lãi",
+        "Tùng thay đổi: bỏ mua theo tin, có kế hoạch, đọc lại nhật ký",
+        "Ghi lại để không lặp lại"
+      ],
+      "ig": "🎬 CHUYỆN F0 · TẬP 26: \"Tôi ghi lại 30 lệnh, và thấy mình sai ở đâu\"\n\nSau 3 tháng, Tùng có 30 lệnh: 12 lãi, 18 lỗ, nhưng không biết vì sao. Tùng bắt đầu ghi nhật ký: mua vì sao, bán vì sao, kết quả ra sao.\n\nNhóm lại theo lý do mua: 10/12 lệnh mua theo tin, theo nhóm bị lỗ. 7/10 lệnh có kế hoạch có lãi.\n\nVấn đề không nằm ở thị trường, mà ở cách Tùng ra quyết định. Nhật ký giúp nhìn rõ thói quen của chính mình.\n\n📒 Bắt đầu nhật ký giao dịch:\n1. Ghi ngày, mã, giá, lý do mua và bán\n2. Ghi cả cảm xúc lúc đặt lệnh\n3. Cuối tháng nhóm lệnh theo lý do để so sánh\n4. Sửa thói quen, không chỉ sửa từng lệnh\n\n👉 Vuốt để xem trọn câu chuyện.\n\n📩 Gửi cho người bạn muốn giao dịch có kỷ luật\n\n💬 Bạn có ghi nhật ký giao dịch không?\n\n🔔 Theo dõi @marketpulse.vn để đọc \"Chuyện F0\" mỗi trưa.\n\n📌 Câu chuyện minh họa, tổng hợp từ các tình huống phổ biến. Nội dung chỉ mang tính thông tin, không phải khuyến nghị đầu tư.\n\n#chungkhoan #F0 #nhatkygiaodich #kyluat #kienthucdautu #marketpulse",
+      "fb": "🎬 CHUYỆN F0 · TẬP 26: TÔI GHI LẠI 30 LỆNH, VÀ THẤY MÌNH SAI Ở ĐÂU\n\nSau 3 tháng giao dịch, Tùng có 30 lệnh: 12 lệnh lãi, 18 lệnh lỗ. Tùng không biết mình sai ở đâu. Tùng quyết định ghi lại từng lệnh: ngày, mã, giá, lý do mua, lý do bán, kết quả. Mỗi dòng chỉ mất 2 phút.\n\nKhi nhóm các lệnh theo lý do mua, Tùng thấy rõ: 12 lệnh mua theo tin, theo nhóm thì 10 lệnh lỗ. 10 lệnh có kế hoạch từ trước thì 7 lệnh có lãi. 8 lệnh mua theo cảm giác thì 5 lệnh lỗ. Vấn đề không nằm ở thị trường, mà ở cách Tùng ra quyết định.\n\nNhật ký không làm bạn thắng mọi lệnh. Nó giúp bạn thấy rõ thói quen của chính mình, để bớt lặp lại những lỗi cũ.\n\n📒 Bắt đầu nhật ký giao dịch, F0 nên nhớ:\n1. Ghi ngày, mã, giá, lý do mua và bán\n2. Ghi cả cảm xúc lúc đặt lệnh\n3. Cuối tháng nhóm lệnh theo lý do để so sánh\n4. Sửa thói quen, không chỉ sửa từng lệnh\n\n📩 Chia sẻ cho người bạn muốn giao dịch có kỷ luật.\n\n💬 Bạn có ghi nhật ký giao dịch không?\n\n🔔 Theo dõi MarketPulse.Vn để đọc \"Chuyện F0\" lúc 11h45 mỗi trưa.\n\n📌 Câu chuyện minh họa, tổng hợp từ các tình huống phổ biến. Nội dung chỉ mang tính thông tin, không phải khuyến nghị đầu tư.\n\n#chungkhoan #F0 #nhatkygiaodich #kyluat #kienthucdautu #marketpulse",
+      "note": "14/12 11h44: create_post 1 lần mỗi kênh, cả 2 lỗi. IG (6b1f742a409ff95798b00d5c): \"failed due to a recent Meta outage... Please retry\". FB (6b1f742cbee0e9daae211546): \"issue with this social network. Please retry later\". Không đăng lại theo quy định; story IG (6b1f7462bee0e9daae211da5) + FB (6b1f7462bee0e9daae211da6) lưu nháp. Chờ Sally quyết định. | 17/12: Sally đồng ý đăng lại, xếp vào 25/12 (cả 2 kênh chưa có bài nào)."
     }
   ]
 }
