@@ -1,0 +1,86 @@
+# Caption + alt cho Chuyện F0 tập 27–33 (bản soạn 17/12/2026). Chạy: python3 chuyen-f0/captions4.py -> thêm vào queue.json với status "cho_duyet".
+import json, os, datetime
+from captions3 import ig, fb
+HERE=os.path.dirname(os.path.abspath(__file__))
+T='#chungkhoan #F0 {} #kienthucdautu #marketpulse'
+E=[
+dict(tap=27,title='Lỗ 50%, tôi tưởng lãi 50% là về bờ',
+ ig=['Dũng bỏ 100 triệu vào cổ phiếu, giá giảm một nửa, còn 50 triệu. "Mất 50% thì chỉ cần lãi lại 50%."',
+     'Giá tăng lại đúng 50% thật. Nhưng tài khoản chỉ có 75 triệu, vì 50% lần này được tính trên 50 triệu, không phải 100 triệu.',
+     'Muốn về lại 100 triệu, Dũng cần lãi 100%. Lỗ 10% cần lãi 11%, lỗ 20% cần 25%, lỗ 30% cần 43%. Lỗ càng sâu, đường về càng dốc.'],
+ fb=['Dũng bỏ 100 triệu vào cổ phiếu, giá giảm một nửa, tài khoản còn 50 triệu. Dũng tự nhủ: "Mất 50% thì chỉ cần lãi lại 50% là hòa vốn thôi mà."',
+     'Rồi giá tăng lại đúng 50% thật. Nhưng khi mở tài khoản, Dũng chỉ thấy 75 triệu. Lý do là 50% lần này được tính trên 50 triệu còn lại, tức chỉ thêm 25 triệu. Muốn về lại 100 triệu, Dũng phải lãi 100%, gấp đôi số tiền đang có.',
+     'Lỗ 10% cần lãi khoảng 11% để hòa vốn. Lỗ 20% cần 25%. Lỗ 30% cần khoảng 43%. Không ai tránh được mọi lệnh lỗ, nhưng giữ khoản lỗ ở mức nhỏ giúp bạn còn vốn và còn cơ hội làm lại.'],
+ lh='📉 Về toán học của thua lỗ',L=['Lỗ 50% cần lãi 100% mới hòa vốn','Xác định mức lỗ tối đa trước khi mua','Đừng dồn hết vốn vào một mã','Giữ vốn quan trọng hơn gỡ nhanh'],
+ share='người bạn đang "chờ về bờ"',q='Trước khi đọc bài này, bạn có nghĩ lỗ 50% chỉ cần lãi 50% là hòa không?',tags=T.format('#quanlyvon #quanlyruiro'),
+ alt=['Chuyện F0 tập 27: Lỗ 50%, tôi tưởng lãi 50% là về bờ','Dũng bỏ 100 triệu, giảm 50% còn 50 triệu','Cổ phiếu tăng lại 50%, tài khoản chỉ có 75 triệu','Lỗ 10% cần lãi 11%, lỗ 20% cần 25%, lỗ 30% cần 43%, lỗ 50% cần 100%','Câu hỏi cần tự hỏi trước khi mua: mất tối đa bao nhiêu','Lỗ càng sâu, đường về càng dốc']),
+dict(tap=28,title='Đọc mã OTP cho "nhân viên", tôi mất 80 triệu',
+ ig=['Một số lạ tự xưng là nhân viên công ty chứng khoán gọi cho Thảo, đọc đúng họ tên và nói tài khoản sắp bị khóa.',
+     'Thảo bấm vào link họ gửi, nhập mật khẩu, rồi đọc luôn mã OTP vừa về điện thoại. Cuộc gọi chỉ dài 4 phút. 10 phút sau, 80 triệu trong tài khoản biến mất.',
+     'Biết tên hay số điện thoại của bạn không chứng minh được họ là nhân viên thật. Nghi ngờ thì cúp máy, tự gọi lại số trên trang web chính thức.'],
+ fb=['Một số lạ gọi cho Thảo, tự xưng là nhân viên công ty chứng khoán. Họ đọc đúng họ tên, biết Thảo có tài khoản chứng khoán và nói: "Tài khoản của chị sắp bị khóa, em hỗ trợ xác minh ngay nhé!"',
+     'Thảo bấm vào đường link họ gửi, trang web trông giống hệt trang thật. Thảo nhập tài khoản, mật khẩu, rồi đọc luôn mã OTP vừa về điện thoại. Cuộc gọi chỉ dài 4 phút. 10 phút sau, 80 triệu tiền mặt trong tài khoản biến mất, số lạ kia không gọi được nữa.',
+     'Nếu lỡ cung cấp thông tin, hãy gọi ngay tổng đài chính thức của công ty chứng khoán để khóa tài khoản, đổi mật khẩu, báo ngân hàng, lưu lại bằng chứng và trình báo công an. Làm càng sớm càng tốt.'],
+ lh='🔐 Khi có người lạ gọi "hỗ trợ"',L=['Không đọc OTP, mật khẩu cho bất kỳ ai','Không bấm link lạ, tự gõ địa chỉ trang web','Cúp máy, gọi lại tổng đài chính thức','Bị giục "làm ngay" là dấu hiệu đáng ngờ'],
+ share='bố mẹ, bạn bè để cùng cảnh giác',q='Bạn đã từng nhận cuộc gọi kiểu này chưa?',tags=T.format('#luadao #OTP #baomat'),
+ alt=['Chuyện F0 tập 28: Đọc mã OTP cho nhân viên, tôi mất 80 triệu','Số lạ gọi, đọc đúng họ tên Thảo, báo tài khoản sắp bị khóa','Ba bước: gửi link xác minh, nhập mật khẩu, đọc mã OTP','10 phút sau tài khoản còn 0 đồng, mất 80 triệu','Việc cần làm ngay: gọi tổng đài khóa tài khoản, đổi mật khẩu, báo công an','OTP là chìa khóa tài khoản']),
+dict(tap=29,title='Bỏ qua 1 tin nhắn, tài sản bay 10 triệu',
+ ig=['Hà giữ 1.000 cổ phiếu giá 30.000đ. Công ty phát hành thêm, cho cổ đông mua 1.000 cổ phiếu mới giá 10.000đ. Hà tưởng tin quảng cáo nên bỏ qua.',
+     'Ngày giao dịch không hưởng quyền (GDKHQ), giá tham chiếu được điều chỉnh về (30.000 + 10.000) ÷ 2 = 20.000đ. Cổ phiếu của Hà từ 30 triệu còn 20 triệu.',
+     'Nếu nộp 10 triệu, Hà có 2.000 cổ phiếu trị giá 40 triệu, tài sản gần như giữ nguyên. Bỏ quên đến hết hạn, Hà thiệt khoảng 10 triệu.'],
+ fb=['Hà giữ 1.000 cổ phiếu giá 30.000đ, tức 30 triệu. Một hôm, điện thoại báo tin: công ty phát hành thêm, cổ đông được mua 1.000 cổ phiếu mới với giá 10.000đ (tỷ lệ 1:1). "Chắc tin quảng cáo, để sau." Rồi Hà quên luôn.',
+     'Ngày giao dịch không hưởng quyền (GDKHQ), giá tham chiếu được điều chỉnh về (30.000 + 10.000) ÷ 2 = 20.000đ. Nếu nộp 10 triệu, Hà có 2.000 cổ phiếu trị giá 40 triệu, trừ tiền nộp thêm vẫn còn 30 triệu. Vì bỏ quên, Hà chỉ còn 1.000 cổ phiếu trị giá 20 triệu, thiệt khoảng 10 triệu (chưa tính biến động giá sau đó).',
+     'Quyền mua không bắt buộc. Bạn có thể nộp tiền mua thêm, bán quyền nếu đợt phát hành cho phép chuyển nhượng, hoặc bán cổ phiếu trước ngày GDKHQ nếu không muốn tham gia. Điều quan trọng là quyết định trước khi hết hạn.'],
+ lh='🔔 Khi công ty phát hành thêm',L=['Đọc mọi thông báo từ công ty chứng khoán','Ghi lại hạn nộp tiền và hạn chuyển nhượng','Xem công ty dùng tiền huy động làm gì','Giá giảm ngày GDKHQ là do điều chỉnh'],
+ share='người bạn hay bỏ qua thông báo',q='Bạn đã từng quên thực hiện quyền mua chưa?',tags=T.format('#quyenmua #GDKHQ'),
+ alt=['Chuyện F0 tập 29: Bỏ qua 1 tin nhắn, tài sản bay 10 triệu','Hà có 1.000 cổ phiếu giá 30.000 đồng, được mua thêm 1.000 cổ phiếu giá 10.000 đồng','Ngày GDKHQ giá tham chiếu điều chỉnh về 20.000 đồng','Nộp tiền thì tài sản giữ 30 triệu, không nộp còn 20 triệu','Ba lựa chọn: nộp tiền mua thêm, bán quyền, bán cổ phiếu trước ngày GDKHQ','Đừng để quyền mua hết hạn']),
+dict(tap=30,title='Vay app mua cổ phiếu: lãi 5% mà vẫn mất tiền',
+ ig=['Khoa vay 50 triệu qua app để mua cổ phiếu, lãi 3%/tháng, gốc trả sau 3 tháng. "Chỉ 3% thôi, cổ phiếu tăng một phiên là đủ."',
+     'Sau 3 tháng, cổ phiếu tăng 5%, lãi 2,5 triệu. Nhưng tiền lãi vay là 4,5 triệu. Đoán đúng hướng mà Khoa vẫn mất 2 triệu.',
+     'Nếu cổ phiếu giảm 20%, Khoa mất 14,5 triệu và vẫn nợ đủ 50 triệu gốc. Lãi 3%/tháng quy ra năm là 36%.'],
+ fb=['Khoa không có sẵn tiền nên vay 50 triệu qua app để mua cổ phiếu, lãi 3%/tháng, gốc trả sau 3 tháng. "Chỉ 3% thôi, cổ phiếu tăng một phiên là đủ trả lãi."',
+     'Sau 3 tháng, cổ phiếu tăng 5%, Khoa lãi 2,5 triệu. Nhưng tiền lãi vay là 3 × 1,5 = 4,5 triệu. Đoán đúng hướng mà Khoa vẫn mất 2 triệu, chưa tính phí mua bán. Nếu cổ phiếu giảm 20%, Khoa sẽ mất 14,5 triệu và vẫn phải trả đủ 50 triệu tiền gốc.',
+     'Con số "3%" nghe nhỏ vì tính theo tháng. Quy ra năm là 36%, một mức mà rất ít nhà đầu tư đạt được đều đặn. Cổ phiếu có thể giảm, còn khoản nợ thì không.'],
+ lh='💸 Trước khi vay tiền để đầu tư',L=['Đổi lãi suất tháng ra năm để thấy rõ','Lãi vay phải trả dù cổ phiếu tăng hay giảm','Áp lực trả nợ dễ khiến bạn bán sai lúc','Chỉ đầu tư bằng tiền nhàn rỗi'],
+ share='người bạn định "vay tạm để đánh"',q='Theo bạn, có nên vay tiền để mua cổ phiếu không?',tags=T.format('#vaytien #quanlyvon'),
+ alt=['Chuyện F0 tập 30: Vay app mua cổ phiếu, lãi 5% mà vẫn mất tiền','Khoa vay 50 triệu, lãi 3% mỗi tháng, tiền lãi 1,5 triệu mỗi tháng','Sau 3 tháng: lãi cổ phiếu 2,5 triệu, lãi vay 4,5 triệu, mất 2 triệu','Nếu cổ phiếu giảm 20%: mất 14,5 triệu, vẫn nợ 50 triệu gốc','Lãi 3% mỗi tháng tương đương 36% một năm','Cổ phiếu có thể giảm, nợ thì không']),
+dict(tap=31,title='Mở app 60 lần một ngày, tôi bán đúng đáy phiên',
+ ig=['Vy mua 2.000 cổ phiếu V giá 25.000đ, định giữ 1 năm. Nhưng từ hôm đó, Vy mở app khoảng 60 lần mỗi ngày.',
+     'Một buổi sáng, giá rơi về 23.500đ (−6%). Tim đập nhanh, Vy bán hết. Cuối phiên, giá đóng cửa ở 25.200đ.',
+     'Vy mất 3 triệu không phải vì doanh nghiệp xấu đi, mà vì một nhịp rung trong ngày. Kế hoạch 1 năm kết thúc sau vài giờ.'],
+ fb=['Vy mua 2.000 cổ phiếu V giá 25.000đ, định giữ 1 năm. Nhưng từ hôm đó, Vy mở app khoảng 60 lần mỗi ngày: lúc vừa mở cửa, lúc đang họp, lúc đi lấy nước, lúc đang làm báo cáo.',
+     'Một buổi sáng, giá rơi về 23.500đ (−6%). Tim đập nhanh, Vy bán hết, mất 3 triệu. Đến cuối phiên, giá đóng cửa ở 25.200đ. Doanh nghiệp không có tin gì mới. Chỉ có cảm xúc của Vy là thay đổi.',
+     'Giá có thể hồi như hôm đó, cũng có thể giảm tiếp. Điều quan trọng là bán theo điều kiện đã đặt từ trước, không bán theo nhịp tim.'],
+ lh='👀 Để bớt bị bảng điện chi phối',L=['Tần suất xem nên khớp với thời gian nắm giữ','Tắt thông báo giá không cần thiết','Viết điều kiện bán trước khi mua','Muốn bán gấp? Đọc lại lý do mua trước'],
+ share='người bạn hay "liếc bảng điện"',q='Một ngày bạn mở app chứng khoán khoảng mấy lần?',tags=T.format('#tamlydautu #kyluat'),
+ alt=['Chuyện F0 tập 31: Mở app 60 lần một ngày, tôi bán đúng đáy phiên','Một ngày của Vy: xem bảng điện lúc họp, lúc lấy nước, lúc làm báo cáo','Giá từ 25.000 rơi về 23.500, Vy bán, cuối phiên đóng cửa 25.200 đồng','Vy mất 3 triệu, nếu không bán thì đang lãi 400.000 đồng','Vy đổi cách: tắt thông báo, xem sau giờ đóng cửa, viết sẵn điều kiện bán','Nhìn ít hơn, nghĩ kỹ hơn']),
+dict(tap=32,title='Công ty tốt, lãi vẫn tăng, sao tôi lỗ 45%?',
+ ig=['Quân mê chuỗi cà phê Q nên mua cổ phiếu công ty này, giá 80.000đ, hết 50 triệu. "Công ty tốt thì giá nào cũng mua!"',
+     'Lúc đó mỗi cổ phiếu lãi 2.000đ một năm, P/E là 40 lần. Giá đã tính sẵn nhiều năm tăng trưởng mạnh.',
+     'Một năm sau, lợi nhuận mỗi cổ phiếu vẫn tăng 10%, nhưng thấp hơn kỳ vọng. P/E hạ về 20 lần, giá còn 44.000đ. Công ty tốt, Quân vẫn lỗ 45%.'],
+ fb=['Quân uống cà phê ở chuỗi Q mỗi ngày, quán lúc nào cũng đông. "Công ty tốt thì giá nào cũng mua!" Quân mua cổ phiếu công ty này giá 80.000đ, hết 50 triệu, không xem định giá.',
+     'Lúc đó mỗi cổ phiếu lãi 2.000đ một năm (EPS), tức P/E là 40 lần. Một năm sau, EPS tăng 10% lên 2.200đ, nhưng thấp hơn kỳ vọng của thị trường. P/E hạ từ 40 về 20 lần, giá còn 2.200 × 20 = 44.000đ. 50 triệu của Quân còn 27,5 triệu.',
+     'Thích sản phẩm là điểm khởi đầu tốt để tìm hiểu, nhưng chưa phải lý do đủ để mua. Công ty tốt và khoản đầu tư tốt là hai chuyện khác nhau. Mức giá bạn trả quan trọng không kém chất lượng công ty.'],
+ lh='☕ Trước khi mua công ty mình thích',L=['Thích sản phẩm khác với hiểu doanh nghiệp','Xem P/E so với quá khứ và cùng ngành','P/E cao nghĩa là kỳ vọng đang cao','Lãi tăng, giá vẫn có thể giảm'],
+ share='người bạn hay mua vì "công ty này xịn"',q='Bạn đã từng mua cổ phiếu vì thích sản phẩm của công ty chưa?',tags=T.format('#dinhgia #PE'),
+ alt=['Chuyện F0 tập 32: Công ty tốt, lãi vẫn tăng, sao tôi lỗ 45%?','Quân mê chuỗi cà phê Q nên mua cổ phiếu giá 80.000 đồng','EPS 2.000 đồng, P/E 40 lần khi Quân mua','Một năm sau EPS 2.200 đồng, P/E 20 lần, giá 44.000 đồng, lỗ 45%','So P/E với quá khứ và cùng ngành trước khi mua','Công ty tốt chưa chắc giá tốt']),
+dict(tap=33,title='Khoe lãi 30%, cộng hết lại thì đang lỗ',
+ ig=['Đạt chốt lời mã A, lãi 15 triệu (+30%), chụp màn hình đăng ngay. Bạn bè vào khen, Đạt tin mình có năng khiếu.',
+     'Nhưng Đạt không nhắc đến 4 mã còn lại, đang lỗ tổng cộng 27 triệu. "Chưa bán là chưa lỗ."',
+     'Tính đủ 5 mã trên 250 triệu vốn, Đạt đang lỗ 12 triệu (−4,8%). Lãi 30% là thật, nhưng chỉ là một góc của bức tranh.'],
+ fb=['Đạt chốt lời mã A, vốn 50 triệu, lãi 15 triệu (+30%), chụp màn hình đăng ngay: "Chốt lời đẹp! Ai hỏi nhận dạy nhé." Bạn bè vào khen, Đạt tin mình có năng khiếu.',
+     'Nhưng Đạt không nhắc đến 4 mã còn lại, mỗi mã cũng 50 triệu: mã B lỗ 6 triệu, mã C lỗ 9 triệu, mã D lỗ 4 triệu, mã E lỗ 8 triệu. "Chưa bán là chưa lỗ." Cộng lại, Đạt lãi 15 triệu, lỗ 27 triệu, kết quả thật là lỗ 12 triệu trên 250 triệu vốn (−4,8%).',
+     'Điều này đúng cả khi bạn xem ảnh khoe lãi của người khác. Bạn chỉ thấy lệnh thắng, không thấy những lệnh họ không đăng.'],
+ lh='📸 Khi nhìn vào kết quả đầu tư',L=['Tính trên toàn bộ tài khoản, không chỉ 1 mã','Lỗ chưa bán vẫn là lỗ trên tài sản','So với VN-Index để biết mình ở đâu','Đừng vội tin ảnh chụp màn hình lãi'],
+ share='người bạn hay khoe ảnh lãi',q='Bạn có tính lãi lỗ trên toàn bộ tài khoản không, hay chỉ nhớ lệnh thắng?',tags=T.format('#tamlydautu #hieuquadautu'),
+ alt=['Chuyện F0 tập 33: Khoe lãi 30%, cộng hết lại thì đang lỗ','Đạt khoe mã A lãi 15 triệu, tương đương 30%','Bốn mã còn lại đang lỗ tổng cộng 27 triệu','Cả tài khoản 250 triệu đang lỗ 12 triệu, tương đương 4,8%','Tính cả mã đã bán và đang giữ, trừ phí, so với VN-Index','Tính cả lệnh lỗ mới là thật']),
+]
+if __name__=='__main__':
+    p=os.path.join(HERE,'queue.json'); q=json.load(open(p,encoding='utf-8'))
+    have={x['tap'] for x in q['queue']}; d0=datetime.date(2026,12,18)
+    for k,e in enumerate(E):
+        assert len(e['alt'])==6
+        n16=len(ig(e).encode('utf-16-le'))//2; assert n16<=2100
+        if e['tap'] not in have: q['queue'].append({'tap':e['tap'],'date':str(d0+datetime.timedelta(days=k)),'status':'cho_duyet','alt':e['alt'],'ig':ig(e),'fb':fb(e)})
+        print(e['tap'],d0+datetime.timedelta(days=k),'IG',n16,'FB',len(fb(e)))
+    json.dump(q,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2); open(p,'a').write('\n')
