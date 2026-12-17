@@ -1,0 +1,73 @@
+{
+ "kind": "ptcp",
+ "symbol": "PNJ",
+ "date": "17/12/2026",
+ "title": "PNJ +32,1% SAU 5 PHIÊN: BẬT KHỎI ĐÁY, VƯỢT ĐƯỢC VÙNG CẢN THÁNG 11?",
+ "screen": {
+  "rule": "biến động ≥15% trong ≤5 phiên, thanh khoản TB20 ≥20 tỷ",
+  "close_10_12": 11200,
+  "close_17_12": 14800,
+  "pct": 32.14,
+  "sessions": 5,
+  "avg_value_20d_ty": 114.6,
+  "excluded": {
+   "KLB": "đã phân tích 30/11 (trong 4 tuần)",
+   "BVB": "KL gấp >5 lần, +6,7% nhưng thanh khoản bình quân 20 phiên dưới 20 tỷ",
+   "CSV": "thanh khoản bình quân 20 phiên dưới 20 tỷ",
+   "PET": "+12,1%/5 phiên, chưa đạt 15%"
+  },
+  "note": "PNJ đã là Tin nóng 04/12 và 11/12 nhưng chưa có bài ptcp; diễn biến mới: chuỗi 4 phiên trần 11–16/12"
+ },
+ "price": {
+  "low_close_3m": 11050,
+  "low_date": "09/12",
+  "vs_25_09_pct": -55.2,
+  "resistance": [
+   15000,
+   16000
+  ],
+  "base_26_11_10_12": [
+   10700,
+   12950
+  ],
+  "ceiling_sessions": [
+   "11/12",
+   "14/12",
+   "15/12",
+   "16/12"
+  ]
+ },
+ "volume": {
+  "avg5": 15253060,
+  "avg20_to_10_12": 6578690,
+  "ratio": 2.32,
+  "v_17_12": 20837000,
+  "value_17_12_ty": 312.8,
+  "foreign_net_5_ty": -110.5
+ },
+ "npat_parent_ty": {
+  "Q1/25": 677.7,
+  "Q2/25": 437.0,
+  "Q3/25": 495.7,
+  "Q4/25": 1218.1,
+  "Q1/26": 1467.4,
+  "Q2/26": -738.9,
+  "Q3/26": -256.9
+ },
+ "note_q3_25": "SSI không có dòng Q3/2025; = cả năm − 6T − Q4; khớp số báo chí (gần 496 tỷ)",
+ "valuation": {
+  "price": 14800,
+  "eps_ttm": 3302.11,
+  "bvps": 25760.69,
+  "pe": 4.48,
+  "pb": 0.575,
+  "roe_ttm": 0.1245,
+  "roa_ttm": 0.0829
+ },
+ "news": [
+  "https://vneconomy.vn/pnj-bao-lo-258-ty.htm",
+  "https://dantri.com.vn/kinh-doanh/pnj-co-pho-tong-giam-doc-nguoi-ha-lan-co-phieu-tim-tran-4-phien-lien-tiep-20261216112759053.htm",
+  "https://cafef.vn/pnj-tim-tran-4-phien-lien-tiep-nhung-phai-tang-gan-500-moi-bang-dinh-dau-nam-188261216103144652.chn",
+  "HOSE 08/12 (NQ chương trình chuyển đổi quyền lợi), 04/12 (ĐKCC 21/12 họp ĐHĐCĐ BT 2027)"
+ ]
+}
