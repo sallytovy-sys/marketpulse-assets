@@ -1,0 +1,13 @@
+# Tin nóng phân tích 1 mã 18/12/2026 – BSR (Tổng Công ty Lọc hóa dầu Việt Nam) – nguồn đã đối chiếu
+- Lý do chọn: Tuổi Trẻ, CafeF, Bloomberg Businessweek VN, Người Quan Sát cùng đưa tin 18/12; BSR dẫn đầu giá trị khớp toàn thị trường; kênh chưa làm BSR trong 7 ngày. Đã loại: DCL (làm 16/12, dù 18/12 thoát chuỗi sàn), PNJ (đã làm), PVT (trần nhưng không thấy tin DN riêng).
+- Tuổi Trẻ 18/12 12:07: https://tuoitre.vn/bsr-chuan-bi-ban-213-von-nhieu-ong-lon-dau-khi-duoc-nhac-ten-100261218113709715.htm – cổ đông không lớn 7,87%, PVN 92,13%, quy định tối thiểu 10%, hạn 11/3/2027; giải thích LN quý III.
+- CafeF 18/12 11:44: https://cafef.vn/vietcap-cong-ty-dau-khi-cua-vingroup-la-nha-dau-tu-tiem-nang-trong-vu-dau-gia-co-phan-mua-bsr-uoc-tinh-2400-ty-dong-188261218104653805.chn – báo cáo Vietcap 17/12 (dự báo quý I/2027, 22.072 đ/cp); BSR chưa công bố danh tính bên quan tâm.
+- Bloomberg Businessweek VN 18/12 16:04: https://bbw.vn/bsr-suyt-tang-tran-sau-thong-tin-co-tap-doan-tu-nhan-muon-mua-co-phan-62384.html
+- CafeF 16/10: https://cafef.vn/bsr-uoc-lai-9-thang-cao-ky-luc-he-lo-ke-hoach-thoai-von-nha-nuoc-188261016092540928.chn – đấu giá công khai, định giá xong trước 31/12/2026.
+- Tin nhanh CK 16/10: https://www.tinnhanhchungkhoan.vn/pvn-se-thoai-213-von-tai-bsr-truoc-thang-32027-post399582.html – BSR công bố tại hội thảo nhà đầu tư 15/10.
+- Mekong ASEAN 18/12: https://baomoi.com/co-phieu-dau-khi-but-pha-vn-index-van-dong-cua-trong-sac-do-c56791125.epi – nhóm dầu khí tăng, giá dầu thế giới tăng hơn 4%.
+- KHÔNG đưa tên các nhà đầu tư tiềm năng (Vin Oil & Gas/Vingroup, Saudi Aramco, Chevron, Vitol) vào bài: chỉ là nhận định của Vietcap, chưa bên nào xác nhận. Chưa thấy CBTT riêng trên HoSE về đợt đấu giá.
+- Giá/KL SSI: 18/12 đóng 22.000, TC 20.850, trần 22.300, cao nhất 22.300, KL 20.282.900; TB 20 phiên trước (19/11–17/12) 7.103.370 → 2,86 lần; KL cao nhất chuỗi 3 tháng (từ 21/09). Đóng cửa cao nhất 32.500 (29/09), thấp nhất 20.850 (17/12): −35,8%. Khối ngoại mua ròng 25,2 tỷ.
+- Số cp: 4.613.054.098 / 92,126583% = 5.007,3 triệu; × 2,13% ≈ 106,7 triệu.
+- KQKD SSI (Q3/2026 chưa kiểm toán): DT thuần 59.580,6 vs 35.290,2; LN CĐ mẹ 8.968,0 vs 907,5; 9T 24.898,8 vs 2.151,9; DT 9T 164.216,5 vs 103.956,8. (22.900 tỷ trên BBW/CafeF 16/10 là số ước tính sơ bộ, không dùng.)
+- Định giá SSI Q3/2026: EPS 12T 5.583,95; BVPS 16.674,18; ROE 38,94%. 22.000: P/E 3,94, P/B 1,32; 32.500: P/E 5,82, P/B 1,95.

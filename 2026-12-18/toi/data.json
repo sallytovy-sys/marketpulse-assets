@@ -1,0 +1,74 @@
+{
+ "tag": "1812",
+ "date": "18/12/2026",
+ "source": "Nguồn: BSR, Tuổi Trẻ, CafeF, Tin nhanh CK, Mekong ASEAN, dữ liệu SSI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Thứ Sáu · 18/12/2026",
+   "headline": "BSR: tăng 5,5% trước thềm đợt bán 2,13% vốn nhà nước",
+   "bullets": [
+    "Petrovietnam sẽ bán 2,13% vốn Lọc hóa dầu Việt Nam qua đấu giá, mục tiêu xong trước 11/3/2027",
+    "18/12: BSR đóng cửa 22.000 đ (+5,52%), có lúc chạm giá trần 22.300 đ",
+    "Khớp 20,3 triệu cp, cao nhất 3 tháng, gấp ~2,9 lần trung bình 20 phiên"
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Diễn biến",
+   "headline": "Từ kế hoạch thoái vốn đến phiên 18/12",
+   "items": [
+    ["29/09 → 17/12", "Giá giảm từ 32.500 về 20.850 đ (−35,8%), mức đóng cửa thấp nhất 3 tháng."],
+    ["15/10", "Tại hội thảo nhà đầu tư, BSR cho biết Petrovietnam sẽ thoái khoảng 2,13% vốn, mục tiêu xong trước 11/3/2027."],
+    ["17/12", "Báo cáo của Chứng khoán Vietcap dự báo phiên đấu giá có thể diễn ra trong quý I/2027."],
+    ["18/12", "Báo chí đồng loạt dẫn báo cáo. BSR +5,52%, cùng lúc nhóm dầu khí tăng và giá dầu thế giới tăng hơn 4%."]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Thương vụ / Sự kiện",
+   "headline": "Vì sao phải bán 2,13% vốn?",
+   "rows": [
+    ["Nội dung", "Số liệu", "Ghi chú"],
+    ["Petrovietnam nắm giữ", "92,13%", "cần về tối đa 90%"],
+    ["Lượng dự kiến bán", "2,13% vốn", "≈106,7 triệu cp"],
+    ["Cổ đông nhỏ nắm giữ", "7,87%", "quy định tối thiểu 10%"]
+   ],
+   "note": "Mục đích: giữ tư cách công ty đại chúng, hạn khắc phục 11/3/2027 (Tuổi Trẻ). Giá khởi điểm và người mua CHƯA công bố; Vietcap ước tính khoảng 22.072 đ/cp. Số cp do MarketPulse tính."
+  },
+  {
+   "type": "table",
+   "title": "Kết quả kinh doanh",
+   "headline": "Quý III/2026 lãi 8.968 tỷ, gấp 9,9 lần",
+   "rows": [
+    ["Chỉ tiêu", "Năm 2026", "Cùng kỳ"],
+    ["Doanh thu thuần quý III", "59.581 tỷ", "35.290 tỷ (+68,8%)"],
+    ["LN cổ đông mẹ quý III", "8.968 tỷ", "908 tỷ (gấp 9,9 lần)"],
+    ["LN cổ đông mẹ 9 tháng", "24.899 tỷ", "2.152 tỷ (gấp 11,6 lần)"]
+   ],
+   "note": "BCTC hợp nhất quý III/2026, chưa kiểm toán (dữ liệu SSI). Doanh thu thuần 9 tháng 164.217 tỷ (+58%). BSR giải thích lãi tăng nhờ giá dầu thô và biên lọc dầu cải thiện (Tuổi Trẻ)."
+  },
+  {
+   "type": "table",
+   "title": "Định giá",
+   "headline": "P/E ~3,9 lần khi lợi nhuận tăng vọt",
+   "rows": [
+    ["Chỉ số", "Giá 22.000 đ", "Giá 32.500 đ (29/09)"],
+    ["P/E", "3,94 lần", "5,82 lần"],
+    ["P/B", "1,32 lần", "1,95 lần"],
+    ["ROE 12 tháng", "38,9%", "quý III/2026"]
+   ],
+   "note": "EPS 12 tháng 5.584 đ, BVPS 16.674 đ quý III/2026 theo SSI, giá đóng cửa 18/12. P/E thấp vì lợi nhuận đang ở mức rất cao, có thể đổi theo biên lọc dầu. Không phải định giá hay giá mục tiêu."
+  },
+  {
+   "type": "cover",
+   "kicker": "MarketPulse theo dõi tiếp",
+   "headline": "3 điều cần chú ý",
+   "bullets": [
+    "Định giá doanh nghiệp (mục tiêu xong trước 31/12/2026) và giá khởi điểm chính thức",
+    "Công bố đấu giá: thời gian, điều kiện tham gia, có kịp hạn 11/3/2027 hay không",
+    "Giá dầu, biên lọc dầu và kết quả kinh doanh quý IV/2026"
+   ]
+  }
+ ]
+}
