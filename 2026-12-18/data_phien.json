@@ -1,0 +1,159 @@
+{
+ "date": "18/12/2026",
+ "tag": "1812",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index giảm 5,30 điểm, phiên giảm thứ tư liên tiếp",
+   "body": "VN-Index đóng cửa 1.643,33 điểm (−0,32%), thấp nhất kể từ phiên 08/12; VN30 mất 8,39 điểm (−0,48%). Khối lượng khớp khoảng 486 triệu cổ phiếu, tăng 32,5%. FPT giảm 1,47%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 18/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "FPT",
+     "sub": "−700 đ",
+     "val": 1.47,
+     "label": "−1,47%"
+    },
+    {
+     "sym": "TCB",
+     "sub": "−200 đ",
+     "val": 0.98,
+     "label": "−0,98%"
+    },
+    {
+     "sym": "VHM",
+     "sub": "−300 đ",
+     "val": 0.54,
+     "label": "−0,54%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "−800 đ",
+     "val": 0.33,
+     "label": "−0,33%"
+    },
+    {
+     "sym": "VN-Index",
+     "sub": "−5,30 điểm",
+     "val": 0.32,
+     "label": "−0,32%"
+    }
+   ]
+  },
+  {
+   "headline": "PVT tăng trần, BSR tăng 5,52%",
+   "body": "PVT lên 19.500 đồng, khối lượng gấp 6,5 lần phiên trước. BSR lên 22.000 đồng, dẫn đầu giá trị khớp lệnh nhóm với khoảng 442 tỷ đồng. Chỉ 5/24 mã lớn tăng giá.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 18/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "PVT",
+     "sub": "+1.250 đ",
+     "val": 6.85,
+     "label": "+6,85%"
+    },
+    {
+     "sym": "BSR",
+     "sub": "+1.150 đ",
+     "val": 5.52,
+     "label": "+5,52%"
+    },
+    {
+     "sym": "ACB",
+     "sub": "+300 đ",
+     "val": 1.54,
+     "label": "+1,54%"
+    },
+    {
+     "sym": "MSB",
+     "sub": "+150 đ",
+     "val": 0.95,
+     "label": "+0,95%"
+    },
+    {
+     "sym": "VNM",
+     "sub": "+200 đ",
+     "val": 0.39,
+     "label": "+0,39%"
+    }
+   ]
+  },
+  {
+   "headline": "18/24 mã lớn giảm, VPI giảm mạnh nhất",
+   "body": "VPI giảm 4,46% về 60.000 đồng, đóng cửa ở mức thấp nhất phiên. PNJ giảm 3,38% về 14.300 đồng, dừng chuỗi 6 phiên tăng. GEE giảm 2,97%, GEX giảm 2,37%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 18/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VPI",
+     "sub": "−2.800 đ",
+     "val": 4.46,
+     "label": "−4,46%"
+    },
+    {
+     "sym": "PNJ",
+     "sub": "−500 đ",
+     "val": 3.38,
+     "label": "−3,38%"
+    },
+    {
+     "sym": "GEE",
+     "sub": "−1.900 đ",
+     "val": 2.97,
+     "label": "−2,97%"
+    },
+    {
+     "sym": "GEX",
+     "sub": "−450 đ",
+     "val": 2.37,
+     "label": "−2,37%"
+    },
+    {
+     "sym": "VIX",
+     "sub": "−200 đ",
+     "val": 1.67,
+     "label": "−1,67%"
+    }
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 102 tỷ đồng, bán mạnh VIC",
+   "body": "ACB được mua ròng 92,8 tỷ đồng, VHM 84,0 tỷ đồng, HPG 76,2 tỷ đồng. Chiều bán, VIC bị bán ròng 141,6 tỷ đồng. Số liệu tính trên 24 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 18/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VIC",
+     "sub": "Bán ròng",
+     "val": 141.6,
+     "label": "−141,6"
+    },
+    {
+     "sym": "ACB",
+     "sub": "Mua ròng",
+     "val": 92.8,
+     "label": "+92,8"
+    },
+    {
+     "sym": "VHM",
+     "sub": "Mua ròng",
+     "val": 84.0,
+     "label": "+84,0"
+    },
+    {
+     "sym": "MBB",
+     "sub": "Bán ròng",
+     "val": 82.9,
+     "label": "−82,9"
+    },
+    {
+     "sym": "HPG",
+     "sub": "Mua ròng",
+     "val": 76.2,
+     "label": "+76,2"
+    }
+   ]
+  }
+ ]
+}
