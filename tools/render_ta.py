@@ -53,7 +53,7 @@ def chart(sl,W=936,H=640):
         t,b=y(max(o,c)),y(min(o,c)); s+=f'<rect x="{x-bw/2}" y="{t}" width="{bw}" height="{max(2,b-t)}" fill="{col}"/>'
         if dt in marks: s+=f'<text x="{x}" y="{y(l)+38}" font-size="22" font-weight="800" text-anchor="middle" fill="{INK}">{marks[dt]}</text>'
     for i in (0,n//2,n-1): s+=f'<text x="{L+g*i+g/2}" y="{H-20}" font-size="22" text-anchor="middle" fill="{MUTED}">{d[i][0][:5]}</text>'
-    return f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="margin-top:26px">{s}</svg>'
+    return f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="margin-top:26px;overflow:visible">{s}</svg>'
 def slide(D,sl,n,t):
     head=f'<div class="top"><div class="tag">{LABEL[D["series"]]}</div><div class="brand"><img src="{ICON}">marketpulse.vn</div></div>'
     ty=sl['type']

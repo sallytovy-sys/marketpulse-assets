@@ -1,0 +1,28 @@
+🕯️ HỌC NẾN NHẬT CUỐI TUẦN · Bài 7: Nến Doji và các biến thể
+
+Giá mở cửa và đóng cửa gần như bằng nhau, để lại một cây nến trông như dấu cộng. Đó là Doji: phe mua và phe bán giằng co cả phiên mà chưa bên nào thắng.
+
+📌 4 dạng thường gặp (thân nến chỉ khoảng 10% biên độ phiên trở xuống):
+• Doji thường: hai bóng ngắn
+• Doji chân dài: hai bóng đều dài, VD VCB 23/11
+• Doji chuồn chuồn: chỉ có bóng dưới dài, VD HPG 6/10
+• Doji bia mộ: chỉ có bóng trên dài, VD VNM 18/12
+
+💡 Doji là dấu hỏi, chưa phải câu trả lời: nó chỉ cho biết hai phe đang cân bằng, không tự báo đảo chiều. Tín hiệu đáng chú ý hơn khi cây nến xuất hiện sau một nhịp tăng hoặc giảm, ngay tại vùng kháng cự hoặc hỗ trợ. Giá đóng cửa dưới đáy Doji là xác nhận giảm, đóng cửa trên đỉnh Doji là xác nhận tăng.
+
+🔎 Ví dụ thật MWG: sau nhịp hồi 4,0% từ 72.800 đồng (15/10), phiên 28/10/2026 cổ phiếu mở cửa 75.900, lên 77.200, sát vùng đỉnh 7–8/10 (77.100–77.300), rồi đóng cửa 76.000 đồng. Thân nến 100 đồng, bằng 6% biên độ; khối lượng gấp 1,65 lần trung bình 20 phiên. Ngày 30/10 MWG đóng cửa 74.000 đồng, dưới đáy Doji (75.600): xác nhận giảm. Ngày 26/11 giá về 67.000 đồng (−11,8% so với phiên Doji); đến 18/12 ở 69.300 đồng.
+
+❌ Khi Doji không đảo chiều: 25/8 VN-Index cũng có Doji sau nhịp tăng 3,1% (mở 1.792,19, đóng 1.791,41 điểm). Hôm sau chỉ số đóng cửa 1.821,32, vượt đỉnh Doji 1.812,18, và 4/9 đạt 1.853,08 điểm (+3,4%). Cùng một cây nến, hai kết quả khác nhau.
+
+⚠️ 4 lỗi thường gặp:
+1. Hành động ngay khi thấy Doji, không chờ xác nhận
+2. Bỏ qua vị trí: Doji giữa vùng đi ngang ít giá trị
+3. Coi mọi nến thân nhỏ là Doji
+4. Quên xem khối lượng
+
+👉 Vuốt để xem biểu đồ MWG và ví dụ Doji không đảo chiều.
+💬 Gặp Doji sau một nhịp tăng, bạn thường làm gì?
+🔔 Theo dõi @marketpulse.vn: cuối tuần 8h45, Thứ Bảy học Nến Nhật, Chủ nhật học Price Action.
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#nennhat #doji #MWG #phantichkythuat #chungkhoan #hocchungkhoan #marketpulse

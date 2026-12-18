@@ -1,0 +1,30 @@
+📐 PRICE ACTION CUỐI TUẦN · Bài 8: Khối lượng xác nhận tín hiệu
+
+Giá cho biết hướng đi, khối lượng cho biết có bao nhiêu người đi cùng. Cùng là một cú thủng hỗ trợ, khối lượng khác nhau thì độ tin cậy cũng khác.
+
+📌 Cách đọc:
+• So khối lượng phiên với trung bình (TB) 20 phiên trước đó
+• Phá vỡ kèm khối lượng từ khoảng 1,5 lần TB: đáng tin hơn
+• Phá vỡ với khối lượng dưới TB: chưa được xác nhận
+• Khối lượng rất lớn mà giá không đi xa: hai phe giằng co mạnh
+
+🔎 Ví dụ thật STB: vùng hỗ trợ 75.600–75.900 đồng được chạm 6 phiên từ 8/9 đến 29/9. Ngày 30/9 STB đóng cửa 74.000 đồng, dưới vùng, nhưng khối lượng chỉ 0,84 lần TB. Phiên 1/10 mới là xác nhận: giảm 5,0% về 70.300 đồng, khối lượng 1,80 lần TB. Ngày 19/10 giá về 61.800 đồng (−12,1% so với 1/10). Đến 18/12 (69.200 đồng), chưa phiên nào đóng cửa trở lại vùng này.
+
+↩️ Cạn khối lượng, VRE: 4 phiên 12–15/10 đóng cửa dưới đáy cũ 22.850 đồng, khối lượng chỉ 0,59–0,74 lần TB. Ngày 19/10 giá trở lại 23.050, 21/10 tăng 6,9% lên 24.950 đồng: cú thủng là giả.
+
+❌ Khối lượng lớn vẫn có thể sai, HPG: 4/11 đóng cửa 21.700 đồng, vượt đỉnh 21.600, khối lượng 2,02 lần TB. Ngày 6/11 đã về 21.200, 9/11 còn 20.900 đồng (−3,7%).
+
+⚠️ 4 nguyên tắc:
+1. Giá trước, khối lượng sau: khối lượng chỉ xác nhận
+2. Xem cả phiên kế tiếp
+3. Cẩn thận khi khối lượng rất lớn mà giá đứng yên
+4. Giá đóng cửa quay lại trong vùng vừa phá: tín hiệu không còn đúng
+
+VD nguyên tắc 3: ngày 2/12 STB có khối lượng 3,26 lần TB, lên 74.000 đồng trong phiên nhưng đóng cửa 71.500 đồng (+0,1%); hôm sau giảm 2,8%.
+
+👉 Vuốt để xem biểu đồ STB và hai trường hợp ngược nhau.
+💬 Bạn có xem khối lượng trước khi tin một cú phá vỡ không?
+🔔 Theo dõi @marketpulse.vn: cuối tuần 8h45, Thứ Bảy học Nến Nhật, Chủ nhật học Price Action.
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#priceaction #khoiluong #STB #phantichkythuat #chungkhoan #hocchungkhoan #marketpulse

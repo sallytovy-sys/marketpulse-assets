@@ -1,0 +1,23 @@
+{
+ "series": "pa",
+ "date": "20/12",
+ "big": "KHỐI LƯỢNG",
+ "sub": "Xác nhận cú phá vỡ:<br>STB thủng hỗ trợ ngày 1/10",
+ "rows": [
+  [
+   "30/9: khối lượng / TB",
+   "0,84 lần",
+   "flat"
+  ],
+  [
+   "1/10: khối lượng / TB",
+   "1,80 lần",
+   "down"
+  ],
+  [
+   "Đến 19/10",
+   "−12,1%",
+   "down"
+  ]
+ ]
+}

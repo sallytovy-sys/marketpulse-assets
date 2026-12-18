@@ -36,7 +36,8 @@
    "2026-11-29: Búa (Hammer)",
    "2026-12-05: Người treo cổ (Hanging Man)",
    "2026-12-06: Sao băng (Shooting Star)",
-   "2026-12-12: Búa ngược (Inverted Hammer)"
+   "2026-12-12: Búa ngược (Inverted Hammer)",
+   "2026-12-19: Doji và các biến thể"
   ],
   "pa": [
    "2026-11-21: Vùng hỗ trợ",
@@ -45,7 +46,8 @@
    "2026-11-29: Vẽ đường xu hướng",
    "2026-12-05: Phá vỡ (breakout)",
    "2026-12-06: Phá vỡ giả (false breakout)",
-   "2026-12-13: Pin bar tại vùng giá quan trọng"
+   "2026-12-13: Pin bar tại vùng giá quan trọng",
+   "2026-12-20: Khối lượng xác nhận tín hiệu"
   ]
  },
  "note": "Từ 08/12/2026 (Sally gộp series): T7 8h45 bài nến tiếp theo chưa có trong done.nen; CN 8h45 bài price action tiếp theo chưa có trong done.pa. Hết danh sách thì lặp lại bằng ví dụ thực tế mới."
