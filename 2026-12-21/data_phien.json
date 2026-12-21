@@ -1,0 +1,159 @@
+{
+ "date": "21/12/2026",
+ "tag": "2112",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index mất 24,67 điểm, phiên giảm thứ năm liên tiếp",
+   "body": "VN-Index đóng cửa 1.618,66 điểm (−1,50%), thấp nhất kể từ 24/03/2026; VN30 mất 26,81 điểm (−1,54%). Khối lượng khớp khoảng 508 triệu cổ phiếu, tăng 4,5%. TCB giảm 3,71%, VHM giảm 3,61%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 21/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "TCB",
+     "sub": "−750 đ",
+     "val": 3.71,
+     "label": "−3,71%"
+    },
+    {
+     "sym": "VHM",
+     "sub": "−2.000 đ",
+     "val": 3.61,
+     "label": "−3,61%"
+    },
+    {
+     "sym": "VCB",
+     "sub": "−1.400 đ",
+     "val": 3.0,
+     "label": "−3,00%"
+    },
+    {
+     "sym": "HPG",
+     "sub": "−450 đ",
+     "val": 2.27,
+     "label": "−2,27%"
+    },
+    {
+     "sym": "VN-Index",
+     "sub": "−24,67 điểm",
+     "val": 1.5,
+     "label": "−1,50%"
+    }
+   ]
+  },
+  {
+   "headline": "Chỉ 5/24 mã lớn tăng giá, VJC tăng 3,62%",
+   "body": "VJC lên 137.500 đồng, có lúc chạm 140.000 đồng. VNM tăng 3,27% lên 53.700 đồng, đóng cửa ở mức cao nhất phiên. VPI hồi 2,17% sau phiên giảm 4,46%. FPT đứng giá.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 21/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VJC",
+     "sub": "+4.800 đ",
+     "val": 3.62,
+     "label": "+3,62%"
+    },
+    {
+     "sym": "VNM",
+     "sub": "+1.700 đ",
+     "val": 3.27,
+     "label": "+3,27%"
+    },
+    {
+     "sym": "VPI",
+     "sub": "+1.300 đ",
+     "val": 2.17,
+     "label": "+2,17%"
+    },
+    {
+     "sym": "SHB",
+     "sub": "+100 đ",
+     "val": 0.98,
+     "label": "+0,98%"
+    },
+    {
+     "sym": "VIC",
+     "sub": "+500 đ",
+     "val": 0.21,
+     "label": "+0,21%"
+    }
+   ]
+  },
+  {
+   "headline": "18/24 mã lớn giảm, PNJ giảm sàn",
+   "body": "PNJ giảm 6,99% về giá sàn 13.300 đồng. VSC giảm 6,56% về 11.400 đồng, CII giảm 5,60% về 10.950 đồng. VPB giảm 4,30%, đóng cửa ở mức thấp nhất phiên.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 21/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "PNJ",
+     "sub": "−1.000 đ",
+     "val": 6.99,
+     "label": "−6,99%"
+    },
+    {
+     "sym": "VSC",
+     "sub": "−800 đ",
+     "val": 6.56,
+     "label": "−6,56%"
+    },
+    {
+     "sym": "CII",
+     "sub": "−650 đ",
+     "val": 5.6,
+     "label": "−5,60%"
+    },
+    {
+     "sym": "VPB",
+     "sub": "−850 đ",
+     "val": 4.3,
+     "label": "−4,30%"
+    },
+    {
+     "sym": "KDH",
+     "sub": "−550 đ",
+     "val": 4.23,
+     "label": "−4,23%"
+    }
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 468 tỷ đồng, dồn vào VJC",
+   "body": "VJC bị bán ròng 524,8 tỷ đồng, phần lớn qua thỏa thuận; HDB 102,3 tỷ đồng. Chiều mua, FPT được mua ròng 113,6 tỷ đồng, VNM 100,1 tỷ đồng. Số liệu tính trên 24 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 21/12, theo dữ liệu SSI",
+   "rows": [
+    {
+     "sym": "VJC",
+     "sub": "Bán ròng",
+     "val": 524.8,
+     "label": "−524,8"
+    },
+    {
+     "sym": "FPT",
+     "sub": "Mua ròng",
+     "val": 113.6,
+     "label": "+113,6"
+    },
+    {
+     "sym": "HDB",
+     "sub": "Bán ròng",
+     "val": 102.3,
+     "label": "−102,3"
+    },
+    {
+     "sym": "TCB",
+     "sub": "Bán ròng",
+     "val": 100.3,
+     "label": "−100,3"
+    },
+    {
+     "sym": "VNM",
+     "sub": "Mua ròng",
+     "val": 100.1,
+     "label": "+100,1"
+    }
+   ]
+  }
+ ]
+}
