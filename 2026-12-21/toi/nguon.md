@@ -1,0 +1,14 @@
+# Tin nóng phân tích 1 mã 21/12/2026 – VSC (CTCP Container Việt Nam – Viconship) – nguồn đã đối chiếu
+- Lý do chọn: chốt quyền phát hành gần 206 triệu cp (CafeF, Tin nhanh CK, Thời báo Tài chính VN, Pháp luật VN cùng đưa); VSC −6,56%, KL gấp ~2,6 lần. Đã loại: PNJ (sàn 21/12, đã làm 04/12 và 11/12, báo không nêu nguyên nhân mới), DCL (16/12), BSR (18/12), VJC (thỏa thuận 4,1 triệu cp, chưa rõ bên giao dịch).
+- HoSE 17/12 17:20: https://www.hsx.vn/vi/tin-tuc/vsc-giay-chung-nhan-dang-ky-chao-ban-them-co-phieu-ra-cong-chung/2522456 (qua SSI company_news)
+- Thời báo Tài chính VN 18/12 19:34: https://thoibaotaichinhvietnam.vn/viconship-chao-ban-hon-187-trieu-co-phieu-cho-co-dong-hien-huu-208734.html – GCN 817/GCN-UBCK ngày 16/12; 187.185.181 cp giá 10.000 đ; 18.718.518 cp cổ tức 20:1; ĐKCC 06/01/2027; chuyển nhượng quyền 13/01–16/02; nộp tiền 13/01–22/02/2027.
+- Tin nhanh CK 17/12 10:03: https://www.tinnhanhchungkhoan.vn/viconship-vsc-sap-chao-ban-18719-trieu-co-phieu-de-huy-dong-18719-ty-dong-post403362.html – 1.581,85 tỷ trả gốc/lãi vay; 290 tỷ góp vốn công ty con đóng tàu; vốn 3.743,7 → 5.802,7 tỷ.
+- Tin nhanh CK "Sự kiện chứng khoán đáng chú ý ngày 22/12": https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-2212-post403574.html
+- Doanh nhân Pháp luật VN 21/12: https://doanhnhan.baophapluat.vn/viconship-vsc-chot-quyen-phat-hanh-gan-206-trieu-co-phieu-du-kien-huy-dong-1-872-ty-dong.html – LƯU Ý: bài ghi 06/01 là ngày chốt; các nguồn khác ghi là ngày ĐKCC → dùng "ngày đăng ký cuối cùng", không nêu ngày GDKHQ cụ thể.
+- CafeF 20/12: https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn
+- Mekong ASEAN 02/11: https://mekongasean.vn/doanh-thu-tang-truong-hai-chu-so-lai-quy-3-cua-viconship-van-giam-61-61369.html – chi phí tài chính 103 → 291 tỷ, nợ vay 8.465 tỷ (đầu năm 5.374).
+- Doanh nhân Pháp luật VN 06/11: LNST cổ đông công ty mẹ quý III âm hơn 9 tỷ (khớp SSI).
+- Giá/KL SSI: 21/12 đóng 11.400, TC 12.200, sàn 11.350 (thấp nhất phiên 11.350), KL 11.939.700; TB 20 phiên trước (20/11–18/12) 4.665.775 → 2,56 lần. Đóng cửa thấp nhất trong 200 phiên từ 06/03/2026. 23/10: 15.100 (−24,5%). Không nguồn nào khẳng định nguyên nhân giảm → bài chỉ nêu trình tự, kèm mức giảm VN-Index.
+- KQKD SSI: Q3/2026 DT 934,6; LN CĐ mẹ −9,43; 9T 189,71; DT 9T 2.656,4. Cùng kỳ = cả năm 2025 − 6T/2025 − Q4/2025 (SSI không có dòng Q3/2025): Q3 DT 844,2, LN CĐ mẹ 79,0; 9T 275,9. Kiểm chéo: DT +11%, LNST −61%, DT 9T +14% khớp Mekong ASEAN.
+- Định giá SSI Q3/2026: EPS 12T 680,59; BVPS 14.871,54; ROE 4,69%. 11.400: P/E 16,75, P/B 0,77; 15.100: 22,19 và 1,02.
+- Số cp mới 205.903.699 / 374.370.363 = +55%.

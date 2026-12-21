@@ -1,0 +1,51 @@
+{
+ "tag": "2112",
+ "date": "21/12/2026",
+ "source": "Nguồn: HoSE, Thời báo Tài chính VN, Tin nhanh CK, CafeF, Mekong ASEAN, dữ liệu SSI",
+ "slides": [
+  {"type": "cover", "kicker": "Thứ Hai · 21/12/2026",
+   "headline": "VSC: giảm 6,56% sau thông báo bán thêm 187 triệu cổ phiếu",
+   "bullets": [
+    "Viconship chào bán 187,19 triệu cp giá 10.000 đ cho cổ đông, kèm cổ tức cổ phiếu 5%, chốt danh sách 06/01/2027",
+    "21/12: VSC đóng cửa 11.400 đ (−6,56%), thấp nhất hơn 9 tháng, có lúc chạm giá sàn 11.350 đ",
+    "Khớp 11,9 triệu cp, gấp ~2,6 lần trung bình 20 phiên"
+   ]},
+  {"type": "timeline", "title": "Diễn biến", "headline": "Từ giấy phép chào bán đến phiên 21/12",
+   "items": [
+    ["23/10 → 16/12", "Giá giảm từ 15.100 về 12.350 đ (−18,2%) trước khi có giấy phép."],
+    ["16 – 17/12", "UBCKNN cấp giấy chứng nhận chào bán số 817 ngày 16/12, HoSE đăng ngày 17/12. Phiên 17/12 VSC đứng giá 12.350 đ."],
+    ["18/12", "Viconship thông báo ngày đăng ký cuối cùng 06/01/2027. Giá giảm 1,21% về 12.200 đ."],
+    ["21/12", "Phiên đầu tiên sau thông báo: VSC −6,56%, trong khi VN-Index −1,50%."]
+   ]},
+  {"type": "table", "title": "Thương vụ / Sự kiện", "headline": "Số cổ phiếu có thể tăng thêm 55%",
+   "rows": [
+    ["Nội dung", "Tỷ lệ", "Khối lượng"],
+    ["Bán cho cổ đông, giá 10.000 đ", "2:1", "187,19 triệu cp"],
+    ["Cổ tức 2025 bằng cổ phiếu", "20:1", "18,72 triệu cp"],
+    ["Vốn điều lệ nếu hoàn tất", "+55%", "3.744 → 5.803 tỷ"]
+   ],
+   "note": "Dự kiến thu 1.871,85 tỷ: 1.581,85 tỷ trả nợ gốc và lãi vay, 290 tỷ góp vốn đóng tàu container. Nộp tiền mua 13/01 – 22/02/2027, chuyển nhượng quyền 13/01 – 16/02/2027 (Thời báo Tài chính VN, Tin nhanh CK)."},
+  {"type": "table", "title": "Kết quả kinh doanh", "headline": "Quý III/2026: cổ đông công ty mẹ lỗ 9,4 tỷ",
+   "rows": [
+    ["Chỉ tiêu", "Năm 2026", "Cùng kỳ"],
+    ["Doanh thu thuần quý III", "935 tỷ", "844 tỷ (+10,7%)"],
+    ["LN cổ đông mẹ quý III", "−9,4 tỷ", "79,0 tỷ"],
+    ["LN cổ đông mẹ 9 tháng", "189,7 tỷ", "275,9 tỷ (−31,2%)"]
+   ],
+   "note": "BCTC hợp nhất quý III/2026, chưa kiểm toán (SSI); số cùng kỳ tính từ BCTC 2025. Chi phí tài chính quý III 291 tỷ, cùng kỳ 103 tỷ (Mekong ASEAN). Nợ vay cuối tháng 9: 8.465 tỷ, +57,5% so với đầu năm."},
+  {"type": "table", "title": "Định giá", "headline": "P/E ~16,8 lần, P/B ~0,77 lần",
+   "rows": [
+    ["Chỉ số", "Giá 11.400 đ", "Giá 15.100 đ (23/10)"],
+    ["P/E", "16,75 lần", "22,19 lần"],
+    ["P/B", "0,77 lần", "1,02 lần"],
+    ["ROE 12 tháng", "4,7%", "quý III/2026"]
+   ],
+   "note": "EPS 12 tháng 681 đ, BVPS 14.872 đ quý III/2026 theo SSI, giá đóng cửa 21/12. Chưa tính số cổ phiếu phát hành thêm: EPS và BVPS sẽ thay đổi sau đợt này. Không phải định giá hay giá mục tiêu."},
+  {"type": "cover", "kicker": "MarketPulse theo dõi tiếp", "headline": "3 điều cần chú ý",
+   "bullets": [
+    "Ngày đăng ký cuối cùng 06/01/2027: giá tham chiếu sẽ được điều chỉnh ở ngày giao dịch không hưởng quyền",
+    "Tỷ lệ cổ đông thực mua đến 22/02/2027 và số tiền thu về so với mức dự kiến 1.872 tỷ đồng",
+    "Nợ vay, chi phí lãi vay và kết quả kinh doanh quý IV/2026"
+   ]}
+ ]
+}
