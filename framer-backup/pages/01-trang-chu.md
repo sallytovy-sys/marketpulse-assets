@@ -1,0 +1,66 @@
+# PAGE Trang chủ | path / | id augiA20Il | layout template Main (Nav Bar + Footer dùng chung)
+title: (chưa đặt) | desc: (chưa đặt)
+Breakpoints: Desktop 1200 (WQLkyLRf1) · Tablet 810 (XOpZf9jEo) · Phone 390 (FKeUsnHKg)
+
+- Section/Hero
+  - Chip "Home": Dành cho người mới bắt đầu
+  - [h1] Chứng khoán từ con số 0, / dễ hiểu như / bạn bè
+  - [p] Học từng bước, hiểu rủi ro, rồi mới quyết định mở tài khoản và bỏ tiền vào thị trường.
+  - Button -> /lo-trinh : "Xem lộ trình học"
+  - Button -> /ho-tro-mo-tai-khoan : "Hỗ trợ mở tài khoản 1-1"
+  - Button -> /mo-tai-khoan : "Hướng dẫn mở tài khoản SSI" (màu rgb(108, 92, 231))
+  - [p] Nội dung giáo dục, không phải lời khuyên đầu tư hay cam kết lợi nhuận.
+  - Ảnh: virtual image (FhToT6lNExlZRqvEEaagniJUFjk.png), nền Glow (PGTlYOl4LyEQRmyh9gRydIQ5NE.png)
+- Metrics Section (component)
+- The Process Section
+  - Chip "Octagon": Lộ trình
+  - [h2] Bắt đầu theo / đúng thứ tự
+  - [p] Đi từ hiểu chứng khoán, biết rủi ro, đến mở tài khoản và đặt lệnh đầu tiên. Sau đó là quản lý danh mục và học dài hạn.
+  - Process Card: "1. Hiểu chứng khoán" – Cổ phiếu, VN-Index và ai mua bán với ai.
+  - Process Card: "2. Biết rủi ro" – Khi nào có thể lỗ và số tiền nào không nên đưa vào.
+  - Process Card: "3. Mở tài khoản" – Đăng ký trên website SSI rồi xác thực bằng VNeID trong khoảng 5 phút.
+  - Process Card: "4. Đặt lệnh đầu tiên" – Làm quen bảng giá và mua thử với số tiền nhỏ.
+  - (4 SVG đường nối: Mw5vmzGFGf03nc4WOm7t9IthCA.svg, dXZgmyaabpL0YxtKsiqdhMhjI.svg, pbxJTs6cGxdXG2nR5ZP71bTPNuY.svg, kTcXYPlSS6sWvJOvbtYgMPkoxdk.svg; nền App n6MMZuE2O9tJJQ07Ef5kVX4GiU.svg)
+- Section/Pricing (Mở tài khoản)
+  - Chip "Page": Mở tài khoản
+  - [h2] Mở tài khoản SSI / trong 5 phút
+  - [p] Chuẩn bị 30 giây, rồi làm theo 3 bước. Mở tài khoản chưa phải là đầu tư, bạn chưa cần nạp tiền ngay.
+  - SSI Logo (i0luNnuTL9IwJAIrjmlvnK5c.png) + [p] Mở tài khoản tại Công ty Cổ phần Chứng khoán SSI
+  - Pricing Container (component, 2 thẻ trắng/đen bằng nhau)
+- Section/About
+  - Chip "Building": Về kênh
+  - [h2] Vì sao chọn / kênh này
+  - [p] Dễ hiểu, nói rõ rủi ro và đồng hành cùng người mới.
+  - Testimonial Card "Ví dụ số thật": Không thuật ngữ khó – Dễ hiểu – Giải thích bằng ví dụ số tiền thật, không dùng thuật ngữ mà không giải nghĩa.
+  - Testimonial Card "Trung thực": Rủi ro đi cùng cơ hội – Nói rõ rủi ro – Không phím hàng, không hô hào làm giàu nhanh, không cam kết lợi nhuận.
+  - Testimonial Card "Đồng hành": Mã giới thiệu 8D0824 – Đồng hành cùng bạn – Mở tài khoản xong, bạn nhận lộ trình tự học qua email và tự học mỗi ngày cùng Facebook, Instagram MarketPulse.Vn.
+  - [h5] 5 trụ cột nội dung / [p] Từ kiến thức nền tảng đến công cụ thực hành, học theo thứ tự.
+  - [h1] 35% / [p] nội dung dành cho người mới bắt đầu
+  - Ảnh: h58DNWVcRmrzQEkPdESI6tPR4.jpg, w8dFDSKqiCescvlriryy5O1ep0.jpg, sK4J40XaaStZTdhGfxIhLQuz3X4.jpg, 1IvRLngNdnfyqsTWGYRHPlptgKs.jpg
+- Section/Comparison (Kho kiến thức)
+  - Chip "Page": Kho kiến thức
+  - [h2] Kho kiến thức cho người mới
+  - [p] Mỗi bài thuộc một trụ cột trong lộ trình học. Đọc theo thứ tự hoặc quay lại tra cứu khi cần.
+  - 2 Blog Card (CMS, bài nổi bật)
+- Section/Features (Nỗi lo thường gặp)
+  - Chip "Position": Nỗi lo thường gặp
+  - [h2] Đừng để nỗi lo / cản bước bạn.
+  - [p] Ba băn khoăn phổ biến nhất của người mới, và cách kênh giúp bạn giải quyết từng điều.
+  - Overview Card "Sợ mất tiền": Hiểu rủi ro trước, bắt đầu bằng số tiền nhỏ bạn chấp nhận được.
+  - Overview Card "Không biết bắt đầu từ đâu": Lộ trình 5 trụ cột đi từ con số 0, từng bước một.
+  - Overview Card "Ngại bị dắt mũi": Kênh nói rõ rủi ro, không phím hàng, không hứa hẹn lợi nhuận.
+- Sections/FAQ (component FAQs, còn 15 câu sau khi xóa 5 câu)
+- Sections/CTA 1
+  - [h3] Cần người hướng dẫn / trực tiếp?
+  - [p] Để lại họ tên theo CCCD, số điện thoại Zalo và email. Mình sẽ liên hệ và hướng dẫn bạn mở tài khoản từng bước, 1-1.
+  - Button -> /ho-tro-mo-tai-khoan : "Đăng ký hỗ trợ 1-1"
+- Sections/CTA 2 (Theo dõi)
+  - [h3] Theo dõi mỗi ngày để / tự học!
+  - [p] Kiến thức nằm trên website. Hằng ngày, hãy theo dõi Facebook và Instagram MarketPulse.Vn để tự học đều đặn và không bỏ lỡ nội dung mới.
+  - Button -> https://www.facebook.com/MarketPulse.Vn : "Theo dõi Facebook"
+  - Button -> https://www.instagram.com/marketpulse.vn : "Theo dõi Instagram"
+  - Nút logo Facebook (SVG) và Instagram (SVG)
+- Sections/CTA 3
+  - [h3] Sẵn sàng bắt đầu / hành trình?
+  - [p] Mở tài khoản SSI với mã giới thiệu 8D0824 để nhận lộ trình tự học chứng khoán qua email. Theo dõi Facebook và Instagram MarketPulse.Vn mỗi ngày để tự học.
+  - Button -> /mo-tai-khoan : "Xem hướng dẫn mở tài khoản"
