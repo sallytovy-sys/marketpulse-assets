@@ -1,0 +1,6 @@
+[build]
+  publish = "."
+[[redirects]]
+  from = "/kho-kien-thuc/:slug"
+  to = "/kho-kien-thuc/:slug.html"
+  status = 200
