@@ -1,6 +1,13 @@
-[build]
-  publish = "."
 [[redirects]]
-  from = "/kho-kien-thuc/:slug"
-  to = "/kho-kien-thuc/:slug.html"
-  status = 200
+  from = "/case-studies"
+  to = "/kho-kien-thuc/"
+  status = 301
+[[redirects]]
+  from = "/case-studies/*"
+  to = "/kho-kien-thuc/:splat"
+  status = 301
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
