@@ -1,0 +1,59 @@
+{
+ "date": "22/12/2026",
+ "tag": "2212",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index nhích 0,93 điểm, ngắt chuỗi năm phiên giảm",
+   "body": "VN-Index đóng cửa 1.619,59 điểm (+0,06%) sau khi có lúc lùi về 1.593,94 điểm; VN30 tăng 3,04 điểm (+0,18%). Khối lượng khớp khoảng 462 triệu cổ phiếu, giảm 9,1%. FPT tăng 1,59%, VPB tăng 0,79%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 22/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "+750 đ", "val": 1.59, "label": "+1,59%"},
+    {"sym": "VPB", "sub": "+150 đ", "val": 0.79, "label": "+0,79%"},
+    {"sym": "VN-Index", "sub": "+0,93 điểm", "val": 0.06, "label": "+0,06%"},
+    {"sym": "HPG", "sub": "−100 đ", "val": 0.52, "label": "−0,52%"},
+    {"sym": "VJC", "sub": "−2.100 đ", "val": 1.53, "label": "−1,53%"}
+   ]
+  },
+  {
+   "headline": "PNJ hồi 3,01% sau phiên giảm sàn, nhóm chứng khoán tăng tốt",
+   "body": "PNJ tăng 3,01% lên 13.700 đồng, có lúc chạm giá trần 14.200 đồng. VIX tăng 1,74% và dẫn đầu HOSE về giá trị khớp với khoảng 385 tỷ đồng; SSI tăng 1,68%. 11/24 mã thanh khoản lớn tăng giá.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 22/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "PNJ", "sub": "+400 đ", "val": 3.01, "label": "+3,01%"},
+    {"sym": "VIX", "sub": "+200 đ", "val": 1.74, "label": "+1,74%"},
+    {"sym": "SSI", "sub": "+300 đ", "val": 1.68, "label": "+1,68%"},
+    {"sym": "FPT", "sub": "+750 đ", "val": 1.59, "label": "+1,59%"},
+    {"sym": "MWG", "sub": "+700 đ", "val": 1.04, "label": "+1,04%"}
+   ]
+  },
+  {
+   "headline": "BSR giảm 3,99%, chỉ 6 trong 24 mã lớn giảm giá",
+   "body": "BSR giảm 3,99% về 20.450 đồng, VJC giảm 1,53% về 135.400 đồng. CTG và HPG cùng giảm 0,52%, TCB giảm 0,26%. Có 7 mã đứng giá, trong đó có VIC và VHM.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 22/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "BSR", "sub": "−850 đ", "val": 3.99, "label": "−3,99%"},
+    {"sym": "VJC", "sub": "−2.100 đ", "val": 1.53, "label": "−1,53%"},
+    {"sym": "CTG", "sub": "−150 đ", "val": 0.52, "label": "−0,52%"},
+    {"sym": "HPG", "sub": "−100 đ", "val": 0.52, "label": "−0,52%"},
+    {"sym": "TCB", "sub": "−50 đ", "val": 0.26, "label": "−0,26%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 232 tỷ đồng, FPT dẫn đầu",
+   "body": "FPT được mua ròng 91,3 tỷ đồng, VPB 80,9 tỷ đồng, SSI 53,2 tỷ đồng. Chiều bán, VIC bị bán ròng 50,5 tỷ đồng, VCI 18,5 tỷ đồng. Số liệu tính trên 20 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 22/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "Mua ròng", "val": 91.3, "label": "+91,3"},
+    {"sym": "VPB", "sub": "Mua ròng", "val": 80.9, "label": "+80,9"},
+    {"sym": "SSI", "sub": "Mua ròng", "val": 53.2, "label": "+53,2"},
+    {"sym": "VIC", "sub": "Bán ròng", "val": 50.5, "label": "−50,5"},
+    {"sym": "VCI", "sub": "Bán ròng", "val": 18.5, "label": "−18,5"}
+   ]
+  }
+ ]
+}
