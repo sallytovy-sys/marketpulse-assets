@@ -3,7 +3,7 @@ REF='https://iboard.ssi.com.vn/open-account?mgm=8D0824'
 FB='https://www.facebook.com/MarketPulse.Vn'; IG='https://www.instagram.com/marketpulse.vn'
 E=html.escape
 CSS='''
-:root{--ink:#14161f;--mut:#5b6070;--bg:#fbfaf7;--card:#fff;--line:#e8e6df;--acc:#6d3df5;--acc2:#8554ff;--accbg:#f0ebff;--ok:#0f9d6b;--warn:#fff4e5}
+:root{--ink:#16112e;--mut:#5b6070;--bg:#fbfaf7;--card:#fff;--line:#e8e6df;--acc:#6b4ef5;--acc2:#7b5cff;--accbg:#efeaff;--ok:#0f9d6b;--warn:#fff4e5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;-webkit-text-size-adjust:100%;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;font-feature-settings:'cv11','ss01'}
 a{color:inherit}img,svg{max-width:100%}
@@ -11,12 +11,12 @@ a{color:inherit}img,svg{max-width:100%}
 header.top{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:70px;position:relative}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;font-size:17px;letter-spacing:-.3px}
-.mark{width:34px;height:34px;border-radius:10px;background:var(--ink);display:grid;place-items:center}
+.logo{display:block;height:40px;width:auto}
 .menu{display:flex;gap:6px;align-items:center}.menu a{padding:9px 14px;border-radius:999px;text-decoration:none;font-size:15px;color:var(--mut);font-weight:500}.menu a:hover{background:#efede6;color:var(--ink)}.menu a.on{color:var(--ink);background:#efede6}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;background:var(--ink);color:#fff!important;text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,22,31,.18)}
 .btn.p{background:var(--acc)}.btn.l{background:#fff;color:var(--ink)!important;border:1px solid var(--line)}.btn.sm{padding:10px 18px;font-size:14px}
-.menu .btn{margin-left:8px;color:#fff!important}.menu .btn:hover{background:var(--ink)}
+.menu .btn{margin-left:8px;color:#fff!important}.menu .btn.l{color:var(--ink)!important;margin-left:10px}.menu .btn:hover{background:var(--ink)}.menu .btn.l:hover{background:#fff}
 .burger{display:none;background:var(--ink);border:0;border-radius:12px;width:46px;height:46px;cursor:pointer;padding:0;flex-direction:column;align-items:center;justify-content:center;gap:5px}
 .burger i{display:block;width:21px;height:2.5px;background:#fff;border-radius:2px;transition:.2s}
 .burger.x i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.burger.x i:nth-child(2){opacity:0}.burger.x i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
@@ -27,11 +27,11 @@ h1{font-size:clamp(36px,6.4vw,68px);letter-spacing:-.045em}h2{font-size:clamp(28
 p{margin:0 0 14px;color:var(--mut);text-align:justify;text-wrap:pretty}
 .lead{font-size:18px;max-width:640px;text-align:left}
 section{padding:80px 0}.sm{padding:48px 0}
-.hero{padding:76px 0 56px;background:radial-gradient(900px 400px at 85% -10%,#e7defe 0,transparent 70%)}
+.hero{padding:76px 0 56px;background:radial-gradient(900px 400px at 85% -10%,#e4dcff 0,transparent 70%)}
 .hero-g{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .note{font-size:13px;color:#8a8f9e;text-align:left}
-.board{background:#14161f;border-radius:26px;padding:24px;color:#fff;box-shadow:0 30px 60px -20px rgba(20,22,31,.45)}
+.board{background:#0e0b1a;border-radius:26px;padding:24px;color:#fff;box-shadow:0 30px 60px -20px rgba(20,22,31,.45)}
 .board .r{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:#9aa0b4}.board b{font-size:34px;letter-spacing:-.04em;color:#fff;display:block;margin:4px 0 8px}
 .board .up{color:#37d6a0;font-size:14px;font-weight:600}.board .dn{color:#ff7a8a;font-weight:600}
 .tick{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #272b3a;font-size:14px}.tick span:first-child{color:#cfd3e2}
@@ -80,12 +80,12 @@ input,textarea{font:inherit;padding:14px 16px;border:1px solid var(--line);borde
 .pbar{position:fixed;top:0;left:0;height:3px;background:var(--acc);width:0;z-index:99}
 .follow{text-align:center;background:linear-gradient(180deg,transparent,#efe9ff)}.follow p{text-align:center;max-width:620px;margin:0 auto 14px}.follow .btns{justify-content:center;align-items:center}
 .soc{width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
-footer{background:#14161f;color:#c8ccdb;padding:54px 0 30px}footer a{text-decoration:none}footer p{color:#9aa0b4;text-align:left;font-size:14px}
+footer{background:#0e0b1a;color:#c8ccdb;padding:54px 0 30px}footer a{text-decoration:none}footer p{color:#9aa0b4;text-align:left;font-size:14px}
 .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.fg h5{color:#fff;margin:0 0 12px;font-size:14px}.fg a{display:block;padding:4px 0;font-size:14px;color:#c8ccdb}.fg a:hover{color:#fff}
 .legal{border-top:1px solid #272b3a;margin-top:30px;padding-top:20px;font-size:13px;color:#8a8fa3}
 @media(max-width:860px){.hero-g,.price,.fg{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.phone img{width:min(78%,320px)}.stats{grid-template-columns:1fr}.pil{grid-template-columns:1fr;gap:8px}
 .burger{display:flex}.menu{display:none;position:absolute;top:70px;left:-22px;right:-22px;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 22px 18px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(0,0,0,.08)}.menu.open{display:flex}
-.menu a{padding:15px 4px;border-radius:0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink)}.menu .btn{margin:14px 0 0;justify-content:center;border-bottom:0}
+.menu a{padding:15px 4px;border-radius:0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink)}.menu .btn{margin:14px 0 0;justify-content:center;border-bottom:0;font-size:16px}.menu .btn.l{margin-left:0;margin-top:10px}
 section{padding:54px 0}.hero{padding:44px 0 30px}.stp{grid-template-columns:1fr}.cta{padding:42px 20px;border-radius:26px}.pc{padding:26px}.big{font-size:44px}}
 '''
 JS='''var b=document.querySelector('.burger'),m=document.querySelector('.menu');b.onclick=function(){m.classList.toggle('open');b.classList.toggle('x')};
@@ -95,11 +95,11 @@ IGI='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E1306C
 NAV=[('/','Trang chủ'),('/lo-trinh','Lộ trình'),('/mo-tai-khoan','Mở tài khoản'),('/kho-kien-thuc/','Kho kiến thức'),('/ve-chung-toi','Về chúng tôi')]
 def layout(title,desc,body,on='',extra=''):
     m=''.join(f'<a href="{h}"{" class=on" if h==on else ""}>{t}</a>' for h,t in NAV)
-    return f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta name="theme-color" content="#14161f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&subset=vietnamese&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{extra}
-<header class="top"><div class="w bar"><a class="brand" href="/"><span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-9"/><path d="M15 6h6v6"/></svg></span>Chứng Khoán Từ Số 0</a><nav class="menu" id="menu">{m}<a class="btn sm" href="{REF}">Mở tài khoản SSI</a></nav><button class="burger" aria-label="Mở menu"><i></i><i></i><i></i></button></div></header>
+    return f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta name="theme-color" content="#16112e"><link rel="icon" type="image/svg+xml" href="/img/icon.svg"><link rel="apple-touch-icon" href="/img/og.jpg"><meta property="og:image" content="/img/og.jpg"><meta property="og:type" content="website"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&subset=vietnamese&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{extra}
+<header class="top"><div class="w bar"><a class="brand" href="/" aria-label="MarketPulse.vn – Chứng Khoán Từ Số 0"><img class="logo" src="/img/logo-light.svg" width="156" height="40" alt="MarketPulse.vn"></a><nav class="menu" id="menu">{m}<a class="btn l sm" href="/lo-trinh">Xem lộ trình</a><a class="btn sm" href="/mo-tai-khoan">Mở tài khoản</a></nav><button class="burger" aria-label="Mở menu"><i></i><i></i><i></i></button></div></header>
 <main>{body}
 <section class="follow"><div class="w"><h3>Theo dõi mỗi ngày để tự học!</h3><p>Kiến thức nằm trên website. Hằng ngày, hãy theo dõi Facebook và Instagram MarketPulse.Vn để tự học đều đặn và không bỏ lỡ nội dung mới.</p><div class="btns"><a class="btn" href="{FB}" target="_blank" rel="noopener">Theo dõi Facebook</a><a class="btn p" href="{IG}" target="_blank" rel="noopener">Theo dõi Instagram</a><a class="soc" href="{FB}" target="_blank" rel="noopener" aria-label="Facebook">{FBI}</a><a class="soc" href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{IGI}</a></div></div></section></main>
-<footer><div class="w"><div class="fg"><div><a class="brand" href="/" style="color:#fff"><span class="mark" style="background:#2a2e3f"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-9"/><path d="M15 6h6v6"/></svg></span>Chứng Khoán Từ Số 0</a><p style="margin-top:14px">Học chứng khoán từ con số 0, dễ hiểu như bạn bè. Nội dung giáo dục, không phải lời khuyên đầu tư.</p></div><div><h5>Khám phá</h5><a href="/lo-trinh">Lộ trình</a><a href="/kho-kien-thuc/">Kho kiến thức</a><a href="/mo-tai-khoan">Mở tài khoản</a><a href="/ho-tro-mo-tai-khoan">Hỗ trợ 1-1</a><a href="/ve-chung-toi">Về chúng tôi</a></div><div><h5>Thông tin</h5><a href="/cau-hoi-thuong-gap">Câu hỏi thường gặp</a><a href="/privacy-policy">Chính sách bảo mật</a><a href="/terms-conditions">Điều khoản</a><a href="/contact">Liên hệ</a><a href="{FB}" target="_blank" rel="noopener">Facebook</a><a href="{IG}" target="_blank" rel="noopener">Instagram</a></div></div><div class="legal">© 2026 MarketPulse.vn · Chứng Khoán Từ Số 0. Nội dung mang tính giáo dục, không phải lời khuyên đầu tư hay cam kết lợi nhuận.</div></div></footer><script>{JS}</script></body></html>'''
+<footer><div class="w"><div class="fg"><div><a class="brand" href="/" aria-label="MarketPulse.vn"><img class="logo" src="/img/logo-dark.svg" width="156" height="40" alt="MarketPulse.vn" style="height:44px"></a><strong style="display:block;color:#fff;margin-top:10px;font-weight:600">Chứng Khoán Từ Số 0</strong><p style="margin-top:14px">Học chứng khoán từ con số 0, dễ hiểu như bạn bè. Nội dung giáo dục, không phải lời khuyên đầu tư.</p></div><div><h5>Khám phá</h5><a href="/lo-trinh">Lộ trình</a><a href="/kho-kien-thuc/">Kho kiến thức</a><a href="/mo-tai-khoan">Mở tài khoản</a><a href="/ho-tro-mo-tai-khoan">Hỗ trợ 1-1</a><a href="/ve-chung-toi">Về chúng tôi</a></div><div><h5>Thông tin</h5><a href="/cau-hoi-thuong-gap">Câu hỏi thường gặp</a><a href="/privacy-policy">Chính sách bảo mật</a><a href="/terms-conditions">Điều khoản</a><a href="/contact">Liên hệ</a><a href="{FB}" target="_blank" rel="noopener">Facebook</a><a href="{IG}" target="_blank" rel="noopener">Instagram</a></div></div><div class="legal">© 2026 MarketPulse.vn · Chứng Khoán Từ Số 0. Nội dung mang tính giáo dục, không phải lời khuyên đầu tư hay cam kết lợi nhuận.</div></div></footer><script>{JS}</script></body></html>'''
 def write(out,path,s):
     fp=os.path.join(out,path.strip('/'),'index.html') if not path.endswith('.html') else os.path.join(out,path.strip('/'))
     os.makedirs(os.path.dirname(fp),exist_ok=True); open(fp,'w',encoding='utf-8').write(s)
