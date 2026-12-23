@@ -1,0 +1,59 @@
+{
+ "date": "23/12/2026",
+ "tag": "2312",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index mất 14 điểm, đóng cửa thấp nhất 3 tháng",
+   "body": "VN-Index giảm 14,00 điểm (−0,86%) về 1.605,59 điểm, có lúc xuống 1.598,58 điểm; VN30 giảm 11,79 điểm (−0,69%). Khối lượng khớp khoảng 342 triệu cổ phiếu, giảm 26,0%. VHM giảm 3,18%, VIC giảm 1,36%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 23/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "MBB", "sub": "+100 đ", "val": 0.57, "label": "+0,57%"},
+    {"sym": "VN-Index", "sub": "−14,00 điểm", "val": 0.86, "label": "−0,86%"},
+    {"sym": "VCB", "sub": "−400 đ", "val": 0.88, "label": "−0,88%"},
+    {"sym": "VIC", "sub": "−3.300 đ", "val": 1.36, "label": "−1,36%"},
+    {"sym": "VHM", "sub": "−1.700 đ", "val": 3.18, "label": "−3,18%"}
+   ]
+  },
+  {
+   "headline": "Chỉ 5 trong 24 mã lớn tăng giá, DXG dẫn đầu",
+   "body": "DXG tăng 1,90%, VNM tăng 1,11%, VJC tăng 0,89%. Hai ngân hàng MBB và SHB tăng nhẹ 0,57% và 0,48%. MSN đứng giá ở 63.100 đồng, 18 mã còn lại giảm.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 23/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "DXG", "sub": "+180 đ", "val": 1.90, "label": "+1,90%"},
+    {"sym": "VNM", "sub": "+600 đ", "val": 1.11, "label": "+1,11%"},
+    {"sym": "VJC", "sub": "+1.200 đ", "val": 0.89, "label": "+0,89%"},
+    {"sym": "MBB", "sub": "+100 đ", "val": 0.57, "label": "+0,57%"},
+    {"sym": "SHB", "sub": "+50 đ", "val": 0.48, "label": "+0,48%"}
+   ]
+  },
+  {
+   "headline": "PNJ giảm sàn 6,93%, 18 trong 24 mã lớn giảm giá",
+   "body": "PNJ giảm sàn về 12.750 đồng, BSR giảm 3,42% về 19.750 đồng. GEX giảm 3,33%, VHM giảm 3,18%. Nhóm chứng khoán đi xuống: SSI giảm 2,20%, VIX giảm 2,14%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 23/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "PNJ", "sub": "−950 đ", "val": 6.93, "label": "−6,93%"},
+    {"sym": "BSR", "sub": "−700 đ", "val": 3.42, "label": "−3,42%"},
+    {"sym": "GEX", "sub": "−600 đ", "val": 3.33, "label": "−3,33%"},
+    {"sym": "VHM", "sub": "−1.700 đ", "val": 3.18, "label": "−3,18%"},
+    {"sym": "SSI", "sub": "−400 đ", "val": 2.20, "label": "−2,20%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 202 tỷ đồng, HDB dẫn đầu",
+   "body": "HDB bị bán ròng 158,4 tỷ đồng, VCB 38,2 tỷ đồng, BSR 33,8 tỷ đồng. Chiều mua, MBB được mua ròng 41,4 tỷ đồng, SHB 37,4 tỷ đồng. Số liệu tính trên 20 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 23/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "MBB", "sub": "Mua ròng", "val": 41.4, "label": "+41,4"},
+    {"sym": "SHB", "sub": "Mua ròng", "val": 37.4, "label": "+37,4"},
+    {"sym": "HDB", "sub": "Bán ròng", "val": 158.4, "label": "−158,4"},
+    {"sym": "VCB", "sub": "Bán ròng", "val": 38.2, "label": "−38,2"},
+    {"sym": "BSR", "sub": "Bán ròng", "val": 33.8, "label": "−33,8"}
+   ]
+  }
+ ]
+}
