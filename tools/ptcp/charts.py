@@ -15,35 +15,36 @@ fig,ax=plt.subplots(figsize=(9.6,6.4),dpi=100)
 for i in range(n):
     col=UP if (C[i]>O[i] or (C[i]==O[i] and (i==0 or C[i]>=C[i-1]))) else DN
     ax.vlines(i,L[i],H[i],color=col,lw=1.4); ax.bar(i,max(abs(C[i]-O[i]),160),bottom=min(O[i],C[i]),width=0.62,color=col)
-i09=D.index('09/12'); i02=D.index('02/11'); i26=D.index('26/11')
-ax.axhspan(15000,16000,xmin=0.5,color=ORG,alpha=0.18)
-ax.text(i02-1,20300,'Vùng cản đầu tháng 11:\n15.000–16.000',color=ORG,fontsize=15,fontweight='bold')
-ax.axhspan(10700,12950,xmin=0.72,color=BLUE,alpha=0.14)
-ax.text(i02-25,11500,'Vùng đáy 26/11–10/12:\n10.700–12.950',color=BLUE,fontsize=15,fontweight='bold')
-ax.annotate('Giá hiện tại\n14.800',xy=(n-1,15500),xytext=(n-11,25500),fontsize=15,color=INK,fontweight='bold',arrowprops=dict(arrowstyle='->',color=INK))
-ax.annotate('Đáy 3 tháng (đóng cửa): 11.050 (09/12)',xy=(i09,10600),xytext=(i09-38,8200),fontsize=14,color=DN,fontweight='bold',arrowprops=dict(arrowstyle='->',color=DN))
-ax.set_ylim(7000,39500); style(ax); ax.yaxis.set_major_formatter(fmt)
+i23=D.index('23/10'); i27=D.index('27/11'); i21=D.index('21/12')
+ax.axhspan(11600,12700,xmin=(i27+0.5)/(n+0.5),xmax=(n-5)/(n+0.5),color=ORG,alpha=0.18)
+ax.annotate('Nền giá 27/11–18/12: 11.600–12.700\n(thủng xuống ngày 21/12)',xy=(i27+2,11600),xytext=(8,10900),color=ORG,fontsize=15,fontweight='bold',arrowprops=dict(arrowstyle='->',color=ORG))
+ax.axhline(10000,color=BLUE,lw=1.6,ls='--')
+ax.text(1,9650,'Giá chào bán quyền mua: 10.000',color=BLUE,fontsize=15,fontweight='bold',va='top')
+ax.annotate('Đóng cửa 24/12\n10.300',xy=(n-1,10250),xytext=(n-13,9050),fontsize=15,color=DN,fontweight='bold',arrowprops=dict(arrowstyle='->',color=DN))
+ax.annotate('Đỉnh đóng cửa 3 tháng: 15.100 (23/10)',xy=(i23,15550),xytext=(i23+3,16050),fontsize=14,color=INK,fontweight='bold',arrowprops=dict(arrowstyle='->',color=INK))
+ax.set_xlim(-1,n+0.5); ax.set_ylim(8600,16700); style(ax); ax.yaxis.set_major_formatter(fmt)
 ax.set_xticks(range(0,n,10)); ax.set_xticklabels(D[::10])
 plt.tight_layout(); plt.savefig('c_pa.png',transparent=False,facecolor='white')
 # 2 volume
 fig,ax=plt.subplots(figsize=(9.6,5.6),dpi=100)
-cols=['#C9CED6']*n; i11=D.index('11/12')
-for k in range(i11,n): cols[k]=BLUE
+cols=['#C9CED6']*n; i21=D.index('21/12')
+for k in range(n-5,n): cols[k]=BLUE
 vm=[v/1e6 for v in V]
 ax.bar(range(n),vm,width=0.66,color=cols)
-ax.axhline(6.579,color=INK,lw=1.5,ls='--'); ax.text(n-0.5,29.5,'- - TB 20 phiên đến 10/12:\n6,58 triệu cp',fontsize=14,color=INK,ha='right')
-ax.text(n-0.5,74,'5 phiên từ 11/12 đến 17/12\nTB 15,25 triệu cp/phiên (~2,3 lần)\n17/12: 20,84 triệu cp, cao nhất từ 23/10',fontsize=15,color=BLUE,fontweight='bold',va='top',ha='right',bbox=dict(facecolor='white',edgecolor='none',pad=3))
-ax.annotate('02/10: 76,1 triệu',xy=(D.index('02/10')+0.6,74),xytext=(D.index('02/10')+2,76.5),fontsize=13,color=MUTED)
-style(ax); ax.set_ylabel('triệu cổ phiếu',color=MUTED,fontsize=14); ax.set_ylim(0,82)
+ax.hlines(4.658,0,D.index('17/12')+0.4,color=INK,lw=1.5,ls='--'); ax.text(D.index('17/12')-1,1.0,'TB 20 phiên đến 17/12: 4,66 triệu cp',fontsize=13,color=INK,ha='right',bbox=dict(facecolor='white',edgecolor='none',pad=2))
+ax.annotate('21/12: 11,94 triệu cp\n(~2,6 lần TB20)',xy=(i21,12.2),xytext=(i21-17,17.5),fontsize=14,color=BLUE,fontweight='bold',arrowprops=dict(arrowstyle='->',color=BLUE))
+ax.text(n-0.5,29.5,'5 phiên 18/12–24/12\nTB 7,13 triệu cp/phiên (~1,5 lần)',fontsize=15,color=BLUE,fontweight='bold',va='top',ha='right',bbox=dict(facecolor='white',edgecolor='none',pad=3))
+ax.annotate('23/10: 27,1 triệu',xy=(D.index('23/10'),27.1),xytext=(D.index('23/10')+1.2,27.6),fontsize=13,color=MUTED)
+style(ax); ax.set_ylabel('triệu cổ phiếu',color=MUTED,fontsize=14); ax.set_ylim(0,31)
 ax.set_xticks(range(0,n,10)); ax.set_xticklabels(D[::10])
 plt.tight_layout(); plt.savefig('c_vol.png',facecolor='white')
 # 3 financials quarterly NPAT co dong cong ty me
-q=['Q1/25','Q2/25','Q3/25','Q4/25','Q1/26','Q2/26','Q3/26']; p=[677.7,437.0,495.7,1218.1,1467.4,-738.9,-256.9]
+q=['Q1/25','Q2/25','Q3/25','Q4/25','Q1/26','Q2/26','Q3/26']; p=[80.6,116.2,79.0,65.1,13.4,185.8,-9.4]
 fig,ax=plt.subplots(figsize=(9.6,5.2),dpi=100)
 colors=['#C9CED6' if k<4 else (BLUE if p[k]>0 else DN) for k in range(7)]
 b=ax.bar(q,p,width=0.6,color=colors)
 for r,v in zip(b,p):
-    ax.text(r.get_x()+r.get_width()/2,v+(25 if v>0 else -25),f'{v:,.0f}'.replace(',','.').replace('-','−'),ha='center',va='bottom' if v>0 else 'top',fontsize=15,color=INK)
+    ax.text(r.get_x()+r.get_width()/2,v+(4 if v>0 else -4),f'{v:,.1f}'.replace('.',',').replace('-','−'),ha='center',va='bottom' if v>0 else 'top',fontsize=15,color=INK)
 ax.axhline(0,color='#9AA0A8',lw=1.2)
-style(ax); ax.set_ylabel('tỷ đồng',color=MUTED,fontsize=14); ax.set_ylim(-950,1700); ax.yaxis.set_major_formatter(fmt)
+style(ax); ax.set_ylabel('tỷ đồng',color=MUTED,fontsize=14); ax.set_ylim(-45,215); ax.yaxis.set_major_formatter(fmt)
 plt.tight_layout(); plt.savefig('c_fin.png',facecolor='white')

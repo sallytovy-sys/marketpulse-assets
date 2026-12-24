@@ -1,0 +1,29 @@
+{
+ "kind": "ptcp",
+ "symbol": "VSC",
+ "date": "24/12/2026",
+ "title": "VSC −16,6% SAU 5 PHIÊN: THỦNG NỀN 3 TUẦN, VỀ SÁT GIÁ CHÀO BÁN 10.000Đ",
+ "screen": {
+  "rule": "biến động ≥15% trong ≤5 phiên, thanh khoản TB20 ≥20 tỷ",
+  "close_17_12": 12350, "close_24_12": 10300, "pct": -16.60, "sessions": 5,
+  "avg_value_20d_ty": 57.6,
+  "excluded": {
+   "KLB": "+18,4%/1 tuần nhưng đã phân tích 30/11 (trong 4 tuần)",
+   "PNJ": "−17,6%/1 tuần nhưng đã phân tích 17/12 (trong 4 tuần)",
+   "TCX": "−14,9%, chưa đạt 15%",
+   "CII": "−14,8%, chưa đạt 15%",
+   "HHS": "−16,9% nhưng thanh khoản bình quân dưới 20 tỷ"
+  }
+ },
+ "price": {"low_close_3m": 10300, "low_date": "24/12", "peak_close": 15100, "peak_date": "23/10", "vs_peak_pct": -31.8,
+  "base_27_11_18_12": [11600, 12700], "offer_price": 10000, "daily_pct": {"21/12": -6.56, "23/12": -4.39, "24/12": -5.50}},
+ "volume": {"avg20_to_17_12": 4658155, "avg5": 7134440, "ratio5": 1.53, "v_21_12": 11939700, "ratio_21_12": 2.56, "value_21_12_ty": 139.5, "foreign_net_5_ty": 2.5},
+ "npat_parent_ty": {"Q1/25": 80.6, "Q2/25": 116.2, "Q3/25": 79.0, "Q4/25": 65.1, "Q1/26": 13.4, "Q2/26": 185.8, "Q3/26": -9.4},
+ "note_q3_25": "SSI không có dòng Q3/2025; = cả năm 341,0 − 6T 196,9 − Q4 65,1",
+ "9m": {"parent_2026": 189.7, "parent_2025": 275.9, "pct": -31.2, "npat_2026": 358.2, "npat_2025": 373.3},
+ "valuation": {"price": 10300, "eps_ttm": 680.6, "bvps": 14871.5, "pe": 15.1, "pb": 0.69, "roe_ttm": 0.047, "roa_ttm": 0.017, "debt_to_equity": 1.32, "period": "Q3/2026"},
+ "offering": {"stock_div": "5% (20:1), ~18,7 triệu cp", "rights": "2:1, 187,19 triệu cp, giá 10.000đ, ~1.871,85 tỷ", "record_date": "06/01/2027",
+  "rights_transfer": "13/01–16/02/2027", "subscribe_pay": "13/01–22/02/2027", "use": "1.581,85 tỷ trả nợ gốc/lãi; 290 tỷ góp vốn Hải An Green Shipping đóng tàu",
+  "shares": "374,4 → 580,3 triệu (+55%)",
+  "sources": ["HOSE CBTT 17/12 và 21/12/2026 (qua SSI)", "tinnhanhchungkhoan.vn 17/12/2026", "thoibaotaichinhvietnam.vn 18/12/2026", "doanhnhan.baophapluat.vn 21/12/2026"]}
+}
