@@ -1,0 +1,59 @@
+{
+ "date": "24/12/2026",
+ "tag": "2412",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index mất hơn 34 điểm, thủng mốc 1.600",
+   "body": "VN-Index giảm 34,48 điểm (−2,15%) về 1.571,11 điểm, đóng cửa ở mức thấp nhất phiên; VN30 giảm 38,89 điểm (−2,29%). Khối lượng khớp khoảng 559 triệu cổ phiếu, tăng 63,3%. FPT giảm 3,81%, VHM giảm 3,29%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 24/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VIC", "sub": "−4.200 đ", "val": 1.75, "label": "−1,75%"},
+    {"sym": "VCB", "sub": "−950 đ", "val": 2.11, "label": "−2,11%"},
+    {"sym": "VN-Index", "sub": "−34,48 điểm", "val": 2.15, "label": "−2,15%"},
+    {"sym": "VHM", "sub": "−1.700 đ", "val": 3.29, "label": "−3,29%"},
+    {"sym": "FPT", "sub": "−1.800 đ", "val": 3.81, "label": "−3,81%"}
+   ]
+  },
+  {
+   "headline": "Chỉ 2 trong 24 mã lớn tăng giá: VJC và HDB",
+   "body": "VJC tăng 2,12% lên 139.500 đồng, đóng cửa ở mức cao nhất phiên. HDB tăng 0,50%. BID, SHB và VNM giảm nhẹ hơn mặt bằng chung, 22 mã còn lại đều giảm.",
+   "chart_title": "5 cổ phiếu diễn biến tốt nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 24/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VJC", "sub": "+2.900 đ", "val": 2.12, "label": "+2,12%"},
+    {"sym": "HDB", "sub": "+100 đ", "val": 0.50, "label": "+0,50%"},
+    {"sym": "BID", "sub": "−100 đ", "val": 0.43, "label": "−0,43%"},
+    {"sym": "SHB", "sub": "−100 đ", "val": 0.96, "label": "−0,96%"},
+    {"sym": "VNM", "sub": "−600 đ", "val": 1.10, "label": "−1,10%"}
+   ]
+  },
+  {
+   "headline": "TCX giảm 6,59%, nhóm chứng khoán bị bán mạnh",
+   "body": "TCX giảm 6,59% về 23.400 đồng, sát giá sàn. BSR giảm 5,57%, VND giảm 5,47%, GEX giảm 5,17%. Nhóm chứng khoán đồng loạt đi xuống: VCI giảm 4,59%, SSI giảm 4,49%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 24/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "TCX", "sub": "−1.650 đ", "val": 6.59, "label": "−6,59%"},
+    {"sym": "BSR", "sub": "−1.100 đ", "val": 5.57, "label": "−5,57%"},
+    {"sym": "VND", "sub": "−700 đ", "val": 5.47, "label": "−5,47%"},
+    {"sym": "GEX", "sub": "−900 đ", "val": 5.17, "label": "−5,17%"},
+    {"sym": "MWG", "sub": "−3.300 đ", "val": 4.89, "label": "−4,89%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 124 tỷ đồng, HPG dẫn đầu",
+   "body": "HPG được mua ròng 60,1 tỷ đồng, FPT 43,7 tỷ đồng, MBB 32,7 tỷ đồng. Chiều bán, TCX bị bán ròng 57,4 tỷ đồng, SHB 29,2 tỷ đồng. Số liệu tính trên 20 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 24/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "HPG", "sub": "Mua ròng", "val": 60.1, "label": "+60,1"},
+    {"sym": "FPT", "sub": "Mua ròng", "val": 43.7, "label": "+43,7"},
+    {"sym": "TCX", "sub": "Bán ròng", "val": 57.4, "label": "−57,4"},
+    {"sym": "SHB", "sub": "Bán ròng", "val": 29.2, "label": "−29,2"},
+    {"sym": "VPB", "sub": "Bán ròng", "val": 26.2, "label": "−26,2"}
+   ]
+  }
+ ]
+}
