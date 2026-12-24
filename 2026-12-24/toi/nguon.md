@@ -1,0 +1,10 @@
+# Nguồn story Tin nóng 24/12/2026 – DXG (Bluemarq Group, tiền thân Tập đoàn Đất Xanh)
+- Lý do chọn: DXG giảm sàn phiên 24/12 (VN-Index −34,48 điểm), đúng ngày trước khi đợt đăng ký mua 20 triệu cp của nhà sáng lập Lương Trí Thìn bắt đầu (25/12). Giao dịch nội bộ ĐÃ ĐĂNG KÝ, chưa thực hiện. Story 23/12 từng cân nhắc tin này nhưng loại vì giá chỉ +1,9%; nay có diễn biến mới (giảm sàn). Không trùng câu chuyện chính 3 ngày gần nhất (VSC 21/12, HDX 22/12, BAB 23/12).
+- Đã cân nhắc và loại: VN-Index giảm 34 điểm (đã có trong bài phiên chiều 24/12); VCI – ông Tô Hải mua 31 triệu cp (chưa mở được bài gốc để xác minh); DIG sàn (Chủ tịch mua 5 triệu cp – tin cũ hơn).
+- CBTT HoSE (qua SSI company_news, 22/12 17:55): "DXG: Ông Lương Trí Thìn đăng ký mua 20 triệu cổ phiếu" – https://www.hsx.vn/vi/tin-tuc/dxg-thong-bao-giao-dich-co-phieu-cua-nguoi-noi-bo-luong-tri-thin/2523452 (chưa mở được PDF gốc; chi tiết lấy từ 2 báo dưới, khớp nhau).
+- VnExpress 23/12 06:05: https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html – nhà sáng lập kiêm TV HĐQT Bluemarq Group (thôi Chủ tịch từ giữa 2024); nắm hơn 197,2 triệu cp (15,53%) → ~217,2 triệu (17,11%); 25/12/2026–23/01/2027; mục đích tăng sở hữu.
+- Mekong ASEAN 22/12 20:56: https://mekongasean.vn/dxg-thung-menh-gia-ong-luong-tri-thin-dang-ky-mua-vao-so-luong-lon-63172.html – cùng số liệu; khớp lệnh và/hoặc thỏa thuận.
+- Market Times 24/12 15:36: https://markettimes.vn/chung-khoan-24-12-vn-index-boc-hoi-gan-35-diem-hang-loat-nhom-co-phieu-bi-ban-thao-136685.html – DXG −6,94% (sàn); VN-Index −34,48 điểm, 1.571,11.
+- Giá SSI 24/12: đóng 8.990 = giá sàn 8.990; KL khớp 7.637.200, thỏa thuận 1.030.000. Đóng cửa 23/12: 9.660. LƯU Ý: trường ref_price SSI ghi 9.640 (→ −6,74%) nhưng giá sàn 8.990 chỉ khớp với tham chiếu 9.660 (9.660 × 0,93 = 8.983,8 → 8.990) và Market Times ghi −6,94% → dùng (8.990 − 9.660)/9.660 = −6,94%.
+- Tự kiểm tra: 217,2/197,2 × 15,53% ≈ 17,10% (khớp 17,11%).
+- KHÔNG ghi ông Thìn là "Chủ tịch" (một số trang tổng hợp ghi sai). Không suy đoán nguyên nhân giảm sàn.
