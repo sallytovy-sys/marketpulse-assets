@@ -1,0 +1,59 @@
+{
+ "date": "25/12/2026",
+ "tag": "2512",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index hồi nhẹ sau 2 phiên giảm, FPT tăng 3,52%",
+   "body": "VN-Index tăng 2,03 điểm (+0,13%) lên 1.573,14 điểm sau khi có lúc xuống 1.556,44 điểm; VN30 tăng 6,58 điểm (+0,40%). Khối lượng khớp khoảng 504 triệu cổ phiếu, giảm 9,8%. FPT tăng 3,52%, CTG tăng 2,16%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 25/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "+1.600 đ", "val": 3.52, "label": "+3,52%"},
+    {"sym": "CTG", "sub": "+600 đ", "val": 2.16, "label": "+2,16%"},
+    {"sym": "VHM", "sub": "+500 đ", "val": 1.00, "label": "+1,00%"},
+    {"sym": "VN-Index", "sub": "+2,03 điểm", "val": 0.13, "label": "+0,13%"},
+    {"sym": "TCB", "sub": "−450 đ", "val": 2.40, "label": "−2,40%"}
+   ]
+  },
+  {
+   "headline": "FPT dẫn đầu, CTG đóng cửa ở mức cao nhất phiên",
+   "body": "FPT tăng 3,52% lên 47.100 đồng. CTG tăng 2,16% lên 28.400 đồng, đóng cửa ở mức cao nhất phiên. BSR, MWG và ACB tăng trên 1%. Trong 24 mã thanh khoản lớn, 12 mã tăng, 9 mã giảm, 3 mã đứng giá.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức tăng giá trong phiên 25/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "+1.600 đ", "val": 3.52, "label": "+3,52%"},
+    {"sym": "CTG", "sub": "+600 đ", "val": 2.16, "label": "+2,16%"},
+    {"sym": "BSR", "sub": "+250 đ", "val": 1.34, "label": "+1,34%"},
+    {"sym": "MWG", "sub": "+800 đ", "val": 1.25, "label": "+1,25%"},
+    {"sym": "ACB", "sub": "+200 đ", "val": 1.09, "label": "+1,09%"}
+   ]
+  },
+  {
+   "headline": "TCB giảm 2,40%, TCX giảm phiên thứ hai",
+   "body": "TCB giảm 2,40% về 18.300 đồng. TCX giảm thêm 2,35% về 22.850 đồng sau phiên giảm 6,59% hôm qua. VND giảm 1,65%, VPB giảm 1,64%, SHB giảm 0,97%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 25/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "TCB", "sub": "−450 đ", "val": 2.40, "label": "−2,40%"},
+    {"sym": "TCX", "sub": "−550 đ", "val": 2.35, "label": "−2,35%"},
+    {"sym": "VND", "sub": "−200 đ", "val": 1.65, "label": "−1,65%"},
+    {"sym": "VPB", "sub": "−300 đ", "val": 1.64, "label": "−1,64%"},
+    {"sym": "SHB", "sub": "−100 đ", "val": 0.97, "label": "−0,97%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại bán ròng khoảng 560 tỷ đồng, tập trung ở VIC",
+   "body": "VIC bị bán ròng 463,8 tỷ đồng, MBB 67,4 tỷ đồng, TCB 55,8 tỷ đồng. Chiều mua, FPT được mua ròng 91,9 tỷ đồng, CTG 68,3 tỷ đồng. Số liệu tính trên 20 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 25/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VIC", "sub": "Bán ròng", "val": 463.8, "label": "−463,8"},
+    {"sym": "MBB", "sub": "Bán ròng", "val": 67.4, "label": "−67,4"},
+    {"sym": "TCB", "sub": "Bán ròng", "val": 55.8, "label": "−55,8"},
+    {"sym": "FPT", "sub": "Mua ròng", "val": 91.9, "label": "+91,9"},
+    {"sym": "CTG", "sub": "Mua ròng", "val": 68.3, "label": "+68,3"}
+   ]
+  }
+ ]
+}
