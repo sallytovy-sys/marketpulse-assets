@@ -1,0 +1,26 @@
+📐 PRICE ACTION CUỐI TUẦN · Bài 9: Hỗ trợ thành kháng cự (đổi vai)
+
+Một vùng hỗ trợ bị thủng không biến mất. Khi giá hồi lên lại vùng đó, nó thường đổi vai, trở thành kháng cự chặn nhịp hồi.
+
+📌 Vì sao có đổi vai:
+• Hỗ trợ là nơi nhiều người từng mua; giá thủng vùng này thì họ chuyển sang lỗ
+• Giá hồi lên vùng cũ: nhiều người muốn bán để hòa vốn, tạo áp lực bán
+• Vì vậy hỗ trợ cũ hay chặn nhịp hồi, thường ngay ở cạnh dưới của vùng
+• Chiều ngược lại cũng vậy: kháng cự bị vượt có thể thành hỗ trợ
+
+🔎 Ví dụ thật VCB: các đáy từ 6/10 đến 28/10 tạo vùng hỗ trợ 55.500–56.100 đồng. Ngày 2/11 VCB giảm 4,8% về 53.600 đồng, khối lượng gấp 4,32 lần trung bình (TB) 20 phiên: hỗ trợ bị thủng. Ngày 5/11 giá hồi lên 55.400 đồng, sát cạnh dưới vùng cũ, rồi quay đầu đóng cửa 54.200. Ngày 18/11 VCB về 50.800 đồng. Đến 25/12 (43.950 đồng, −18,9% so với 5/11), chưa phiên nào đóng cửa trở lại vùng này.
+
+❌ Khi đổi vai không giữ được, HPG tháng 10: vùng hỗ trợ 20.650–20.950 đồng (các đáy 14/9–25/9) bị thủng ngày 28/9, HPG đóng cửa 20.200. Ngày 5/10 giá hồi lên đúng 20.800 rồi đóng cửa 20.500, và 9/10 về 20.100: vùng cũ chặn được lần đầu. Nhưng 12/10 HPG tăng 3,0% lên 20.700 đồng với khối lượng 1,75 lần TB, và 20/10 đóng cửa 21.100 đồng, trên vùng. Vùng đổi vai cũng có thể bị vượt lại.
+
+⚠️ 4 nguyên tắc:
+1. Vùng càng được chạm nhiều lần trước khi thủng thì càng đáng chú ý khi giá quay lại
+2. Cú thủng có khối lượng lớn đáng tin hơn (VCB 2/11: 4,32 lần TB)
+3. Chờ phản ứng tại vùng: nến từ chối như VCB 5/11, lên 55.400 rồi đóng cửa 54.200
+4. Điểm sai: giá đóng cửa trở lại trên vùng, như HPG 20/10
+
+👉 Vuốt để xem biểu đồ VCB và trường hợp HPG.
+💬 Bạn có đánh dấu lại những vùng hỗ trợ đã bị thủng trên biểu đồ không?
+🔔 Theo dõi @marketpulse.vn: cuối tuần 8h45, Thứ Bảy học Nến Nhật, Chủ nhật học Price Action.
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#priceaction #hotrokhangcu #VCB #phantichkythuat #chungkhoan #hocchungkhoan #marketpulse

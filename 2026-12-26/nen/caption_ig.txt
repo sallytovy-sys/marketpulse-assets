@@ -1,0 +1,29 @@
+🕯️ HỌC NẾN NHẬT CUỐI TUẦN · Bài 8: Sao mai (Morning Star)
+
+Sau một nhịp giảm, có lúc biểu đồ vẽ ra 3 cây nến kể trọn một câu chuyện: phe bán áp đảo, rồi chững lại, rồi phe mua giành lại thế chủ động. Đó là mô hình Sao mai.
+
+📌 Cách nhận diện 3 cây nến:
+• Nến 1: nến giảm thân dài, tiếp nối nhịp giảm đang diễn ra
+• Nến 2 (ngôi sao): thân nhỏ, nằm thấp hơn thân nến 1, màu xanh hay đỏ đều được
+• Nến 3: nến tăng thân dài, đóng cửa trên điểm giữa thân nến 1
+
+💡 Ý nghĩa: nến 2 cho thấy giá giảm tiếp nhưng không đi xa, hai phe giằng co; nến 3 lấy lại phần lớn thân nến 1, thế trận đổi chiều. Mô hình đáng tin hơn khi có nhịp giảm rõ trước đó và khối lượng nến 3 cao hơn trung bình. Điểm sai: giá đóng cửa xuống dưới đáy của ngôi sao.
+
+🔎 Ví dụ thật VHM: sau nhịp giảm 11,9% từ 59.000 đồng (2/12), ngày 7/12/2026 VHM giảm thân dài từ 54.700 xuống 52.900 đồng. Ngày 8/12 là ngôi sao: thân chỉ 300 đồng, đáy phiên 50.700. Ngày 9/12 cổ phiếu tăng 5,8% lên 55.000 đồng, vượt điểm giữa thân nến 1 (53.800), khối lượng gấp 1,96 lần trung bình 20 phiên. Ngày 15/12 VHM đóng cửa 58.000 đồng (+5,5% so với nến 3).
+
+❗ Nhưng tín hiệu không kéo dài mãi: ngày 24/12 VHM đóng cửa 50.000 đồng, dưới đáy ngôi sao 50.700, mô hình không còn đúng. Đó là lý do luôn cần biết điểm sai của mình nằm ở đâu.
+
+❌ Khi Sao mai thất bại, TCB 18–20/11: sau nhịp giảm 5,0%, ngày 20/11 TCB tăng 2,9% lên 21.200 đồng, đóng cửa trên cả giá mở cửa nến 1. Nhưng khối lượng nến 3 chỉ bằng 0,94 lần trung bình, phiên sau đã giảm 2,1%, và ngày 26/11 giá về 19.650 đồng, dưới đáy ngôi sao 20.600 (−7,3%).
+
+⚠️ 4 lỗi thường gặp:
+1. Thấy 3 nến đúng hình là tin ngay, không nhìn nhịp giảm trước đó
+2. Bỏ qua khối lượng của nến 3
+3. Không xác định điểm sai dưới đáy ngôi sao
+4. Nghĩ rằng mô hình đúng thì giá sẽ tăng mãi
+
+👉 Vuốt để xem biểu đồ VHM và ví dụ Sao mai thất bại.
+💬 Bạn đã từng gặp mô hình Sao mai trên cổ phiếu mình theo dõi chưa?
+🔔 Theo dõi @marketpulse.vn: cuối tuần 8h45, Thứ Bảy học Nến Nhật, Chủ nhật học Price Action.
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#nennhat #saomai #morningstar #VHM #phantichkythuat #chungkhoan #hocchungkhoan #marketpulse
