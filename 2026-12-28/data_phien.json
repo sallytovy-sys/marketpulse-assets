@@ -1,0 +1,59 @@
+{
+ "date": "28/12/2026",
+ "tag": "2812",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index đảo chiều, thấp nhất hơn 1 năm",
+   "body": "VN-Index giảm 16,20 điểm (−1,03%) về 1.556,94 điểm, mức đóng cửa thấp nhất hơn 1 năm, dù có lúc tăng lên 1.584 điểm. VN30 giảm 1,28%. Khối lượng khớp khoảng 589 triệu cổ phiếu, tăng 16,8%. VIC tăng 3,04% nhưng FPT giảm 4,88%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 28/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "FPT", "sub": "−2.300 đ", "val": 4.88, "label": "−4,88%"},
+    {"sym": "VHM", "sub": "−1.450 đ", "val": 2.87, "label": "−2,87%"},
+    {"sym": "VCB", "sub": "−1.100 đ", "val": 2.50, "label": "−2,50%"},
+    {"sym": "VN-Index", "sub": "−16,20 điểm", "val": 1.03, "label": "−1,03%"},
+    {"sym": "VIC", "sub": "+7.200 đ", "val": 3.04, "label": "+3,04%"}
+   ]
+  },
+  {
+   "headline": "4 trong 24 mã lớn tăng giá, HCM dẫn đầu",
+   "body": "HCM tăng 4,87% lên 22.600 đồng, ngược chiều nhóm chứng khoán. VIC tăng 3,04% lên 244.000 đồng, VIB tăng 1,93% và đóng cửa ở mức cao nhất phiên, VJC tăng 1,72%. 20 mã còn lại đều giảm.",
+   "chart_title": "5 cổ phiếu diễn biến tốt nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 28/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "HCM", "sub": "+1.050 đ", "val": 4.87, "label": "+4,87%"},
+    {"sym": "VIC", "sub": "+7.200 đ", "val": 3.04, "label": "+3,04%"},
+    {"sym": "VIB", "sub": "+250 đ", "val": 1.93, "label": "+1,93%"},
+    {"sym": "VJC", "sub": "+2.400 đ", "val": 1.72, "label": "+1,72%"},
+    {"sym": "MSN", "sub": "−100 đ", "val": 0.16, "label": "−0,16%"}
+   ]
+  },
+  {
+   "headline": "SHS và NVL giảm sàn, chứng khoán bị bán mạnh",
+   "body": "SHS giảm 6,96% về 10.700 đồng và NVL giảm 6,89% về 8.510 đồng, cả hai đóng cửa ở giá sàn. Nhóm chứng khoán đồng loạt đi xuống: VND giảm 5,46%, VCI giảm 5,41%, VIX giảm 5,02%, SSI giảm 4,44%.",
+   "chart_title": "5 cổ phiếu giảm mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức giảm giá trong phiên 28/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "SHS", "sub": "−800 đ", "val": 6.96, "label": "−6,96%"},
+    {"sym": "NVL", "sub": "−630 đ", "val": 6.89, "label": "−6,89%"},
+    {"sym": "VND", "sub": "−650 đ", "val": 5.46, "label": "−5,46%"},
+    {"sym": "VCI", "sub": "−850 đ", "val": 5.41, "label": "−5,41%"},
+    {"sym": "VIX", "sub": "−550 đ", "val": 5.02, "label": "−5,02%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 188 tỷ đồng, VIC dẫn đầu",
+   "body": "VIC được mua ròng 88,7 tỷ đồng, HPG 49,2 tỷ đồng, TCB 45,3 tỷ đồng. Chiều bán, SHB bị bán ròng 88,5 tỷ đồng, FPT 82,4 tỷ đồng. Số liệu tính trên 20 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 28/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VIC", "sub": "Mua ròng", "val": 88.7, "label": "+88,7"},
+    {"sym": "HPG", "sub": "Mua ròng", "val": 49.2, "label": "+49,2"},
+    {"sym": "TCB", "sub": "Mua ròng", "val": 45.3, "label": "+45,3"},
+    {"sym": "SHB", "sub": "Bán ròng", "val": 88.5, "label": "−88,5"},
+    {"sym": "FPT", "sub": "Bán ròng", "val": 82.4, "label": "−82,4"}
+   ]
+  }
+ ]
+}
