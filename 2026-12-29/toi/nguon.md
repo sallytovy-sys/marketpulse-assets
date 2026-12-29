@@ -1,0 +1,15 @@
+# Nguồn story Tin nóng 29/12/2026 – NLG (CTCP Đầu tư Nam Long)
+- Lý do chọn: 6 người nội bộ NLG ĐÃ ĐĂNG KÝ mua tổng 1,5 triệu cp. Đợt mua của Chủ tịch bắt đầu đúng hôm nay 29/12 (chưa có kết quả). Giá giảm sàn phiên 28/12 rồi hồi +3,66% phiên 29/12. Không trùng câu chuyện chính của 3 ngày gần nhất (ABB 25/12, HAG 28/12).
+- Đã cân nhắc và loại: khối ngoại mua ròng nhóm ngân hàng, VN-Index tăng gần 15 điểm (đã có trong bài phiên chiều); một công ty thành viên Hòa Phát bị Canada rà soát hành chính ống thép hàn (bài không nêu ngày, tác động chưa rõ).
+- CBTT HoSE (qua SSI company_news):
+  - 23/12 17:46 Nguyễn Xuân Quang, Châu Ngọc Ánh Nguyệt – https://www.hsx.vn/vi/tin-tuc/nlg-thong-bao-giao-dich-co-phieu-cua-nguoi-noi-bo-nguyen-xuan-quang-chau-ngoc-anh-nguyet/2523818
+  - 23/12 17:45 Nguyễn Thanh Hương, Lê Dương Tường Vy – https://www.hsx.vn/vi/tin-tuc/nlg-thong-bao-giao-dich-co-phieu-cua-nguoi-noi-bo-nguyen-thanh-huong-le-duong-tuong-vy/2523817
+  - 24/12 16:26 Nguyễn Quang Đức – https://www.hsx.vn/vi/tin-tuc/nlg-thong-bao-giao-dich-co-phieu-cua-nguoi-noi-bo-nguyen-quang-duc/2524084
+  - Chưa mở được PDF gốc; chi tiết lấy từ các báo dưới, các con số khớp nhau.
+- Vietstock 28/12 (18:55): https://vietstock.vn/2026/12/them-thanh-vien-hdqt-nam-long-dang-ky-mua-co-phieu-nlg-739-1528666.htm – TV HĐQT Cao Tấn Thạch 100.000 cp (05–30/01/2027); bảng 6 người tổng 1,5 triệu cp: Chủ tịch Quang 1.000.000 (29/12/2026–27/01/2027, 7,86% → 8,07%), Quyền TGĐ Hương 250.000, Thạch 100.000, KTT Đức 50.000, GĐ Nhân sự Vy 50.000, phụ trách quản trị Nguyệt 50.000.
+- Tin nhanh CK 24/12 15:53: https://www.tinnhanhchungkhoan.vn/nam-long-nlg-chu-tich-hdqt-va-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-sau-nhip-giam-sau-post403762.html – 4 người đầu, khớp số liệu.
+- CafeF 22/12 14:40: https://cafef.vn/chu-tich-mot-ong-lon-bat-dong-san-muon-xuong-tien-gom-co-phieu-giua-luc-thi-gia-giam-gan-40-188261222144025868.chn – Chủ tịch 1 triệu cp, 38,15 → 39,15 triệu cp (7,86% → 8,07%), từ 29/12.
+- Người Quan Sát 29/12: https://nguoiquansat.vn/1-phut-truoc-gio-giao-dich-phien-29-12-bau-duc-dang-ky-mua-50-trieu-co-phieu-hag-san-pham-thep-hoa-phat-vao-dien-ra-soat-335770.html – xác nhận tin ông Cao Tấn Thạch.
+- LƯU Ý: ngày kết thúc đợt mua của Chủ tịch: CafeF ghi 29/1/2027, Vietstock và Tin nhanh CK ghi 27/1/2027 → story chỉ ghi "từ 29/12".
+- Giá SSI: 28/12 tham chiếu 17.600, đóng 16.400 = giá sàn (−6,82%); 29/12 tham chiếu 16.400, đóng 17.000 (+3,66%), KL khớp 1,65 triệu cp, thỏa thuận 0,35 triệu cp. Tổng 1.000.000+250.000+100.000+3×50.000 = 1.500.000 (đã tính lại).
+- Không suy đoán nguyên nhân giá biến động, không khuyến nghị.
