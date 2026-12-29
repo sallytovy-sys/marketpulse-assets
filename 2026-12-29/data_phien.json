@@ -1,0 +1,59 @@
+{
+ "date": "29/12/2026",
+ "tag": "2912",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index hồi phục, đóng cửa ở mức cao nhất phiên",
+   "body": "VN-Index tăng 14,72 điểm (+0,95%) lên 1.571,66 điểm sau phiên giảm 28/12, dù đầu phiên có lúc xuống 1.543,85 điểm. VN30 tăng 1,25%. Khối lượng khớp khoảng 604 triệu cổ phiếu, tăng 2,6%. BID, VCB, TCB tăng mạnh, VHM giảm 2,04%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 29/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "BID", "sub": "+950 đ", "val": 4.30, "label": "+4,30%"},
+    {"sym": "VCB", "sub": "+1.650 đ", "val": 3.85, "label": "+3,85%"},
+    {"sym": "TCB", "sub": "+550 đ", "val": 3.12, "label": "+3,12%"},
+    {"sym": "VN-Index", "sub": "+14,72 điểm", "val": 0.95, "label": "+0,95%"},
+    {"sym": "VHM", "sub": "−1.000 đ", "val": 2.04, "label": "−2,04%"}
+   ]
+  },
+  {
+   "headline": "21 trong 24 mã lớn tăng giá, DXG dẫn đầu",
+   "body": "DXG tăng 6,31% lên 9.100 đồng, có lúc chạm giá trần 9.150 đồng. BID tăng 4,30% lên 23.050 đồng, VND tăng 4,00%, VCB tăng 3,85% lên 44.500 đồng, VCI tăng 3,70%. Nhóm ngân hàng và chứng khoán đồng loạt hồi phục.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 29/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "DXG", "sub": "+540 đ", "val": 6.31, "label": "+6,31%"},
+    {"sym": "BID", "sub": "+950 đ", "val": 4.30, "label": "+4,30%"},
+    {"sym": "VND", "sub": "+450 đ", "val": 4.00, "label": "+4,00%"},
+    {"sym": "VCB", "sub": "+1.650 đ", "val": 3.85, "label": "+3,85%"},
+    {"sym": "VCI", "sub": "+550 đ", "val": 3.70, "label": "+3,70%"}
+   ]
+  },
+  {
+   "headline": "Chỉ VHM và SHB giảm, VIC đứng giá",
+   "body": "VHM giảm 2,04% về 48.000 đồng, SHB giảm 1,27% về 9.320 đồng. VIC đứng ở giá tham chiếu 244.000 đồng dù có lúc lên 245.500 đồng. SHS chỉ tăng 0,47% và HDB tăng 0,75%.",
+   "chart_title": "5 cổ phiếu diễn biến kém nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 29/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VHM", "sub": "−1.000 đ", "val": 2.04, "label": "−2,04%"},
+    {"sym": "SHB", "sub": "−120 đ", "val": 1.27, "label": "−1,27%"},
+    {"sym": "VIC", "sub": "0 đ", "val": 0, "label": "0,00%"},
+    {"sym": "SHS", "sub": "+50 đ", "val": 0.47, "label": "+0,47%"},
+    {"sym": "HDB", "sub": "+150 đ", "val": 0.75, "label": "+0,75%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 222 tỷ đồng, TCB dẫn đầu",
+   "body": "TCB được mua ròng 112,0 tỷ đồng, VCB 104,1 tỷ đồng, SSI 70,8 tỷ đồng. Chiều bán, VIC bị bán ròng 324,0 tỷ đồng, HDB 50,5 tỷ đồng. Số liệu tính trên 24 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 29/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "TCB", "sub": "Mua ròng", "val": 112.0, "label": "+112,0"},
+    {"sym": "VCB", "sub": "Mua ròng", "val": 104.1, "label": "+104,1"},
+    {"sym": "SSI", "sub": "Mua ròng", "val": 70.8, "label": "+70,8"},
+    {"sym": "VIC", "sub": "Bán ròng", "val": 324.0, "label": "−324,0"},
+    {"sym": "HDB", "sub": "Bán ròng", "val": 50.5, "label": "−50,5"}
+   ]
+  }
+ ]
+}
