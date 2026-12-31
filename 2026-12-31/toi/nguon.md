@@ -1,0 +1,11 @@
+# Nguồn story Tin nóng 31/12/2026 – HDX (CTCP Chứng khoán HD)
+- Lý do chọn: tân binh niêm yết HOSE đúng phiên cuối năm 31/12, tăng 17,99% phiên đầu tiên, khớp 20,36 triệu cp (≈919 tỷ đ), được nhiều báo nhắc. Không trùng câu chuyện chính 3 ngày gần nhất (HAG 28/12, NLG 29/12, VNM 30/12).
+- Đã cân nhắc và loại: KLB giảm sàn sau chuỗi tăng (tin phụ, không có CBTT nguyên nhân); GEX/VJC/NVL biến động mạnh (đã có trong bài phiên chiều).
+- CBTT HoSE (qua SSI company_news): 24/12 14:23 "HDX: Thông báo về việc niêm yết và ngày giao dịch đầu tiên" – https://www.hsx.vn/vi/tin-tuc/hdx-thong-bao-ve-viec-niem-yet-va-ngay-giao-dich-dau-tien/2524023 ; 25/12 Bản cáo bạch – https://www.hsx.vn/vi/tin-tuc/hdx-ban-cao-bach-va-phu-luc-niem-yet/2524553
+- Tin nhanh CK 24/12: https://www.tinnhanhchungkhoan.vn/chung-khoan-hd-hdx-se-chao-san-hose-vao-ngay-3112-post403746.html – gần 1,22 tỷ cp, giá tham chiếu 38.900 đ, biên độ phiên đầu 20%, VĐL 12.178,5 tỷ đ sau IPO 121,79 triệu cp. (Bài ghi vốn hóa "gần 37.375 tỷ" – sai so với phép tính 1,21785 tỷ cp × 38.900 = 47.374 tỷ; CafeF ghi 47.400 tỷ → không dùng con số 37.375.)
+- CafeF/Markettimes 30/12 17:30: https://cafef.vn/tan-binh-18-ty-usd-chao-san-chung-khoan-vao-ngay-chot-so-nam-2026-co-gi-dac-biet-188261230173031045.chn
+- Mekong ASEAN 31/12 16:01: https://mekongasean.vn/tan-binh-hdx-tang-gan-18-klb-giam-san-sau-chuoi-tang-63468.html – đóng 45.900 (+17,99%), có lúc chạm 46.650, khớp hơn 20,3 triệu, vốn hóa gần 55.900 tỷ.
+- Người Đưa Tin 31/12 15:52: https://www.nguoiduatin.vn/vn-index-tang-549-diem-trong-phien-cuoi-nam-hdx-tang-gan-18-ngay-chao-san-204261231155044338.htm – khớp 20,36 triệu cp, 919,15 tỷ đ.
+- Giá SSI 31/12: tham chiếu 38.900, trần 46.650, sàn 31.150, mở 46.650, thấp 40.000, đóng 45.900 (+17,99%), KL khớp 20.364.100 cp, GT 919,15 tỷ đ.
+- Tính lại: (45.900/38.900 − 1) = 17,99%; vốn hóa 1.217.850.000 cp × 45.900 = 55.899 tỷ đ.
+- Không suy đoán nguyên nhân, không khuyến nghị.
