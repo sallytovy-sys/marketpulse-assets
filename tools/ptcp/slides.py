@@ -14,39 +14,39 @@ ul{padding-left:0;list-style:none}li{margin:14px 0;padding-left:46px;position:re
 .dark{background:#0F1A33;color:#fff}.dark .hd span:last-child{color:#9AA4B8}.dark .ft{border-color:#24304d;color:#9AA4B8}
 .big{font:800 150px/1 'Be Vietnam Pro';color:#4ADE80;letter-spacing:-4px}.big.dn{color:#F87171}
 """
-FT='<div class="ft"><span>Nguồn: SSI · Dữ liệu đến 24/12/2026</span><span>Không phải khuyến nghị đầu tư</span></div>'
+FT='<div class="ft"><span>Nguồn: SSI · Dữ liệu đến 31/12/2026</span><span>Không phải khuyến nghị đầu tư</span></div>'
 def page(body,n,dark=False):
     return f'<html><head><style>{CSS}</style></head><body class="{"dark" if dark else ""}"><div class="top"></div><div class="hd"><span>🔍 PHÂN TÍCH CỔ PHIẾU</span><span>MarketPulse.Vn · {n}/6</span></div>{body}{FT}</body></html>'
 S=[]
-S.append(page("""<div class="wrap" style="padding-top:110px"><div class="k" style="background:#1D5FD1;color:#fff">VSC · Container Việt Nam (Viconship)</div>
-<div class="big dn">−16,6%</div><p style="font-size:34px;color:#9AA4B8;margin:10px 0 50px">sau 5 phiên (17/12 → 24/12)</p>
-<h1>Thủng nền giá 3 tuần,<br>về sát giá chào bán 10.000.<br>Chuyện gì đang diễn ra?</h1>
+S.append(page("""<div class="wrap" style="padding-top:110px"><div class="k" style="background:#1D5FD1;color:#fff">VBB · Ngân hàng TMCP Việt Nam Thương Tín (Vietbank)</div>
+<div class="big">+20,1%</div><p style="font-size:34px;color:#9AA4B8;margin:10px 0 50px">sau 5 phiên (24/12 → 31/12)</p>
+<h1>3 phiên trần liên tiếp,<br>thanh khoản tăng đột biến.<br>Chuyện gì đang diễn ra?</h1>
 <p style="color:#C9D1E0;margin-top:30px">Đọc 4 lớp dữ liệu: giá · khối lượng · lợi nhuận · định giá 👉</p></div>""",1,True))
-S.append(page(f"""<div class="wrap"><div class="k">① PRICE ACTION</div><h2>Rời nền 11.600–12.700,<br>đóng cửa thấp nhất 3 tháng</h2>
+S.append(page(f"""<div class="wrap"><div class="k">① PRICE ACTION</div><h2>Bứt khỏi vùng 10.700–11.650,<br>đóng cửa cao nhất từ 05/10</h2>
 <img class="chart" src="{img('c_pa.png')}"><ul>
-<li><i>🔴</i>Ba phiên giảm mạnh 21/12 (−6,6%), 23/12 (−4,4%) và 24/12 (−5,5%). Phiên 24/12 đóng cửa 10.300, đúng mức thấp nhất phiên.</li>
-<li><i>🔵</i>Giá hiện cao hơn giá chào bán quyền mua 10.000đ khoảng 3%, thấp hơn đỉnh 15.100 (23/10) 31,8%.</li></ul></div>""",2))
-S.append(page(f"""<div class="wrap"><div class="k">② KHỐI LƯỢNG LỊCH SỬ</div><h2>Phiên thủng nền có khối lượng<br>gấp 2,6 lần trung bình</h2>
+<li><i>🟢</i>29/12 (+6,8%), 30/12 (+6,8%), 31/12 (+6,7%) đều đóng cửa tại giá trần. Phiên 31/12 khớp toàn bộ ở 13.450.</li>
+<li><i>🔵</i>Giá cao hơn giá chào bán quyền mua 10.000đ khoảng 34,5%, cao hơn đỉnh vùng đi ngang 11.650 khoảng 15,5%.</li></ul></div>""",2).replace("Nguồn: SSI · Dữ liệu","Nguồn: SSI (giá điều chỉnh) · Dữ liệu"))
+S.append(page(f"""<div class="wrap"><div class="k">② KHỐI LƯỢNG LỊCH SỬ</div><h2>Từ vài chục nghìn cp/phiên<br>lên hàng chục triệu cp</h2>
 <img class="chart" src="{img('c_vol.png')}"><ul>
-<li><i>🔵</i>21/12 khớp 11,94 triệu cp, khoảng 139 tỷ đồng. Khối ngoại mua ròng nhẹ khoảng 2,5 tỷ đồng trong 5 phiên.</li>
-<li><i>📰</i>17/12 UBCKNN cấp phép chào bán; ngày đăng ký cuối cùng 06/01/2027 cho cổ tức cổ phiếu 5% và quyền mua tỷ lệ 2:1, giá 10.000đ.</li>
-<li><i>🔎</i>Đợt giảm diễn ra ngay sau các thông báo này; chưa thấy nguồn nào xác nhận nguyên nhân trực tiếp.</li></ul></div>""",3).replace("Nguồn: SSI · Dữ liệu","Nguồn: SSI, HOSE, ĐTCK, TBTCVN · Dữ liệu"))
+<li><i>🔵</i>Hai phiên 29–30/12 khớp 27,6 triệu cp, khoảng 324 tỷ đồng. Phiên 31/12 chỉ khớp 238.100 cp, tất cả tại giá trần.</li>
+<li><i>📰</i>30/12 Chủ tịch HĐQT Dương Nhất Nguyên đăng ký mua 14,2 triệu cp qua quyền mua, giá 10.000đ (05–14/01/2027), công bố sau phiên trần đầu tiên.</li>
+<li><i>🔎</i>MarketPulse chưa thấy tin cụ thể nào xác nhận nguyên nhân đợt tăng.</li></ul></div>""",3).replace("Nguồn: SSI · Dữ liệu","Nguồn: SSI, HOSE, CafeF, Markettimes · Dữ liệu"))
 S.append(page(f"""<div class="wrap"><div class="k">③ BÁO CÁO TÀI CHÍNH</div><h2>LNST cổ đông công ty mẹ theo quý</h2>
 <img class="chart" src="{img('c_fin.png')}" style="margin-bottom:8px">
-<div class="grid"><div class="card"><b>190 tỷ</b><span>LNST cổ đông mẹ 9 tháng 2026<br>(cùng kỳ 276 tỷ, −31,2%)</span></div>
-<div class="card"><b>−9,4 tỷ</b><span>Q3/2026, phần cổ đông mẹ<br>(Q3/2025 lãi 79 tỷ)</span></div></div>
-<p style="font-size:24px;color:#4B5563">Doanh thu Q3/2026 đạt 934,6 tỷ đồng (+10,7%). LNST toàn công ty 9 tháng 358 tỷ (−4,0%); phần chênh lệch thuộc cổ đông không kiểm soát. Q3 chưa kiểm toán; Q3/2025 tính từ số cả năm trừ 6 tháng và Q4.</p></div>""",4))
-S.append(page("""<div class="wrap"><div class="k">④ ĐỊNH GIÁ & HIỆU QUẢ</div><h2>P/B dưới 1 lần,<br>nhưng ROE chỉ 4,7%</h2>
-<div class="grid"><div class="card"><b>~15,1x</b><span>P/E (giá 10.300 ÷ EPS 4 quý<br>gần nhất ~681đ)</span></div>
-<div class="card"><b>~0,69x</b><span>P/B (giá trị sổ sách<br>~14.872đ/cp, Q3/2026)</span></div>
-<div class="card"><b>4,7%</b><span>ROE 4 quý gần nhất</span></div><div class="card"><b>1,7%</b><span>ROA 4 quý gần nhất</span></div></div>
-<p style="margin-top:20px">Nợ phải trả/vốn chủ 1,32 lần (Q3/2026), từ 0,92 lần cùng kỳ. Theo ĐTCK, 1.581,85 tỷ trong số tiền huy động dự kiến dùng trả nợ gốc và lãi vay.</p>
-<p style="margin-top:20px">Nếu hoàn tất 2 đợt phát hành, số cổ phiếu tăng khoảng 55% (374,4 → 580,3 triệu), nên EPS và giá trị sổ sách mỗi cổ phiếu sẽ thay đổi.</p></div>""",5).replace("Nguồn: SSI · Dữ liệu","Nguồn: SSI, ĐTCK · Dữ liệu"))
+<div class="grid"><div class="card"><b>1.050 tỷ</b><span>LNST cổ đông mẹ 9 tháng 2026<br>(cùng kỳ 690 tỷ, +52,2%)</span></div>
+<div class="card"><b>299 tỷ</b><span>Q3/2026<br>(Q3/2025: 280 tỷ, +6,8%)</span></div></div>
+<p style="font-size:24px;color:#4B5563">Lợi nhuận trước thuế 9 tháng 1.320,6 tỷ, khoảng 77,7% kế hoạch năm 1.700 tỷ (đã điều chỉnh giảm từ 2.100 tỷ, theo VnEconomy). Số Q3/2026 chưa kiểm toán.</p></div>""",4).replace("Nguồn: SSI · Dữ liệu","Nguồn: SSI, VnEconomy · Dữ liệu"))
+S.append(page("""<div class="wrap"><div class="k">④ ĐỊNH GIÁ & HIỆU QUẢ</div><h2>P/E ~10 lần, P/B ~1,2 lần<br>sau 3 phiên trần</h2>
+<div class="grid"><div class="card"><b>~10,0x</b><span>P/E (giá 13.450 ÷ EPS 4 quý<br>gần nhất ~1.339đ)</span></div>
+<div class="card"><b>~1,21x</b><span>P/B (giá trị sổ sách<br>~11.084đ/cp, Q3/2026)</span></div>
+<div class="card"><b>12,2%</b><span>ROE 4 quý gần nhất</span></div><div class="card"><b>0,78%</b><span>ROA 4 quý gần nhất</span></div></div>
+<p style="margin-top:20px">Giá chào bán quyền mua 10.000đ thấp hơn thị giá 31/12 khoảng 25,7%.</p>
+<p style="margin-top:20px">Nếu phân phối hết 296,1 triệu cp mới (tỷ lệ 100:25), số cổ phiếu tăng 25% (1,18 → 1,48 tỷ cp), nên EPS và giá trị sổ sách mỗi cổ phiếu sẽ thay đổi.</p></div>""",5).replace("Nguồn: SSI · Dữ liệu","Nguồn: SSI, ĐTCK · Dữ liệu"))
 S.append(page("""<div class="wrap"><div class="k">KẾT LUẬN</div><h2>3 điều MarketPulse theo dõi tiếp</h2><ul>
-<li><i>1️⃣</i><b>Mốc 10.000 và nền cũ:</b> giá đứng trên hay xuống dưới giá chào bán? Có quay lại được vùng 11.600–12.700?</li>
-<li><i>2️⃣</i><b>Lịch quyền mua:</b> đăng ký cuối cùng 06/01/2027; chuyển nhượng quyền 13/01–16/02; đăng ký, nộp tiền 13/01–22/02/2027.</li>
-<li><i>3️⃣</i><b>BCTC Q4/2026:</b> lợi nhuận phần cổ đông công ty mẹ sau quý lỗ Q3, và quy mô nợ phải trả.</li></ul>
-<p style="margin-top:34px;color:#4B5563">Theo bạn, giá chào bán 10.000đ có phải mốc quan trọng với VSC? Bình luận bên dưới 👇</p></div>""",6).replace("Nguồn: SSI · Dữ liệu","Nguồn: SSI, TBTCVN, DNPL · Dữ liệu"))
+<li><i>1️⃣</i><b>Thanh khoản sau chuỗi trần:</b> duy trì hay quay về mức vài chục nghìn cp/phiên như trước 24/12? Giá giữ được trên vùng 10.700–11.650?</li>
+<li><i>2️⃣</i><b>Lịch quyền mua:</b> chuyển nhượng quyền đến 11/01/2027; đăng ký, nộp tiền đến 15/01/2027; hạn phân phối 28/01/2027.</li>
+<li><i>3️⃣</i><b>BCTC Q4/2026:</b> lợi nhuận cả năm so với kế hoạch trước thuế 1.700 tỷ.</li></ul>
+<p style="margin-top:34px;color:#4B5563">Theo bạn, thanh khoản của VBB có duy trì được sau 3 phiên trần? Bình luận bên dưới 👇</p></div>""",6).replace("Nguồn: SSI · Dữ liệu","Nguồn: SSI, VnEconomy, CafeF · Dữ liệu"))
 STORY=lambda b64: f"""<html><head><style>*{{margin:0}}body{{width:1080px;height:1920px;background:#0F1A33;font-family:'Be Vietnam Pro';position:relative;overflow:hidden}}
 .t{{position:absolute;top:160px;width:100%;text-align:center;font:800 76px 'Be Vietnam Pro';color:#3B82F6}}
 img{{position:absolute;left:80px;top:330px;width:920px}}.b{{position:absolute;top:1585px;width:100%;text-align:center;font:800 64px 'Be Vietnam Pro';color:#fff}}</style></head>

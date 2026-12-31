@@ -1,0 +1,29 @@
+{
+ "kind": "ptcp",
+ "symbol": "VBB",
+ "date": "31/12/2026",
+ "title": "VBB +20,1% SAU 5 PHIÊN: 3 PHIÊN TRẦN, THANH KHOẢN TĂNG ĐỘT BIẾN",
+ "screen": {
+  "rule": "biến động ≥15% trong ≤5 phiên, thanh khoản TB20 ≥20 tỷ",
+  "close_24_12": 11200, "close_31_12": 13450, "pct": 20.09, "sessions": 5,
+  "avg_value_20d_ty": 29.3,
+  "liquidity_note": "TB 20 phiên đến 23/12 chỉ ~0,18 tỷ/phiên (15.800 cp); TB20 đạt chuẩn nhờ 24/12–30/12",
+  "excluded": {
+   "CMG": "−18,7%/1 tuần nhưng đã phân tích 15/12 (trong 4 tuần)",
+   "NVL": "−15,5%/1 tuần, đã phân tích 03/12 (đúng 4 tuần, bỏ qua để tránh lặp)",
+   "AGG": "−15,9% nhưng TB20 ~8,4 tỷ/phiên",
+   "DCL": "−28,1% nhưng thanh khoản bình quân dưới 20 tỷ",
+   "VJC": "+13,3%, chưa đạt 15%",
+   "HDX": "mới niêm yết 31/12, chưa có lịch sử"
+  }
+ },
+ "price": {"daily_pct": {"29/12": 6.79, "30/12": 6.78, "31/12": 6.75}, "ceiling_3_sessions": true,
+  "base_27_11_28_12": [10700, 11650], "highest_close_since": "05/10 (13.601 điều chỉnh)", "offer_price": 10000, "vs_offer_pct": 34.5, "vs_base_top_pct": 15.5},
+ "volume": {"avg20_to_23_12": 15800, "avg20_val_to_23_12_ty": 0.18, "v_24_12": 11428100, "v_25_12": 11410500, "v_29_12": 17473300, "v_30_12": 10154700, "v_31_12": 238100, "val_29_30_match_ty": 324.0, "deal_28_12_ty": 56.0, "deal_30_12_ty": 20.4},
+ "npat_parent_ty": {"Q1/25": 198.2, "Q2/25": 211.7, "Q3/25": 280.2, "Q4/25": 519.6, "Q1/26": 131.4, "Q2/26": 619.3, "Q3/26": 299.3},
+ "9m": {"parent_2026": 1050.0, "parent_2025": 690.0, "pct": 52.2, "pbt_2026": 1320.6, "plan_pbt": 1700, "plan_pct": 77.7},
+ "valuation": {"price": 13450, "eps_ttm": 1338.8, "bvps": 11083.8, "pe": 10.05, "pb": 1.21, "roe_ttm": 0.122, "roa_ttm": 0.0078, "period": "Q3/2026"},
+ "offering": {"rights": "100:25, 296,1 triệu cp, giá 10.000đ, ~2.961 tỷ", "record_date": "10/11/2026", "rights_transfer": "đến 11/01/2027", "subscribe_pay": "đến 15/01/2027", "distribution_deadline": "28/01/2027", "shares": "1,18 → 1,48 tỷ cp (+25%)",
+  "insider": "Chủ tịch Dương Nhất Nguyên đăng ký mua 14.205.379 cp qua quyền mua, 05–14/01/2027 (công bố 30/12)",
+  "sources": ["HOSE CBTT 30/12/2026 (qua SSI)", "cafef.vn 30/12/2026", "mekongasean.vn 31/12/2026", "markettimes.vn 29/12 và 30/12/2026", "vneconomy.vn 30/11/2026", "tinnhanhchungkhoan.vn 15/10/2026"]}
+}
