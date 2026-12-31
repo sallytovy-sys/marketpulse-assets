@@ -1,0 +1,59 @@
+{
+ "date": "31/12/2026",
+ "tag": "3112",
+ "kind": "chieu",
+ "slides": [
+  {
+   "headline": "VN-Index tăng phiên thứ ba liên tiếp, chốt năm tại 1.579,95 điểm",
+   "body": "VN-Index tăng 5,49 điểm (+0,35%) lên 1.579,95 điểm, có lúc lên 1.585 điểm. VN30 tăng 0,33%. Khối lượng khớp khoảng 507 triệu cổ phiếu, tăng 27% so với phiên 30/12. VCB, VIC tăng; VHM đứng giá, FPT giảm 1,23%.",
+   "chart_title": "Diễn biến chỉ số và cổ phiếu trụ",
+   "chart_sub": "Mức thay đổi trong phiên 31/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VCB", "sub": "+900 đ", "val": 2.03, "label": "+2,03%"},
+    {"sym": "VIC", "sub": "+1.800 đ", "val": 0.73, "label": "+0,73%"},
+    {"sym": "VN-Index", "sub": "+5,49 điểm", "val": 0.35, "label": "+0,35%"},
+    {"sym": "VHM", "sub": "0 đ", "val": 0.0, "label": "0,00%"},
+    {"sym": "FPT", "sub": "−550 đ", "val": 1.23, "label": "−1,23%"}
+   ]
+  },
+  {
+   "headline": "14 trong 24 mã lớn tăng giá, GEX tăng trần",
+   "body": "HDX đóng cửa 45.900 đồng, cao hơn 17,99% so với giá tham chiếu 38.900 đồng. GEX tăng trần lên 17.050 đồng. VJC tăng 6,76% lên 158.000 đồng, đóng cửa ở mức cao nhất phiên. VPI tăng 3,13%, VCB tăng 2,03%.",
+   "chart_title": "5 cổ phiếu tăng mạnh nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 31/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "HDX", "sub": "+7.000 đ", "val": 17.99, "label": "+17,99%"},
+    {"sym": "GEX", "sub": "+1.100 đ", "val": 6.90, "label": "+6,90%"},
+    {"sym": "VJC", "sub": "+10.000 đ", "val": 6.76, "label": "+6,76%"},
+    {"sym": "VPI", "sub": "+1.800 đ", "val": 3.13, "label": "+3,13%"},
+    {"sym": "VCB", "sub": "+900 đ", "val": 2.03, "label": "+2,03%"}
+   ]
+  },
+  {
+   "headline": "7 mã giảm, NVL và GEE giảm sàn",
+   "body": "NVL giảm sàn về 8.000 đồng (−6,98%). GEE giảm sàn về 54.900 đồng (−6,95%), phiên giảm sàn thứ hai liên tiếp. VIX giảm 2,86% về 10.200 đồng, FPT giảm 1,23% về 44.050 đồng, VCI giảm 0,98%.",
+   "chart_title": "5 cổ phiếu diễn biến kém nhất nhóm thanh khoản cao",
+   "chart_sub": "Mức thay đổi giá trong phiên 31/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "NVL", "sub": "−600 đ", "val": 6.98, "label": "−6,98%"},
+    {"sym": "GEE", "sub": "−4.100 đ", "val": 6.95, "label": "−6,95%"},
+    {"sym": "VIX", "sub": "−300 đ", "val": 2.86, "label": "−2,86%"},
+    {"sym": "FPT", "sub": "−550 đ", "val": 1.23, "label": "−1,23%"},
+    {"sym": "VCI", "sub": "−150 đ", "val": 0.98, "label": "−0,98%"}
+   ]
+  },
+  {
+   "headline": "Khối ngoại mua ròng khoảng 207 tỷ đồng, VCB dẫn đầu",
+   "body": "VCB được mua ròng 81,2 tỷ đồng, SSI 66,3 tỷ đồng, SHB 41,6 tỷ đồng. Chiều bán, HDB bị bán ròng 86,3 tỷ đồng, VJC 32,6 tỷ đồng. Số liệu tính trên 19 mã lớn marketpulse theo dõi.",
+   "chart_title": "Giá trị mua/bán ròng của khối ngoại",
+   "chart_sub": "Đơn vị: tỷ đồng, phiên 31/12, theo dữ liệu SSI",
+   "rows": [
+    {"sym": "VCB", "sub": "Mua ròng", "val": 81.2, "label": "+81,2"},
+    {"sym": "SSI", "sub": "Mua ròng", "val": 66.3, "label": "+66,3"},
+    {"sym": "SHB", "sub": "Mua ròng", "val": 41.6, "label": "+41,6"},
+    {"sym": "HDB", "sub": "Bán ròng", "val": 86.3, "label": "−86,3"},
+    {"sym": "VJC", "sub": "Bán ròng", "val": 32.6, "label": "−32,6"}
+   ]
+  }
+ ]
+}
