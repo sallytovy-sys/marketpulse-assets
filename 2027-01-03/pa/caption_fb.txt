@@ -1,0 +1,28 @@
+📐 PRICE ACTION CUỐI TUẦN · BÀI 10: INSIDE BAR
+
+Sau một phiên biến động mạnh, có lúc cây nến tiếp theo nằm gọn bên trong nó. Đó là inside bar: thị trường tạm nghỉ, biên độ co lại, và cú phá vỡ sau đó thường đáng chú ý.
+
+📌 Cách nhận diện:
+• Nến mẹ: cây nến biên độ rộng, thường dài hơn hẳn các nến gần đó
+• Inside bar (nến con): đỉnh không cao hơn và đáy không thấp hơn nến mẹ
+• Ý nghĩa: hai phe tạm cân bằng sau một phiên biến động mạnh
+• Tín hiệu đến khi giá đóng cửa ra ngoài đỉnh hoặc đáy nến mẹ
+
+🔎 Ví dụ thật SSI: sau nhịp giảm 7,6% từ 20.400 đồng (21/10), ngày 2/11/2026 SSI tạo nến mẹ 18.500–19.350 đồng, biên độ gấp 1,92 lần trung bình (TB) 20 phiên. Ngày 3/11 là inside bar, dao động 18.750–19.300. Ngày 4/11 SSI tăng 6,5% lên 20.400 đồng, đóng cửa trên đỉnh nến mẹ, khối lượng gấp 2,72 lần TB 20 phiên. Ngày 10/11 cổ phiếu đóng cửa 20.650 đồng.
+
+❗ Tín hiệu không kéo dài mãi: ngày 8/12 SSI đóng cửa 18.050 đồng, dưới đáy nến mẹ. Vùng nến mẹ vẫn là mốc cần nhớ cả khi giá quay lại.
+
+❌ Khi phá vỡ là giả, MBB tháng 10: nến mẹ 2/10 (19.100–19.650 đồng), inside bar 5/10 (19.100–19.300). Ngày 8/10 MBB đóng cửa 18.900 đồng, dưới đáy nến mẹ, nhưng khối lượng chỉ bằng 0,96 lần TB. Ngày 9/10 giá đã quay lại vùng nến mẹ, và 15/10 MBB tăng 2,8% lên 19.900 đồng, trên đỉnh nến mẹ, khối lượng gấp 2,94 lần TB.
+
+⚠️ 4 nguyên tắc:
+1. Nến mẹ càng rộng, nằm ở vùng giá quan trọng thì inside bar càng đáng chú ý
+2. Chờ giá đóng cửa ra ngoài nến mẹ, không đoán trước hướng phá vỡ
+3. Khối lượng xác nhận: SSI 4/11 gấp 2,72 lần TB, MBB 8/10 chỉ 0,96 lần
+4. Điểm sai: giá đóng cửa quay lại phía bên kia nến mẹ, như MBB 15/10
+
+👉 Xem biểu đồ SSI và trường hợp MBB trong 5 hình.
+💬 Bạn có để ý những phiên "nghỉ" nằm gọn trong phiên trước trên cổ phiếu mình theo dõi không?
+🔔 Theo dõi MarketPulse.Vn: cuối tuần 8h45, Thứ Bảy học Nến Nhật, Chủ nhật học Price Action.
+
+📊 Nguồn dữ liệu: SSI | Kiến thức tham khảo, không phải khuyến nghị đầu tư.
+#priceaction #insidebar #SSI #phantichkythuat #chungkhoan #hocchungkhoan #marketpulse
